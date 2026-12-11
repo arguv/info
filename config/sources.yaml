@@ -55,4 +55,4 @@ max_candidates_per_run: 80
 
 # Company career pages without a readable feed: how many the AI opens per run,
 # rotating so each gets visited in turn
-browse_per_run: 8
+browse_per_run: 4

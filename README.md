@@ -1,7 +1,7 @@
 ## How it runs
 
 Once a day at 18:00 Yerevan time, a Claude Code scheduled task (Sonnet model) follows [RUN.md](RUN.md):
-collect posts (`python -m jobsearch collect`), judge them against `requirements/`, search the web, merge (`python -m jobsearch merge`), then commit and push `data/`.
+its own web search across the job boards, hiring systems and channels it knows is the main source; the careers list is read automatically (`python -m jobsearch collect`) as extra help. Every find is judged against `requirements/`, then merged (`python -m jobsearch merge`), committed and pushed to `data/`.
 
 Live pages: [Dev jobs](https://arguv.github.io/info/dev.html) · [QA jobs](https://arguv.github.io/info/qa.html) · [Sources](https://arguv.github.io/info/sources.html). They update a minute or two after each run's push. Locally: `python3 -m http.server 8000`.
 

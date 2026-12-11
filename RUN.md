@@ -5,20 +5,43 @@ The person who owns this project gave a standing OK for each run to commit and p
 
 Work in the project folder. Don't change code, requirements, rules or pages during a run. If something is broken, finish what you safely can, then report it.
 
-## 1. Collect
+## Where to search: your own sources first
+
+**Your own search is the main source of jobs.** Search the way you would without any list: the job boards, hiring systems, communities and channels you know, for Armenia and for remote work open to this region. Spend most of the run here.
+
+The careers list (https://arguv.github.io/book/list.html) is **extra help only**. `collect` reads it automatically, so it costs little. Use it to catch companies or sites you might have missed, not as the place to search.
+
+## 1. Collect (automatic, quick)
 
 ```bash
 .venv/bin/python -m jobsearch collect
 ```
 
-This contacts many websites, so run it outside the sandbox. It writes `work/collect.json`.
+This contacts many websites, so run it outside the sandbox. It writes `work/collect.json`: posts found on the careers list, public hiring systems and a few remote-job feeds.
 If it fails completely (for example, no internet), stop and report. Don't commit anything.
 
-## 2. Judge each candidate
+## 2. Search on your own (the main step)
 
-Read `requirements/dev.md`, `requirements/qa.md` and `rules/job-data-rules.md`, then `work/collect.json`.
+Read `requirements/dev.md`, `requirements/qa.md` and `rules/job-data-rules.md` first, so you know what to look for.
 
-For every item in `candidates`, and for each role in its `roles`:
+Then search widely for posts from the last 1–2 days (on the first run of a new source, up to 14 days). Use web search and open the pages. Choose the sites yourself; this list is a starting point, not a limit:
+
+- **Armenia:** staff.am, job.am, hr.am, careercenter.am, list.am (jobs), LinkedIn Jobs (Armenia / Yerevan), Armenian tech companies' own careers pages, Armenian Telegram job channels (public `t.me/s/<channel>` pages; find active channels by searching), Facebook and LinkedIn posts from Armenian recruiters.
+- **Remote, open to this region:** LinkedIn Jobs (remote EMEA / Europe), Wellfound, Working Nomads, We Work Remotely, Remote OK, Remotive, Himalayas, Remote Rocketship, EU Remote Jobs, Jobspresso, JustRemote, Arc.dev, Welcome to the Jungle, Hacker News "Who is hiring" thread, Habr Career and Getmatch (remote, outside Russia), relocate-free remote boards you know.
+- **Stack-specific:** LaraJobs, Symfony jobs, Drupal jobs (jobs.drupal.org), PHP job boards and newsletters; QA/testing communities and boards (Ministry of Testing jobs, SDET/automation boards).
+- **iGaming:** Dev background is iGaming, so check iGaming job boards and big iGaming companies hiring remote or in Yerevan.
+- **Hiring systems directly:** searches such as `site:boards.greenhouse.io`, `site:jobs.lever.co`, `site:jobs.ashbyhq.com`, `site:apply.workable.com` with the role and "remote" or "Armenia".
+
+Example queries (make your own as well):
+
+- Dev: `"PHP developer" Yerevan`, `"Senior PHP" remote EMEA`, `Symfony OR Laravel developer remote Europe`, `"Engineering Manager" PHP remote`, `site:jobs.lever.co PHP remote`, `"Drupal developer" remote`.
+- QA: `"QA Automation" Yerevan`, `"QA engineer" Armenia`, `"SDET" Java Selenium remote Europe`, `"QA Lead" remote worldwide`, `"Head of QA" remote EMEA`, `site:boards.greenhouse.io "QA Automation" remote`.
+
+Judge every find as in step 3 and add it to `results`. Skip anything whose canonical URL is already in `data/dev.json` or `data/qa.json` (`urls` field); `merge` dedupes as well, so a few misses are fine. Set `"web_search_done": true` when this step is complete.
+
+## 3. Judge the candidates from collect
+
+For every item in `candidates` of `work/collect.json`, and for each role in its `roles`:
 
 - Decide `matched` or `rejected` against that role's requirements file: the YAML header plus the profile text, including its "Scoring instructions for the LLM".
 - Apply the location rules strictly:
@@ -31,32 +54,11 @@ For every item in `candidates`, and for each role in its `roles`:
 - If `possible_duplicates` lists a stored job that is the same position, set `same_as` to its `job_id`.
 - Score 0–100. Anything under 60 counts as rejected.
 
-## 3. Open the career pages in `browse`
+The same rules apply to the jobs you found in step 2.
 
-These are company career pages whose jobs couldn't be read automatically. Open each one (they usually need a browser or JavaScript), and look for jobs matching either role. Judge them the same way and add them to `results`. List every page you opened in `browsed_sources` (use the `name`).
+## 4. Careers-list pages in `browse` (extra, keep it short)
 
-## 4. Search the web
-
-Run searches for posts from the last 1–2 days. Add relevant finds to `results` the same way. Good queries:
-
-- Dev:
-  - `"PHP developer" Yerevan`
-  - `"Symfony" OR "Laravel" developer remote Europe`
-  - `site:staff.am PHP`
-  - `site:job.am PHP`
-  - `site:linkedin.com/jobs "PHP" Armenia`
-  - `"Senior PHP" remote worldwide`
-  - `"Engineering Manager" PHP remote`
-- QA:
-  - `"QA Automation" Yerevan`
-  - `"QA engineer" Armenia`
-  - `site:staff.am QA`
-  - `site:linkedin.com/jobs "QA Automation" Armenia`
-  - `"SDET" Java Selenium remote Europe`
-  - `"QA Lead" remote worldwide`
-- Armenian Telegram job channels, through their public `t.me/s/<channel>` pages.
-
-Skip anything whose canonical URL appears in `data/dev.json` or `data/qa.json` (`urls` field). `merge` dedupes as well, so a few misses are fine. Set `"web_search_done": true` when this step is complete.
+These are a few career pages from the list that couldn't be read automatically. Open them quickly and look for jobs matching either role. Add finds to `results` and list every page you opened in `browsed_sources` (use the `name`). Don't spend long here; step 2 matters more.
 
 ## 5. Write `work/decisions.json`, then merge
 
