@@ -27,6 +27,7 @@ tmp/
 
 # Local Claude Code settings
 .claude/settings.local.json
+.claude/
 
 # Editors and OS
 .vscode/
