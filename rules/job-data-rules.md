@@ -30,7 +30,7 @@ The machine-readable versions are [schema/jobs.schema.json](../schema/jobs.schem
 |------------------|----------|---------|
 | `role`           | yes      | `dev` or `qa` |
 | `last_search_at` | yes      | Date and time of the latest run; `null` before the first run |
-| `searches`       | yes      | Log of runs (newest first, keep the last 60, which is 30 days) |
+| `searches`       | yes      | Log of runs (newest first, keep the last 60, which is 60 days at one run a day) |
 | `jobs`           | yes      | All jobs found, newest first |
 
 ### Search log entry

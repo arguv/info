@@ -4,7 +4,7 @@
   "use strict";
 
   const TZ = "Asia/Yerevan";            // all times are shown in Armenian time
-  const RUN_HOURS_UTC = [7, 15];        // 11:00 and 19:00 in Yerevan (UTC+4)
+  const RUN_HOURS_UTC = [14];            // 18:00 in Yerevan (UTC+4)
   const SOON_DAYS = 7;                  // deadline within this many days is highlighted
 
   const role = document.body.dataset.role;

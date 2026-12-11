@@ -1,6 +1,6 @@
-# Twice-daily job search run
+# Daily job search run
 
-Instructions for Claude Code. They run at 11:00 and 19:00 Yerevan time, started by a scheduled task.
+Instructions for Claude Code. They run daily at 18:00 Yerevan time, started by a scheduled task.
 The person who owns this project gave a standing OK for each run to commit and push the data files listed in step 6, and only those.
 
 Work in the project folder. Don't change code, requirements, rules or pages during a run. If something is broken, finish what you safely can, then report it.
