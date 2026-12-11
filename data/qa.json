@@ -1,0 +1,369 @@
+{
+  "role": "qa",
+  "last_search_at": "2026-12-11T13:34:17+04:00",
+  "searches": [
+    {
+      "searched_at": "2026-12-11T13:34:17+04:00",
+      "sources": [
+        "Aledade",
+        "Alpaca",
+        "Apollo GraphQL",
+        "Arc.dev",
+        "Authentic Jobs",
+        "Backblaze",
+        "BeyondTrust",
+        "Bonapolia",
+        "Built In",
+        "Career Vault",
+        "Censys",
+        "Cerebras",
+        "Close",
+        "Coalition Technologies",
+        "Coinbase",
+        "Commit",
+        "CoreWeave",
+        "Cornelis Networks",
+        "Crossover",
+        "Crusoe",
+        "Cryptocurrency Jobs",
+        "Current",
+        "Customer.io",
+        "DailyRemote",
+        "Databento",
+        "Dice",
+        "Digitain",
+        "Doximity",
+        "Dribbble Jobs",
+        "Dropzone AI",
+        "Dynamite Jobs",
+        "EPAM",
+        "EU Remote Jobs",
+        "Eneba",
+        "Eurodyn",
+        "Evolve",
+        "Fingerprint",
+        "Firebird",
+        "Fireworks AI",
+        "Flatworld",
+        "Foorilla",
+        "Fortra",
+        "Freedom Finance Armenia",
+        "Freehire",
+        "Gamingtec",
+        "GitLab",
+        "GlobalDev",
+        "GuidePoint Security",
+        "Hammerspace",
+        "Himalayas Engineer",
+        "Himalayas Jobs",
+        "Himalayas PHP",
+        "Himalayas Python",
+        "HireHi",
+        "Hired",
+        "Hirify PHP",
+        "Honeycomb",
+        "Hud",
+        "Hyperbolic",
+        "Instacart",
+        "JS Remotely",
+        "Jobgether",
+        "Jobnewspost",
+        "Jobspresso",
+        "Jooble",
+        "JustRemote",
+        "Kake",
+        "Kin",
+        "Krisp",
+        "Lambda",
+        "LaraJobs",
+        "Lightning AI",
+        "Mac's List",
+        "Material Bank",
+        "Metabase",
+        "Microchip",
+        "Motu Novu",
+        "N-iX",
+        "Naghashyan",
+        "Nextcloud",
+        "Oxide Computer",
+        "Phantom",
+        "Pivotal Health",
+        "Playrix",
+        "PowerToFly",
+        "Product Hunt Jobs",
+        "Provectus",
+        "Pure Storage",
+        "RVC",
+        "RaccoonSoft",
+        "Redcore",
+        "Remote 100k",
+        "Remote Backend Jobs",
+        "Remote Backend Jobs PHP",
+        "Remote Backend Jobs Python",
+        "Remote Hunt",
+        "Remote Nomad Jobs",
+        "Remote OK",
+        "Remote Rocketship",
+        "Remote.co",
+        "RemoteHunter PHP",
+        "RemoteHunter Python",
+        "RemoteLeaf",
+        "RemoteOtter",
+        "RemoteWorkMate",
+        "Remotely",
+        "Remotes",
+        "Remotive",
+        "Rockinrole",
+        "Root",
+        "RunPod",
+        "SCAYLE",
+        "SambaNova",
+        "SiGMA World",
+        "Sidecar Health",
+        "SkipTheDrive",
+        "Smartcat",
+        "SoftConstruct",
+        "Stedi",
+        "Supabase",
+        "TUMO",
+        "Talanto",
+        "TensorWave",
+        "Tether",
+        "Thumbtack",
+        "TrueUp",
+        "Vantage Data Centers",
+        "Victra",
+        "Virtual Vocations",
+        "Vultr",
+        "WEKA",
+        "We Work Remotely",
+        "Wellfound",
+        "Wellfound Talent",
+        "Whatnot",
+        "Workable",
+        "Workew",
+        "Working Nomads",
+        "Workx",
+        "Xsolla",
+        "Yomali Jobs",
+        "YozmaTech",
+        "himalayas",
+        "remoteok",
+        "remotive",
+        "weworkremotely",
+        "web search"
+      ],
+      "found": 3122,
+      "matched": 6,
+      "new": 6,
+      "errors": [
+        {
+          "source": "Alpaca",
+          "message": "greenhouse alapca: HTTP 404"
+        },
+        {
+          "source": "Yomali Jobs",
+          "message": "HTTP 404"
+        }
+      ]
+    }
+  ],
+  "jobs": [
+    {
+      "id": "81edcdcdc924f9ac6470e6ca5cd0fcfb019ba639",
+      "fingerprint": "b47944812a7d34054c8faeb62acd009f0b4528bf",
+      "title": "Senior QA Engineer",
+      "company": "Kake",
+      "links": {
+        "official": null,
+        "secondary": "https://kake.co/jobs/senior-qa-engineer-0414df375837"
+      },
+      "urls": [
+        "https://kake.co/jobs/senior-qa-engineer-0414df375837"
+      ],
+      "posted_date": null,
+      "deadline_date": null,
+      "found_at": "2026-12-11T13:34:17+04:00",
+      "last_seen_at": "2026-12-11T13:34:17+04:00",
+      "source": "Kake",
+      "location": "Remote",
+      "work_mode": "remote",
+      "employment_type": null,
+      "salary": null,
+      "score": 74,
+      "reasons": [
+        "Senior QA, remote-first company (55+ countries)",
+        "Manual and automated testing, test strategy",
+        "Selenium/Playwright, Java accepted"
+      ],
+      "missing": [
+        "Exact allowed countries not stated",
+        "Talent network rather than a single employer"
+      ],
+      "status": "new"
+    },
+    {
+      "id": "ad183a40d9d7c29ac2c5b519f460f0d5f7319857",
+      "fingerprint": "0de3bc476bfed96ac4bbbed4e17077d838333961",
+      "title": "Analyst-Engineer QA (auto), corporate systems",
+      "company": "Reunico",
+      "links": {
+        "official": null,
+        "secondary": "https://hirehi.ru/qa/analitik-inzhener-qa-auto-korporativnykh-sistem-369054"
+      },
+      "urls": [
+        "https://hirehi.ru/qa/analitik-inzhener-qa-auto-korporativnykh-sistem-369054"
+      ],
+      "posted_date": "2026-12-11",
+      "deadline_date": null,
+      "found_at": "2026-12-11T13:34:17+04:00",
+      "last_seen_at": "2026-12-11T13:34:17+04:00",
+      "source": "HireHi",
+      "location": "Remote",
+      "work_mode": "remote",
+      "employment_type": null,
+      "salary": null,
+      "score": 60,
+      "reasons": [
+        "QA automation, remote",
+        "Russian-speaking team"
+      ],
+      "missing": [
+        "Details only visible after login: check stack and whether remote from Armenia is allowed"
+      ],
+      "status": "new"
+    },
+    {
+      "id": "c78a7fff26d7432a7d112426886c495f469c48d2",
+      "fingerprint": "2a5a6e363829ab553775fad289f73c3d6e3a9dc2",
+      "title": "Principal Test Engineer",
+      "company": "Fortra",
+      "links": {
+        "official": "https://fortra.wd12.myworkdayjobs.com/FortraCareers/job/Armenia/Principal-Test-Engineer_R26-0475",
+        "secondary": null
+      },
+      "urls": [
+        "https://fortra.wd12.myworkdayjobs.com/FortraCareers/job/Armenia/Principal-Test-Engineer_R26-0475"
+      ],
+      "posted_date": "2026-11-10",
+      "deadline_date": null,
+      "found_at": "2026-12-11T13:34:17+04:00",
+      "last_seen_at": "2026-12-11T13:34:17+04:00",
+      "source": "Fortra",
+      "location": "Armenia",
+      "work_mode": "remote",
+      "employment_type": "Full-time",
+      "salary": null,
+      "score": 84,
+      "reasons": [
+        "Located in Armenia, fully remote",
+        "Principal level (senior/leadership)",
+        "Test strategy and automation ownership",
+        "Playwright and API testing"
+      ],
+      "missing": [
+        "Java not listed; Python/Playwright stack"
+      ],
+      "status": "new"
+    },
+    {
+      "id": "251ecd4a9bf4929239bd38915597912270021697",
+      "fingerprint": "b45d80c48b21ae15210ffb31984a185a2508b300",
+      "title": "Sr. Test Engineer",
+      "company": "Fortra",
+      "links": {
+        "official": "https://fortra.wd12.myworkdayjobs.com/FortraCareers/job/Armenia/Sr-Test-Engineer_R26-0476",
+        "secondary": null
+      },
+      "urls": [
+        "https://fortra.wd12.myworkdayjobs.com/FortraCareers/job/Armenia/Sr-Test-Engineer_R26-0476"
+      ],
+      "posted_date": "2026-11-10",
+      "deadline_date": null,
+      "found_at": "2026-12-11T13:34:17+04:00",
+      "last_seen_at": "2026-12-11T13:34:17+04:00",
+      "source": "Fortra",
+      "location": "Armenia",
+      "work_mode": "remote",
+      "employment_type": "Full-time",
+      "salary": null,
+      "score": 86,
+      "reasons": [
+        "Located in Armenia, fully remote",
+        "Senior test engineer role",
+        "Test strategy, coverage and complex defect work",
+        "Playwright automation"
+      ],
+      "missing": [
+        "Java not listed; Python/Playwright stack"
+      ],
+      "status": "new"
+    },
+    {
+      "id": "d835780365e1b96b3905e8773631f04dd684b694",
+      "fingerprint": "e3024b48f5497cd0e0653c7be24f924aa489a10f",
+      "title": "Senior QA Engineer (Automation-focused)",
+      "company": "Lineate",
+      "links": {
+        "official": "https://boards.greenhouse.io/lineate/jobs/8391717",
+        "secondary": null
+      },
+      "urls": [
+        "https://boards.greenhouse.io/lineate/jobs/8391717"
+      ],
+      "posted_date": "2026-11-15",
+      "deadline_date": null,
+      "found_at": "2026-12-11T13:34:17+04:00",
+      "last_seen_at": "2026-12-11T13:34:17+04:00",
+      "source": "web search",
+      "location": "Yerevan, Armenia; Georgia office",
+      "work_mode": null,
+      "employment_type": null,
+      "salary": null,
+      "score": 88,
+      "reasons": [
+        "Yerevan office (Armenia)",
+        "Senior level",
+        "Uses Java",
+        "Uses Selenium",
+        "Uses Playwright",
+        "Uses Python"
+      ],
+      "missing": [],
+      "status": "new"
+    },
+    {
+      "id": "21bd8924c275c7b4b9c60cc243a52407d13d26bb",
+      "fingerprint": "84eb3bc0284b0f0e97cf7fe80b39db204a310db4",
+      "title": "Senior QA Engineer",
+      "company": "Lineate",
+      "links": {
+        "official": "https://boards.greenhouse.io/lineate/jobs/8398402",
+        "secondary": null
+      },
+      "urls": [
+        "https://boards.greenhouse.io/lineate/jobs/8398402"
+      ],
+      "posted_date": "2026-11-18",
+      "deadline_date": null,
+      "found_at": "2026-12-11T13:34:17+04:00",
+      "last_seen_at": "2026-12-11T13:34:17+04:00",
+      "source": "web search",
+      "location": "Yerevan, Armenia; Georgia office",
+      "work_mode": null,
+      "employment_type": null,
+      "salary": null,
+      "score": 82,
+      "reasons": [
+        "Yerevan office (Armenia)",
+        "Senior level",
+        "Uses API",
+        "Uses Postman",
+        "Uses CI/CD",
+        "Uses SQL"
+      ],
+      "missing": [],
+      "status": "new"
+    }
+  ]
+}

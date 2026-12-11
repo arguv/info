@@ -1,0 +1,598 @@
+{
+  "updated_at": "2026-12-11T13:34:17+04:00",
+  "requirements_hash": {
+    "dev": "d2643c70ddc608db8ee5e3de8f8f28c4ba642ccc",
+    "qa": "82319d1a096036e4612c7a1100d36c136674cc4c"
+  },
+  "sources": {},
+  "entries": {
+    "3cbd7b2a568e6d38cbca1d1fc218ca596c9ebc16": {
+      "url": "https://himalayas.app/companies/3-oaks-gaming/jobs/middle-manual-qa-engineer",
+      "fingerprint": "c2a01c1bef442bfcd299da9a6662db3aa0a83e49",
+      "first_seen": "2026-12-11T13:34:17+04:00",
+      "last_seen": "2026-12-11T13:34:17+04:00",
+      "decisions": {
+        "qa": {
+          "result": "rejected",
+          "requirements_hash": "82319d1a096036e4612c7a1100d36c136674cc4c"
+        }
+      }
+    },
+    "0088375e04dce8af68e6630c6cd081aa42393d22": {
+      "url": "https://himalayas.app/companies/apryse/jobs/staff-backend-engineer-php",
+      "fingerprint": "226ae568dbe105510e89a5da4046f19efe54650d",
+      "first_seen": "2026-12-11T13:34:17+04:00",
+      "last_seen": "2026-12-11T13:34:17+04:00",
+      "decisions": {
+        "dev": {
+          "result": "rejected",
+          "requirements_hash": "d2643c70ddc608db8ee5e3de8f8f28c4ba642ccc"
+        }
+      }
+    },
+    "e6822fe4595d01115c3a779277cef8a8484d34d1": {
+      "url": "https://weworkremotely.com/remote-jobs/offerup-engineering-manager-quality-hybrid-bellevue-or-remote-florida",
+      "fingerprint": "4d976cbe3e23c7230a1bad5a903018557db383f1",
+      "first_seen": "2026-12-11T13:34:17+04:00",
+      "last_seen": "2026-12-11T13:34:17+04:00",
+      "decisions": {
+        "qa": {
+          "result": "rejected",
+          "requirements_hash": "82319d1a096036e4612c7a1100d36c136674cc4c"
+        }
+      }
+    },
+    "4997ab9dad537f736a58b869fd7f248e4d01a922": {
+      "url": "https://jobgether.com/offer/6b1b7cb701fb81cd014c49d2-qa-manager---software-development",
+      "fingerprint": "6a17076b8a17021a13553893c9082ba6e1bde339",
+      "first_seen": "2026-12-11T13:34:17+04:00",
+      "last_seen": "2026-12-11T13:34:17+04:00",
+      "decisions": {
+        "qa": {
+          "result": "rejected",
+          "requirements_hash": "82319d1a096036e4612c7a1100d36c136674cc4c"
+        }
+      }
+    },
+    "ced44be4bf933d34c7cb828b73df4dcbaee8a54f": {
+      "url": "https://jobgether.com/remote-jobs/qa-manager",
+      "fingerprint": "e65b785874133f0608b1db8f6a22095743daaff4",
+      "first_seen": "2026-12-11T13:34:17+04:00",
+      "last_seen": "2026-12-11T13:34:17+04:00",
+      "decisions": {
+        "qa": {
+          "result": "rejected",
+          "requirements_hash": "82319d1a096036e4612c7a1100d36c136674cc4c"
+        }
+      }
+    },
+    "faa8e967d6d1d2a2772aa35cf567f0030cfc833d": {
+      "url": "https://dice.com/jobs/q-QA+Tester-jobs",
+      "fingerprint": "656bb1a677cd84190c5f7c536f6843fa3d2942e6",
+      "first_seen": "2026-12-11T13:34:17+04:00",
+      "last_seen": "2026-12-11T13:34:17+04:00",
+      "decisions": {
+        "qa": {
+          "result": "rejected",
+          "requirements_hash": "82319d1a096036e4612c7a1100d36c136674cc4c"
+        }
+      }
+    },
+    "092d6027853dde9c98ac272e96138c4e86b5a2d7": {
+      "url": "https://dice.com/jobs/q-Quality+Analyst-jobs",
+      "fingerprint": "611db5c2b9696bd88358c83f145014825a16b954",
+      "first_seen": "2026-12-11T13:34:17+04:00",
+      "last_seen": "2026-12-11T13:34:17+04:00",
+      "decisions": {
+        "qa": {
+          "result": "rejected",
+          "requirements_hash": "82319d1a096036e4612c7a1100d36c136674cc4c"
+        }
+      }
+    },
+    "b8a6b3d7d55c86c03516e78ef3aa720c7f4dda0b": {
+      "url": "https://dice.com/jobs/q-PHP+Developer-jobs",
+      "fingerprint": "35f91f216732c71500743264c8cc0e4cbd2ed8c1",
+      "first_seen": "2026-12-11T13:34:17+04:00",
+      "last_seen": "2026-12-11T13:34:17+04:00",
+      "decisions": {
+        "dev": {
+          "result": "rejected",
+          "requirements_hash": "d2643c70ddc608db8ee5e3de8f8f28c4ba642ccc"
+        }
+      }
+    },
+    "30b808e30efcc0599cee5937913470c6cbcb64de": {
+      "url": "https://honeycomb.io/use-cases/ai-llm-observability",
+      "fingerprint": "05f967c245ebaedbc2d45792dc6f6cfa0f55a6b9",
+      "first_seen": "2026-12-11T13:34:17+04:00",
+      "last_seen": "2026-12-11T13:34:17+04:00",
+      "decisions": {
+        "qa": {
+          "result": "rejected",
+          "requirements_hash": "82319d1a096036e4612c7a1100d36c136674cc4c"
+        }
+      }
+    },
+    "c98bc784413dfc2c2ad8c5989909565789c043ec": {
+      "url": "https://cryptocurrencyjobs.co/engineering/startale-group-senior-software-development-engineer-in-test-sdet-qa",
+      "fingerprint": "3470aac91e84b664e6618672d742a01bf9e4eb72",
+      "first_seen": "2026-12-11T13:34:17+04:00",
+      "last_seen": "2026-12-11T13:34:17+04:00",
+      "decisions": {
+        "qa": {
+          "result": "rejected",
+          "requirements_hash": "82319d1a096036e4612c7a1100d36c136674cc4c"
+        }
+      }
+    },
+    "fb57b924e209e538c3f7e8374a3236ed0df9b73d": {
+      "url": "https://vantagedc.wd1.myworkdayjobs.com/Vantage/job/WI11/Program-Manager--Quality---Commissioning--NA_R21042",
+      "fingerprint": "c69b130cd41e7715a0074f146f2773eaa1acff1d",
+      "first_seen": "2026-12-11T13:34:17+04:00",
+      "last_seen": "2026-12-11T13:34:17+04:00",
+      "decisions": {
+        "qa": {
+          "result": "rejected",
+          "requirements_hash": "82319d1a096036e4612c7a1100d36c136674cc4c"
+        }
+      }
+    },
+    "8496b3b81d0be7d96339d9e81690d820b6843f33": {
+      "url": "https://smartcat.com/ai-coworkers/quality-assurance-coworker",
+      "fingerprint": "fe8cf0d7897ec12f5327fc5f56b9bdf0a111de35",
+      "first_seen": "2026-12-11T13:34:17+04:00",
+      "last_seen": "2026-12-11T13:34:17+04:00",
+      "decisions": {
+        "qa": {
+          "result": "rejected",
+          "requirements_hash": "82319d1a096036e4612c7a1100d36c136674cc4c"
+        }
+      }
+    },
+    "7df8eec33dc209077d03bf44bcf4826871f3b278": {
+      "url": "https://eurodyn.com/company/quality-and-security",
+      "fingerprint": "6feac7afe5c5dffcad7dac3621e0b5de5b6addc7",
+      "first_seen": "2026-12-11T13:34:17+04:00",
+      "last_seen": "2026-12-11T13:34:17+04:00",
+      "decisions": {
+        "qa": {
+          "result": "rejected",
+          "requirements_hash": "82319d1a096036e4612c7a1100d36c136674cc4c"
+        }
+      }
+    },
+    "8a8da05eb3e384de4faa85d3f43721dc42068f50": {
+      "url": "https://apply.workable.com/j/D083795157",
+      "fingerprint": "84a664a7c2ca8f8f97ce63ae67c6fe11eaa17ef7",
+      "first_seen": "2026-12-11T13:34:17+04:00",
+      "last_seen": "2026-12-11T13:34:17+04:00",
+      "decisions": {
+        "qa": {
+          "result": "rejected",
+          "requirements_hash": "82319d1a096036e4612c7a1100d36c136674cc4c"
+        }
+      }
+    },
+    "a6e101e8014c555d74ef9023216ee1c8df661103": {
+      "url": "https://apply.workable.com/j/EA904095DC",
+      "fingerprint": "53f57d4f4ef450e106d11da09a86d2e1975182df",
+      "first_seen": "2026-12-11T13:34:17+04:00",
+      "last_seen": "2026-12-11T13:34:17+04:00",
+      "decisions": {
+        "qa": {
+          "result": "rejected",
+          "requirements_hash": "82319d1a096036e4612c7a1100d36c136674cc4c"
+        }
+      }
+    },
+    "c2416d7379c46512ff48d35e3442e36470a85c9a": {
+      "url": "https://apply.workable.com/j/1D65A98638",
+      "fingerprint": "f00fc1312c26074fbaada57b0223b74ddfca4901",
+      "first_seen": "2026-12-11T13:34:17+04:00",
+      "last_seen": "2026-12-11T13:34:17+04:00",
+      "decisions": {
+        "qa": {
+          "result": "rejected",
+          "requirements_hash": "82319d1a096036e4612c7a1100d36c136674cc4c"
+        }
+      }
+    },
+    "cadea9ecfb57e461057e00c3096e61dec09d475c": {
+      "url": "https://apply.workable.com/j/1209F9174C",
+      "fingerprint": "bb2ada5f735f77b316abe6cc4fb083890a86111b",
+      "first_seen": "2026-12-11T13:34:17+04:00",
+      "last_seen": "2026-12-11T13:34:17+04:00",
+      "decisions": {
+        "qa": {
+          "result": "rejected",
+          "requirements_hash": "82319d1a096036e4612c7a1100d36c136674cc4c"
+        }
+      }
+    },
+    "6c3907970b6f86c8d66d0fad7e949e3dd8e22911": {
+      "url": "https://apply.workable.com/j/46C391D768",
+      "fingerprint": "8296bf2e5235b2d520549f5cead538cd6084c09d",
+      "first_seen": "2026-12-11T13:34:17+04:00",
+      "last_seen": "2026-12-11T13:34:17+04:00",
+      "decisions": {
+        "qa": {
+          "result": "rejected",
+          "requirements_hash": "82319d1a096036e4612c7a1100d36c136674cc4c"
+        }
+      }
+    },
+    "d920afd8d42b120597649655e877c2f04a4c10e5": {
+      "url": "https://apply.workable.com/j/AB438405BD",
+      "fingerprint": "df104dec2c39d180847fb8c8313a355bf588301c",
+      "first_seen": "2026-12-11T13:34:17+04:00",
+      "last_seen": "2026-12-11T13:34:17+04:00",
+      "decisions": {
+        "qa": {
+          "result": "rejected",
+          "requirements_hash": "82319d1a096036e4612c7a1100d36c136674cc4c"
+        }
+      }
+    },
+    "35584daf05ae71161c1d30335b25ed3ae1e32af6": {
+      "url": "https://apply.workable.com/j/0296C6338B",
+      "fingerprint": "df104dec2c39d180847fb8c8313a355bf588301c",
+      "first_seen": "2026-12-11T13:34:17+04:00",
+      "last_seen": "2026-12-11T13:34:17+04:00",
+      "decisions": {
+        "qa": {
+          "result": "rejected",
+          "requirements_hash": "82319d1a096036e4612c7a1100d36c136674cc4c"
+        }
+      }
+    },
+    "2d1727a8c8be54e338231e1cafd811278b238345": {
+      "url": "https://apply.workable.com/j/D31D303836",
+      "fingerprint": "c53e16cdf80320d954c65563666d3a74ad31acf3",
+      "first_seen": "2026-12-11T13:34:17+04:00",
+      "last_seen": "2026-12-11T13:34:17+04:00",
+      "decisions": {
+        "qa": {
+          "result": "rejected",
+          "requirements_hash": "82319d1a096036e4612c7a1100d36c136674cc4c"
+        }
+      }
+    },
+    "d9d2f0bedb3d3a3f15cba1dbaa74dc4efbbdb24d": {
+      "url": "https://apply.workable.com/j/B004A9EFE6",
+      "fingerprint": "172cf3676e2da12a4f7079fcadda9bbbc5b0f294",
+      "first_seen": "2026-12-11T13:34:17+04:00",
+      "last_seen": "2026-12-11T13:34:17+04:00",
+      "decisions": {
+        "qa": {
+          "result": "rejected",
+          "requirements_hash": "82319d1a096036e4612c7a1100d36c136674cc4c"
+        }
+      }
+    },
+    "bb1b5573da2e4ed607c068fcf08dbd23ee6e1b98": {
+      "url": "https://apply.workable.com/j/E31FBBD320",
+      "fingerprint": "5583e6720c5b8a76eef6e230700a5caa31738d2f",
+      "first_seen": "2026-12-11T13:34:17+04:00",
+      "last_seen": "2026-12-11T13:34:17+04:00",
+      "decisions": {
+        "qa": {
+          "result": "rejected",
+          "requirements_hash": "82319d1a096036e4612c7a1100d36c136674cc4c"
+        }
+      }
+    },
+    "aefb1e78a7a68edcc228818651ccd49465c49fcd": {
+      "url": "https://jobs.bonapolia.com/jobs/8782754-senior-qa-automation-java",
+      "fingerprint": "b2f7e88ab3df3712e8f288ddd4ae6126ccd24991",
+      "first_seen": "2026-12-11T13:34:17+04:00",
+      "last_seen": "2026-12-11T13:34:17+04:00",
+      "decisions": {
+        "qa": {
+          "result": "rejected",
+          "requirements_hash": "82319d1a096036e4612c7a1100d36c136674cc4c"
+        }
+      }
+    },
+    "3ac7020b42bb0bb752fc504180c42e499f6f29c0": {
+      "url": "https://talanto.work/jobs/3770d157-5f1f-4f12-a22e-11e95a08de32",
+      "fingerprint": "a74793d095516dfe103b7db7887e743cfb481826",
+      "first_seen": "2026-12-11T13:34:17+04:00",
+      "last_seen": "2026-12-11T13:34:17+04:00",
+      "decisions": {
+        "qa": {
+          "result": "rejected",
+          "requirements_hash": "82319d1a096036e4612c7a1100d36c136674cc4c"
+        }
+      }
+    },
+    "6624ac6339d7bb48e5fbb2c50994cafe95b36ef9": {
+      "url": "https://talanto.work/jobs/6aeae488-3734-4390-b2b0-d2932783062e",
+      "fingerprint": "5532ce02da09069968e77112d3a9d906507336ce",
+      "first_seen": "2026-12-11T13:34:17+04:00",
+      "last_seen": "2026-12-11T13:34:17+04:00",
+      "decisions": {
+        "qa": {
+          "result": "rejected",
+          "requirements_hash": "82319d1a096036e4612c7a1100d36c136674cc4c"
+        }
+      }
+    },
+    "81edcdcdc924f9ac6470e6ca5cd0fcfb019ba639": {
+      "url": "https://kake.co/jobs/senior-qa-engineer-0414df375837",
+      "fingerprint": "b47944812a7d34054c8faeb62acd009f0b4528bf",
+      "first_seen": "2026-12-11T13:34:17+04:00",
+      "last_seen": "2026-12-11T13:34:17+04:00",
+      "decisions": {
+        "qa": {
+          "result": "matched",
+          "job_id": "81edcdcdc924f9ac6470e6ca5cd0fcfb019ba639"
+        }
+      }
+    },
+    "ad183a40d9d7c29ac2c5b519f460f0d5f7319857": {
+      "url": "https://hirehi.ru/qa/analitik-inzhener-qa-auto-korporativnykh-sistem-369054",
+      "fingerprint": "0de3bc476bfed96ac4bbbed4e17077d838333961",
+      "first_seen": "2026-12-11T13:34:17+04:00",
+      "last_seen": "2026-12-11T13:34:17+04:00",
+      "decisions": {
+        "qa": {
+          "result": "matched",
+          "job_id": "ad183a40d9d7c29ac2c5b519f460f0d5f7319857"
+        }
+      }
+    },
+    "8fa701c3afe3c11b0e7195899fa3ac0211f06934": {
+      "url": "https://hirehi.ru/development/programmist-php-369013",
+      "fingerprint": "2ca2eaa9f5b0eb903df43f47358a75b0563ee7d4",
+      "first_seen": "2026-12-11T13:34:17+04:00",
+      "last_seen": "2026-12-11T13:34:17+04:00",
+      "decisions": {
+        "dev": {
+          "result": "matched",
+          "job_id": "8fa701c3afe3c11b0e7195899fa3ac0211f06934"
+        }
+      }
+    },
+    "3b28f0adee4ca73fc228d7df5220a909fecfc5a3": {
+      "url": "https://hirehi.ru/vacancies/qa-automation",
+      "fingerprint": "8fd11bbe5aa07aee00ddbe09e9cab5d0e582ce6e",
+      "first_seen": "2026-12-11T13:34:17+04:00",
+      "last_seen": "2026-12-11T13:34:17+04:00",
+      "decisions": {
+        "qa": {
+          "result": "rejected",
+          "requirements_hash": "82319d1a096036e4612c7a1100d36c136674cc4c"
+        }
+      }
+    },
+    "ed33dc288de129fa43162acbfee2d520e539fd21": {
+      "url": "https://workx.am/jobs/qa-engineer-software-testing-dasavandvogh",
+      "fingerprint": "d08fcff910398d451e052e3134bfc813838a5805",
+      "first_seen": "2026-12-11T13:34:17+04:00",
+      "last_seen": "2026-12-11T13:34:17+04:00",
+      "decisions": {
+        "qa": {
+          "result": "rejected",
+          "requirements_hash": "82319d1a096036e4612c7a1100d36c136674cc4c"
+        }
+      }
+    },
+    "7dee7f1ea2fd7cf4595e40d39d1f7e6d5c29e5da": {
+      "url": "https://remotebackendjobs.com/cmx3m0mp500fr17jzkyrqsz41-i-cpt-0001-php-developer-wordpress",
+      "fingerprint": "9a99fe161d15471bd0fe9e563d3659af16f544c0",
+      "first_seen": "2026-12-11T13:34:17+04:00",
+      "last_seen": "2026-12-11T13:34:17+04:00",
+      "decisions": {
+        "dev": {
+          "result": "rejected",
+          "requirements_hash": "d2643c70ddc608db8ee5e3de8f8f28c4ba642ccc"
+        }
+      }
+    },
+    "95a49a5d1aa6dba901ff657b3b252184129fd4a1": {
+      "url": "https://test.io/",
+      "fingerprint": "0f1e83d22b8e4f0fd7464aa0396201235f322098",
+      "first_seen": "2026-12-11T13:34:17+04:00",
+      "last_seen": "2026-12-11T13:34:17+04:00",
+      "decisions": {
+        "qa": {
+          "result": "rejected",
+          "requirements_hash": "82319d1a096036e4612c7a1100d36c136674cc4c"
+        }
+      }
+    },
+    "2e0c7ec1bfcfc331a27fab9578a769e5350cf2a9": {
+      "url": "https://app.testedrecruits.com/posting/16869",
+      "fingerprint": "be4ec13443bb4d8a3352a960b21214a6cd274f66",
+      "first_seen": "2026-12-11T13:34:17+04:00",
+      "last_seen": "2026-12-11T13:34:17+04:00",
+      "decisions": {
+        "dev": {
+          "result": "rejected",
+          "requirements_hash": "d2643c70ddc608db8ee5e3de8f8f28c4ba642ccc"
+        }
+      }
+    },
+    "c78a7fff26d7432a7d112426886c495f469c48d2": {
+      "url": "https://fortra.wd12.myworkdayjobs.com/FortraCareers/job/Armenia/Principal-Test-Engineer_R26-0475",
+      "fingerprint": "2a5a6e363829ab553775fad289f73c3d6e3a9dc2",
+      "first_seen": "2026-12-11T13:34:17+04:00",
+      "last_seen": "2026-12-11T13:34:17+04:00",
+      "decisions": {
+        "qa": {
+          "result": "matched",
+          "job_id": "c78a7fff26d7432a7d112426886c495f469c48d2"
+        }
+      }
+    },
+    "251ecd4a9bf4929239bd38915597912270021697": {
+      "url": "https://fortra.wd12.myworkdayjobs.com/FortraCareers/job/Armenia/Sr-Test-Engineer_R26-0476",
+      "fingerprint": "b45d80c48b21ae15210ffb31984a185a2508b300",
+      "first_seen": "2026-12-11T13:34:17+04:00",
+      "last_seen": "2026-12-11T13:34:17+04:00",
+      "decisions": {
+        "qa": {
+          "result": "matched",
+          "job_id": "251ecd4a9bf4929239bd38915597912270021697"
+        }
+      }
+    },
+    "368c7a72194044bb8a7bfc3b519270409936dd47": {
+      "url": "https://motunovu.com/php-developer-flex-remote-global",
+      "fingerprint": "ef7100edacccef8f47359f1952e5a27eb93e7c24",
+      "first_seen": "2026-12-11T13:34:17+04:00",
+      "last_seen": "2026-12-11T13:34:17+04:00",
+      "decisions": {
+        "dev": {
+          "result": "rejected",
+          "requirements_hash": "d2643c70ddc608db8ee5e3de8f8f28c4ba642ccc"
+        }
+      }
+    },
+    "7da766ec8c83bd04e258e369414dc7ac91cff7f2": {
+      "url": "https://jobnewspost.com/jobs/laravel-developer-full-time-remote-job-20-hour",
+      "fingerprint": "155634b1c47dfb4a5368fb5a191213f302b85d12",
+      "first_seen": "2026-12-11T13:34:17+04:00",
+      "last_seen": "2026-12-11T13:34:17+04:00",
+      "decisions": {
+        "dev": {
+          "result": "rejected",
+          "requirements_hash": "d2643c70ddc608db8ee5e3de8f8f28c4ba642ccc"
+        }
+      }
+    },
+    "7b87bb3ec660bea41069964506b48ff624d06da2": {
+      "url": "https://jobnewspost.com/jobs/full-stack-web-developer-node-js-php-remote",
+      "fingerprint": "fe59bba4eaeb894abdac9a979979d4f68a9dcc66",
+      "first_seen": "2026-12-11T13:34:17+04:00",
+      "last_seen": "2026-12-11T13:34:17+04:00",
+      "decisions": {
+        "dev": {
+          "result": "rejected",
+          "requirements_hash": "d2643c70ddc608db8ee5e3de8f8f28c4ba642ccc"
+        }
+      }
+    },
+    "3d018f63dfdfe82baa6c6e9bb0dfb03ed495bd01": {
+      "url": "https://hirify.me/jobs/1525753-senior-fullstack-php-vue-developer-ai-agents",
+      "fingerprint": "13a8c1a41b235ae36adad5d924831e999ca531c0",
+      "first_seen": "2026-12-11T13:34:17+04:00",
+      "last_seen": "2026-12-11T13:34:17+04:00",
+      "decisions": {
+        "dev": {
+          "result": "matched",
+          "job_id": "3d018f63dfdfe82baa6c6e9bb0dfb03ed495bd01"
+        }
+      }
+    },
+    "16ae92e9e761c92354c07e82f9b14c9502e9580e": {
+      "url": "https://hirify.me/jobs/1519739-senior-php-engineer",
+      "fingerprint": "cd3b6de345df7426595f58f46ce2cbe25c79b92a",
+      "first_seen": "2026-12-11T13:34:17+04:00",
+      "last_seen": "2026-12-11T13:34:17+04:00",
+      "decisions": {
+        "dev": {
+          "result": "matched",
+          "job_id": "16ae92e9e761c92354c07e82f9b14c9502e9580e"
+        }
+      }
+    },
+    "bfa230f9fd3bbde864f17bd5639fc30b62d4aa35": {
+      "url": "https://wd5.myworkdaysite.com/en-US/recruiting/microchiphr/External/job/Germany---Heilbronn-MCHP/Senior-Test-Engineer-1_R4952-26",
+      "fingerprint": "8edf36a6e2018c5eb3833f52e8c1c96f26c6af4c",
+      "first_seen": "2026-12-11T13:34:17+04:00",
+      "last_seen": "2026-12-11T13:34:17+04:00",
+      "decisions": {
+        "qa": {
+          "result": "rejected",
+          "requirements_hash": "82319d1a096036e4612c7a1100d36c136674cc4c"
+        }
+      }
+    },
+    "2a10ff1e791f5b693816edb00d7db48e02ef72fd": {
+      "url": "https://wd5.myworkdaysite.com/en-US/recruiting/microchiphr/External/job/TX---Austin---Park-Centre/Engineer-II-Test_R5260-26",
+      "fingerprint": "ca7c0de5555924dc7a0e5ad4ed14451b8685a02a",
+      "first_seen": "2026-12-11T13:34:17+04:00",
+      "last_seen": "2026-12-11T13:34:17+04:00",
+      "decisions": {
+        "qa": {
+          "result": "rejected",
+          "requirements_hash": "82319d1a096036e4612c7a1100d36c136674cc4c"
+        }
+      }
+    },
+    "b370d2763bc4ac9735ba78a45e1f05beeb7e4d59": {
+      "url": "https://larajobs.com/jobs/jk-software-laravel-developer-9298",
+      "fingerprint": "83ac00bf320ca3ac6e5e6ba177e728771a3ded70",
+      "first_seen": "2026-12-11T13:34:17+04:00",
+      "last_seen": "2026-12-11T13:34:17+04:00",
+      "decisions": {
+        "dev": {
+          "result": "rejected",
+          "requirements_hash": "d2643c70ddc608db8ee5e3de8f8f28c4ba642ccc"
+        }
+      }
+    },
+    "f676aa96c2842d36ec5b1481a5e7df4652bf5370": {
+      "url": "https://larajobs.com/jobs/digital-virgo-backend-php-developer-9261",
+      "fingerprint": "e579310ac54242549d4fd0d2d0fddffafa4315eb",
+      "first_seen": "2026-12-11T13:34:17+04:00",
+      "last_seen": "2026-12-11T13:34:17+04:00",
+      "decisions": {
+        "dev": {
+          "result": "rejected",
+          "requirements_hash": "d2643c70ddc608db8ee5e3de8f8f28c4ba642ccc"
+        }
+      }
+    },
+    "5a62957236ebb8d8101ba2ee5fe2feab266f8f01": {
+      "url": "https://larajobs.com/jobs/ovoko-rrrlt-php-developer-midsenior-9237",
+      "fingerprint": "cc681de0b3dae1abcf867298c1c065da1351c8c6",
+      "first_seen": "2026-12-11T13:34:17+04:00",
+      "last_seen": "2026-12-11T13:34:17+04:00",
+      "decisions": {
+        "dev": {
+          "result": "matched",
+          "job_id": "5a62957236ebb8d8101ba2ee5fe2feab266f8f01"
+        }
+      }
+    },
+    "8a93870ece94901f131b36c0b500247e48ea122a": {
+      "url": "https://larajobs.com/jobs/xeropex-backend-developer-laravel-medior-9229",
+      "fingerprint": "47c10066d74a6ef88c1add0df7df52f73fcf23fb",
+      "first_seen": "2026-12-11T13:34:17+04:00",
+      "last_seen": "2026-12-11T13:34:17+04:00",
+      "decisions": {
+        "dev": {
+          "result": "rejected",
+          "requirements_hash": "d2643c70ddc608db8ee5e3de8f8f28c4ba642ccc"
+        }
+      }
+    },
+    "d835780365e1b96b3905e8773631f04dd684b694": {
+      "url": "https://boards.greenhouse.io/lineate/jobs/8391717",
+      "fingerprint": "e3024b48f5497cd0e0653c7be24f924aa489a10f",
+      "first_seen": "2026-12-11T13:34:17+04:00",
+      "last_seen": "2026-12-11T13:34:17+04:00",
+      "decisions": {
+        "qa": {
+          "result": "matched",
+          "job_id": "d835780365e1b96b3905e8773631f04dd684b694"
+        }
+      }
+    },
+    "21bd8924c275c7b4b9c60cc243a52407d13d26bb": {
+      "url": "https://boards.greenhouse.io/lineate/jobs/8398402",
+      "fingerprint": "84eb3bc0284b0f0e97cf7fe80b39db204a310db4",
+      "first_seen": "2026-12-11T13:34:17+04:00",
+      "last_seen": "2026-12-11T13:34:17+04:00",
+      "decisions": {
+        "qa": {
+          "result": "matched",
+          "job_id": "21bd8924c275c7b4b9c60cc243a52407d13d26bb"
+        }
+      }
+    }
+  }
+}

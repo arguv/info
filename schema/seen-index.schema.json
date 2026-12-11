@@ -1,0 +1,80 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "seen-index.schema.json",
+  "title": "Every post the search has processed, for both roles",
+  "description": "Rules in rules/job-data-rules.md, section 6.5. Keys of `entries` are SHA-1 hashes of canonical URLs.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["updated_at", "requirements_hash", "sources", "entries"],
+  "properties": {
+    "updated_at": {
+      "oneOf": [{ "$ref": "#/$defs/datetime" }, { "type": "null" }]
+    },
+    "requirements_hash": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "dev": { "$ref": "#/$defs/hashOrNull" },
+        "qa": { "$ref": "#/$defs/hashOrNull" }
+      }
+    },
+    "sources": {
+      "description": "Where each source stopped last time, so the next run starts from there.",
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["last_checked_at"],
+        "properties": {
+          "last_checked_at": { "$ref": "#/$defs/datetime" },
+          "last_item_id": { "type": ["string", "null"] }
+        }
+      }
+    },
+    "entries": {
+      "type": "object",
+      "propertyNames": { "pattern": "^[0-9a-f]{40}$" },
+      "additionalProperties": { "$ref": "#/$defs/entry" }
+    }
+  },
+  "$defs": {
+    "datetime": {
+      "type": "string",
+      "format": "date-time",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}(\\.\\d+)?(Z|[+-]\\d{2}:\\d{2})$"
+    },
+    "hash": { "type": "string", "pattern": "^[0-9a-f]{40}$" },
+    "hashOrNull": { "oneOf": [{ "$ref": "#/$defs/hash" }, { "type": "null" }] },
+    "decision": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["result"],
+      "properties": {
+        "result": { "enum": ["matched", "rejected"] },
+        "job_id": { "$ref": "#/$defs/hash" },
+        "requirements_hash": { "$ref": "#/$defs/hash" }
+      },
+      "if": { "properties": { "result": { "const": "matched" } } },
+      "then": { "required": ["job_id"] }
+    },
+    "entry": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["url", "fingerprint", "first_seen", "last_seen", "decisions"],
+      "properties": {
+        "url": { "type": "string", "format": "uri", "pattern": "^https?://" },
+        "fingerprint": { "$ref": "#/$defs/hash" },
+        "first_seen": { "$ref": "#/$defs/datetime" },
+        "last_seen": { "$ref": "#/$defs/datetime" },
+        "decisions": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "dev": { "$ref": "#/$defs/decision" },
+            "qa": { "$ref": "#/$defs/decision" }
+          }
+        }
+      }
+    }
+  }
+}

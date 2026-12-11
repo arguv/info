@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>QA jobs</title>
+  <link rel="stylesheet" href="assets/jobs.css">
+</head>
+<body data-role="qa">
+  <header class="top">
+    <div class="top-inner">
+      <h1>QA jobs</h1>
+      <nav class="tabs" aria-label="Role">
+        <a href="dev.html">Dev</a>
+        <a href="qa.html" aria-current="page">QA</a>
+        <a href="sources.html">Sources</a>
+      </nav>
+      <div class="run-info">
+        Last search: <strong id="last-run">…</strong><br>
+        Next search: <strong id="next-run">…</strong> (Yerevan time)
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="stats" aria-label="Summary">
+      <button class="stat new" data-status="new"><div class="n" id="n-new">0</div><div class="l">New this run</div></button>
+      <button class="stat" data-status="open"><div class="n" id="n-open">0</div><div class="l">Open jobs</div></button>
+      <button class="stat soon" data-status="soon"><div class="n" id="n-soon">0</div><div class="l">Closing within 7 days</div></button>
+      <button class="stat good" data-status="open" data-score="80"><div class="n" id="n-top">0</div><div class="l">Top matches (80+)</div></button>
+    </section>
+
+    <section class="filters" aria-label="Filters">
+      <input type="search" id="q" placeholder="Search title, company, skill…" aria-label="Search">
+      <select id="status" aria-label="Status">
+        <option value="open">Open jobs</option>
+        <option value="new">New only</option>
+        <option value="soon">Closing soon</option>
+        <option value="all">All, incl. expired</option>
+        <option value="expired">Expired only</option>
+      </select>
+      <select id="mode" aria-label="Work mode">
+        <option value="">Any work mode</option>
+        <option value="remote">Remote</option>
+        <option value="hybrid">Hybrid</option>
+        <option value="onsite">On-site</option>
+      </select>
+      <select id="score" aria-label="Minimum match score">
+        <option value="0">Any score</option>
+        <option value="60">60+</option>
+        <option value="70">70+</option>
+        <option value="80">80+</option>
+        <option value="90">90+</option>
+      </select>
+      <select id="sort" aria-label="Sort">
+        <option value="newest">Newest first</option>
+        <option value="score">Best match</option>
+        <option value="deadline">Deadline soonest</option>
+      </select>
+      <span class="count" id="count"></span>
+    </section>
+
+    <section id="list" aria-live="polite"><div class="notice">Loading…</div></section>
+  </main>
+
+  <script src="assets/jobs.js"></script>
+</body>
+</html>

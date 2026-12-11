@@ -1,0 +1,58 @@
+# Where the search looks. Read by `python -m jobsearch collect`.
+
+# Your careers list. Re-read on every run, so links you add or remove there
+# are picked up automatically.
+list_url: https://arguv.github.io/book/list.html
+
+# Links on the list that are link-checked but NOT searched for jobs.
+# Match is on the host (and optional path prefix). Reason is shown on sources.html.
+skip:
+  freelance:            # gig marketplaces, not jobs; most need a login
+    - upwork.com
+    - freelancer.com
+    - fiverr.com
+    - weblancer.net
+    - freelance.ru
+    - fl.ru
+    - freelancehunt.com
+    - freelancejob.ru
+    - guru.com
+    - peopleperhour.com
+    - contra.com
+    - toptal.com
+    - hubstafftalent.com
+  not_jobs:             # not job listings
+    - crunchbase.com
+    - kickresume.com
+    - eztrackr.app
+    - worldpackers.com
+    - volunteerworld.com
+    - idealist.org
+    - workwave.com
+    - job-hunt.org
+  denied_country:       # sites for countries on the denied list
+    - in.indeed.com
+    - in.talent.com
+    - ssologin.co.in
+  closed:               # service no longer exists
+    - stackoverflow.com/jobs
+  login_or_paid:        # block automated visits or need a paid account
+    - flexjobs.com
+    - glassdoor.com
+
+# Extra feeds searched every run even if they're not on the list
+extra_feeds:
+  - remotive
+  - remoteok
+  - weworkremotely
+  - himalayas
+
+# First run only: ignore posts older than this many days
+first_run_max_age_days: 14
+
+# Most posts handed to the AI in one run (the rest wait for the next run)
+max_candidates_per_run: 80
+
+# Company career pages without a readable feed: how many the AI opens per run,
+# rotating so each gets visited in turn
+browse_per_run: 8

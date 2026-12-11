@@ -1,0 +1,39 @@
+# Secrets (API keys for the LLM scorer and search APIs)
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+
+# Node (if any tooling is added)
+node_modules/
+
+# Logs and temporary files
+logs/
+*.log
+tmp/
+*.tmp
+*.bak
+
+# Local Claude Code settings
+.claude/settings.local.json
+
+# Editors and OS
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+
+# Per-run working files (collect output, AI decisions)
+work/

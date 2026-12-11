@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sources</title>
+  <link rel="stylesheet" href="assets/jobs.css">
+  <style>
+    table.src { width: 100%; border-collapse: collapse; background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); overflow: hidden; font-size: 14px; }
+    .src th, .src td { padding: 8px 12px; text-align: left; border-bottom: 1px solid var(--border); vertical-align: top; }
+    .src th { color: var(--muted); font-size: 12px; text-transform: uppercase; letter-spacing: .04em; background: var(--bg); }
+    .src td.num { text-align: right; font-variant-numeric: tabular-nums; }
+    .src a { text-decoration: none; font-weight: 600; }
+    .src .host { color: var(--muted); font-size: 12px; display: block; }
+    .st { font-size: 11px; font-weight: 700; padding: 2px 8px; border-radius: 999px; text-transform: uppercase; white-space: nowrap; }
+    .st.ok { background: var(--good-soft); color: var(--good); }
+    .st.redirect { background: var(--accent-soft); color: var(--accent); }
+    .st.blocked { background: var(--warn-soft); color: var(--warn); }
+    .st.dead, .st.error { background: var(--bad-soft); color: var(--bad); }
+    .skip { color: var(--muted); font-size: 12px; }
+    .matched { color: var(--good); font-weight: 700; }
+  </style>
+</head>
+<body>
+  <header class="top">
+    <div class="top-inner">
+      <h1>Sources</h1>
+      <nav class="tabs" aria-label="Page">
+        <a href="dev.html">Dev</a>
+        <a href="qa.html">QA</a>
+        <a href="sources.html" aria-current="page">Sources</a>
+      </nav>
+      <div class="run-info">Links checked: <strong id="checked">…</strong> (Yerevan time)</div>
+    </div>
+  </header>
+  <main class="wrap">
+    <section class="stats" aria-label="Summary">
+      <button class="stat good" data-f="ok"><div class="n" id="n-ok">0</div><div class="l">Working</div></button>
+      <button class="stat soon" data-f="blocked"><div class="n" id="n-blocked">0</div><div class="l">Blocked automated visits</div></button>
+      <button class="stat" data-f="dead"><div class="n" id="n-dead" style="color:var(--bad)">0</div><div class="l">Dead or erroring links</div></button>
+      <button class="stat new" data-f="matched"><div class="n" id="n-matched">0</div><div class="l">Sources with saved jobs</div></button>
+    </section>
+    <section class="filters">
+      <input type="search" id="q" placeholder="Search name or link…" aria-label="Search">
+      <select id="f" aria-label="Show">
+        <option value="all">All links</option>
+        <option value="ok">Working</option>
+        <option value="blocked">Blocked</option>
+        <option value="dead">Dead or erroring</option>
+        <option value="skipped">Skipped (not searched)</option>
+        <option value="matched">With saved jobs</option>
+      </select>
+      <span class="count" id="count"></span>
+    </section>
+    <div id="out"><div class="notice">Loading…</div></div>
+  </main>
+  <script>
+  (() => {
+    const $ = (s) => document.querySelector(s);
+    const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+    const safe = (u) => /^https?:\/\//i.test(u || "") ? u : "#";
+    const host = (u) => { try { return new URL(u).hostname.replace(/^www\./, ""); } catch { return ""; } };
+    const fmt = (iso) => new Intl.DateTimeFormat("en-GB", { timeZone: "Asia/Yerevan", day: "numeric", month: "short", hour: "2-digit", minute: "2-digit", hour12: false }).format(new Date(iso));
+    const METHOD = (m) => !m ? "—" : m.startsWith("feed:") ? "job feed" : m === "page links" ? "page scan" : m.split(":")[0] + " API";
+    const SKIP = { freelance: "freelance marketplace", not_jobs: "not a job site", denied_country: "denied country", closed: "service closed", login_or_paid: "login or paid" };
+    let rows = [];
+    const bad = (s) => s.status === "dead" || s.status === "error";
+    function render() {
+      const q = $("#q").value.toLowerCase(), f = $("#f").value;
+      const list = rows.filter((s) => {
+        if (f === "ok" && !(s.status === "ok" || s.status === "redirect")) return false;
+        if (f === "blocked" && s.status !== "blocked") return false;
+        if (f === "dead" && !bad(s)) return false;
+        if (f === "skipped" && !s.skipped) return false;
+        if (f === "matched" && !s.matched_jobs) return false;
+        return !q || (s.name + " " + s.url).toLowerCase().includes(q);
+      });
+      $("#count").textContent = `${list.length} of ${rows.length} links`;
+      $("#out").innerHTML = list.length ? `<table class="src"><thead><tr><th>Source</th><th>Link</th><th>How it's read</th><th class="num">Posts</th><th class="num">Saved jobs</th></tr></thead><tbody>${
+        list.map((s) => `<tr>
+          <td><a href="${esc(safe(s.url))}" target="_blank" rel="noopener noreferrer">${esc(s.name)}</a><span class="host">${esc(host(s.url))}</span></td>
+          <td><span class="st ${esc(s.status)}">${esc(s.status)}</span>${s.http_status ? ` <span class="skip">${esc(s.http_status)}</span>` : ""}${s.final_url ? `<span class="host">→ ${esc(host(s.final_url))}</span>` : ""}</td>
+          <td>${s.skipped ? `<span class="skip">skipped: ${esc(SKIP[s.skipped] || s.skipped)}</span>` : esc(METHOD(s.method))}${s.last_browsed_at ? `<span class="host">opened by AI ${esc(fmt(s.last_browsed_at))}</span>` : ""}</td>
+          <td class="num">${s.posts_found ?? "—"}</td>
+          <td class="num ${s.matched_jobs ? "matched" : ""}">${s.matched_jobs || 0}</td></tr>`).join("")
+      }</tbody></table>` : `<div class="notice">No links match.</div>`;
+    }
+    fetch("data/sources.json", { cache: "no-store" }).then((r) => r.ok ? r.json() : Promise.reject(r.status)).then((d) => {
+      rows = d.sources.sort((a, b) => (b.matched_jobs || 0) - (a.matched_jobs || 0) || bad(b) - bad(a) || a.name.localeCompare(b.name));
+      $("#checked").textContent = fmt(d.checked_at);
+      $("#n-ok").textContent = rows.filter((s) => s.status === "ok" || s.status === "redirect").length;
+      $("#n-blocked").textContent = rows.filter((s) => s.status === "blocked").length;
+      $("#n-dead").textContent = rows.filter(bad).length;
+      $("#n-matched").textContent = rows.filter((s) => s.matched_jobs).length;
+      document.querySelectorAll(".stat").forEach((b) => b.addEventListener("click", () => { $("#f").value = b.dataset.f; render(); }));
+      $("#q").addEventListener("input", render); $("#f").addEventListener("change", render);
+      render();
+    }).catch(() => { $("#out").innerHTML = `<div class="notice">No link check yet. It appears after the first run.</div>`; });
+  })();
+  </script>
+</body>
+</html>

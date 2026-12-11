@@ -1,0 +1,276 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "jobs.schema.json",
+  "title": "Job search results for one role",
+  "description": "Rules in rules/job-data-rules.md. One file per role: data/dev.json, data/qa.json.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "role",
+    "last_search_at",
+    "searches",
+    "jobs"
+  ],
+  "properties": {
+    "role": {
+      "enum": [
+        "dev",
+        "qa"
+      ]
+    },
+    "last_search_at": {
+      "$ref": "#/$defs/datetimeOrNull"
+    },
+    "searches": {
+      "type": "array",
+      "maxItems": 60,
+      "items": {
+        "$ref": "#/$defs/search"
+      }
+    },
+    "jobs": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/job"
+      }
+    }
+  },
+  "$defs": {
+    "datetime": {
+      "type": "string",
+      "format": "date-time",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}(\\.\\d+)?(Z|[+-]\\d{2}:\\d{2})$"
+    },
+    "datetimeOrNull": {
+      "oneOf": [
+        {
+          "$ref": "#/$defs/datetime"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "dateOrNull": {
+      "oneOf": [
+        {
+          "type": "string",
+          "format": "date",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "urlOrNull": {
+      "oneOf": [
+        {
+          "type": "string",
+          "format": "uri",
+          "pattern": "^https?://"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "stringOrNull": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "search": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "searched_at",
+        "sources",
+        "found",
+        "matched",
+        "new"
+      ],
+      "properties": {
+        "searched_at": {
+          "$ref": "#/$defs/datetime"
+        },
+        "sources": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "found": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "matched": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "new": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "errors": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "source",
+              "message"
+            ],
+            "properties": {
+              "source": {
+                "type": "string"
+              },
+              "message": {
+                "type": "string"
+              }
+            }
+          }
+        }
+      }
+    },
+    "job": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "fingerprint",
+        "title",
+        "company",
+        "links",
+        "urls",
+        "posted_date",
+        "deadline_date",
+        "found_at",
+        "last_seen_at",
+        "source",
+        "status"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{40}$"
+        },
+        "fingerprint": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{40}$"
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1
+        },
+        "company": {
+          "type": "string",
+          "minLength": 1
+        },
+        "links": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "official",
+            "secondary"
+          ],
+          "properties": {
+            "official": {
+              "$ref": "#/$defs/urlOrNull"
+            },
+            "secondary": {
+              "$ref": "#/$defs/urlOrNull"
+            }
+          },
+          "anyOf": [
+            {
+              "properties": {
+                "official": {
+                  "type": "string"
+                }
+              }
+            },
+            {
+              "properties": {
+                "secondary": {
+                  "type": "string"
+                }
+              }
+            }
+          ]
+        },
+        "urls": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "format": "uri",
+            "pattern": "^https?://"
+          }
+        },
+        "posted_date": {
+          "$ref": "#/$defs/dateOrNull"
+        },
+        "deadline_date": {
+          "$ref": "#/$defs/dateOrNull"
+        },
+        "found_at": {
+          "$ref": "#/$defs/datetime"
+        },
+        "last_seen_at": {
+          "$ref": "#/$defs/datetime"
+        },
+        "source": {
+          "type": "string",
+          "minLength": 1
+        },
+        "location": {
+          "$ref": "#/$defs/stringOrNull"
+        },
+        "work_mode": {
+          "enum": [
+            "remote",
+            "hybrid",
+            "onsite",
+            null
+          ]
+        },
+        "employment_type": {
+          "$ref": "#/$defs/stringOrNull"
+        },
+        "salary": {
+          "$ref": "#/$defs/stringOrNull"
+        },
+        "score": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 100
+        },
+        "reasons": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "missing": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "status": {
+          "enum": [
+            "new",
+            "active",
+            "expired"
+          ]
+        },
+        "reopened_at": {
+          "$ref": "#/$defs/datetime"
+        }
+      }
+    }
+  }
+}
