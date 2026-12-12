@@ -34,12 +34,6 @@ roles:
   management:
     - Engineering Manager
     - Development Manager
-    - Head of Engineering
-    - Head of Development
-    - Head of Backend
-    - Director of Engineering
-    - VP of Engineering
-    - CTO
 
 title_keywords:
   # Fast filter: a post's title must contain one of these to be considered

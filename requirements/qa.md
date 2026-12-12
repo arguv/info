@@ -35,10 +35,6 @@ roles:
     - Test Manager
     - Quality Manager
     - QA Engineering Manager
-    - Head of QA
-    - Head of Quality
-    - Director of QA
-    - QA Director
 
 title_keywords:
   # Fast filter: a post's title must contain one of these to be considered
@@ -242,7 +238,7 @@ Senior QA / Automation QA engineer with **10+ years in Quality Assurance** (work
 
 ## Weaker matches (score lower, don't drop automatically)
 - Manual-only QA roles (acceptable if senior and well paid)
-- Automation roles that only use JavaScript/TypeScript or Python (Playwright/Cypress) with no Java
+- Automation roles that only use JavaScript/TypeScript or TypeScript or JavaScript or Python (Playwright/Cypress) with no Java
 - Roles that require native-level English
 
 ## Not a match
