@@ -170,7 +170,15 @@ def main(limit_sources: int | None = None) -> None:
         cutoff = today() - dt.timedelta(days=int(cfg.get("first_run_max_age_days", 14)))
 
     # 1. Sources: careers list + extra feeds
-    sources = read_list(cfg["list_url"])
+    # If the list can't be read (no network, blocked), carry on with an empty list so the
+    # run can still do its own web search and merge; data/sources.json is then left as it was.
+    list_error = None
+    try:
+        sources = read_list(cfg["list_url"])
+    except Exception as e:  # noqa: BLE001
+        list_error = f"careers list unreachable: {e}"
+        sources = []
+        print(f"WARNING: {list_error}. Continuing without it.", flush=True)
     if limit_sources:
         sources = sources[:limit_sources]
     for s in sources:
@@ -192,6 +200,8 @@ def main(limit_sources: int | None = None) -> None:
                         {r["method"].split(":")[1] for r in results if (r["method"] or "").startswith("feed:")})
     feed_posts, errors = run_feeds(feed_names)
 
+    if list_error:
+        errors.insert(0, {"source": "careers list", "message": list_error})
     all_posts = [p for r in results for p in r["posts"]] + feed_posts
     errors += [{"source": r["name"], "message": r["error"]} for r in results
                if r["error"] and not r["skip"] and r["status"] in ("error", "dead")]
@@ -312,17 +322,18 @@ def main(limit_sources: int | None = None) -> None:
         "browse": to_browse,
         "candidates": candidates,
     })
-    save_json(DATA / "sources.json", {
-        "checked_at": run_at,
-        "sources": [{
-            "name": r["name"], "url": r["url"], "status": r["status"], "http_status": r["http_status"],
-            "final_url": r["final_url"] if r["status"] == "redirect" else None,
-            "skipped": r["skip"], "method": r["method"],
-            "posts_found": len(r["posts"]) if not (r["method"] or "").startswith("feed:") else None,
-            "last_browsed_at": old_sources.get(r["url"], {}).get("last_browsed_at"),
-            "matched_jobs": old_sources.get(r["url"], {}).get("matched_jobs", 0),
-        } for r in results],
-    })
+    if not list_error:
+        save_json(DATA / "sources.json", {
+            "checked_at": run_at,
+            "sources": [{
+                "name": r["name"], "url": r["url"], "status": r["status"], "http_status": r["http_status"],
+                "final_url": r["final_url"] if r["status"] == "redirect" else None,
+                "skipped": r["skip"], "method": r["method"],
+                "posts_found": len(r["posts"]) if not (r["method"] or "").startswith("feed:") else None,
+                "last_browsed_at": old_sources.get(r["url"], {}).get("last_browsed_at"),
+                "matched_jobs": old_sources.get(r["url"], {}).get("matched_jobs", 0),
+            } for r in results],
+        })
 
     print(f"posts found: {len(done_keys)} | already stored: {sum(len(v) for v in seen_again.values())} "
           f"| new for the AI: {len(candidates)} (+{deferred} deferred) | pre-filtered out: {prefiltered} "

@@ -18,7 +18,10 @@ The careers list (https://arguv.github.io/book/list.html) is **extra help only**
 ```
 
 This contacts many websites, so run it outside the sandbox. It writes `work/collect.json`: posts found on the careers list, public hiring systems and a few remote-job feeds.
-If it fails completely (for example, no internet), stop and report. Don't commit anything.
+If running it outside the sandbox is refused or not possible, run it inside the sandbox instead. If it can't reach the careers list, it still writes `work/collect.json` (with few or no candidates) and leaves `data/sources.json` as it was.
+
+**Don't stop when collect gets little or nothing.** Go on with step 2: your own web search is the main source anyway. Mention the collect problem in the report.
+Stop without committing only if `work/collect.json` wasn't written at all, or if web search doesn't work either.
 
 ## 2. Search on your own (the main step)
 

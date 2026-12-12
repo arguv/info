@@ -1,7 +1,172 @@
 {
   "role": "dev",
-  "last_search_at": "2026-12-11T13:34:17+04:00",
+  "last_search_at": "2026-12-12T18:39:18+04:00",
   "searches": [
+    {
+      "searched_at": "2026-12-12T18:39:18+04:00",
+      "sources": [
+        "Addevice",
+        "Align Technology",
+        "Apollo GraphQL",
+        "ArCa",
+        "Arc.dev",
+        "Armtechblog",
+        "Authentic Jobs",
+        "Backblaze",
+        "BeyondTrust",
+        "Bonapolia",
+        "Built In",
+        "Censys",
+        "Cerebras",
+        "Close",
+        "Coalition Technologies",
+        "Coinbase",
+        "Commit",
+        "CoreWeave",
+        "Cornelis Networks",
+        "Crossover",
+        "Crusoe",
+        "Cryptocurrency Jobs",
+        "Current",
+        "Customer.io",
+        "DailyRemote",
+        "Databento",
+        "Dice",
+        "Digitain",
+        "Doximity",
+        "Dribbble Jobs",
+        "Dropzone AI",
+        "Dynamite Jobs",
+        "EPAM",
+        "EU Remote Jobs",
+        "Eneba",
+        "Eurodyn",
+        "Evoca",
+        "Evolve",
+        "Fingerprint",
+        "Firebird",
+        "Fireworks AI",
+        "Flatworld",
+        "Foorilla",
+        "Fortra",
+        "Freedom Finance Armenia",
+        "Freehire",
+        "Fundraise Up",
+        "Gamingtec",
+        "GitLab",
+        "GlobalDev",
+        "GuidePoint Security",
+        "Hammerspace",
+        "Himalayas Engineer",
+        "Himalayas Jobs",
+        "Himalayas PHP",
+        "Himalayas Python",
+        "HireHi",
+        "Hirify PHP",
+        "Honeycomb",
+        "Hud",
+        "Humain Dev Systems",
+        "Hyperbolic",
+        "Instacart",
+        "Intetics",
+        "JS Remotely",
+        "Jobgether DEV",
+        "Jobgether QA",
+        "Jobnewspost",
+        "Jobspresso",
+        "Jooble DEV",
+        "Jooble QA",
+        "JustRemote",
+        "Kake",
+        "Kin",
+        "Krisp",
+        "Lambda US",
+        "LaraJobs",
+        "Lightning AI",
+        "Mac's List",
+        "Metabase",
+        "Microchip",
+        "Motu Novu",
+        "N-iX",
+        "NRGaming",
+        "Naghashyan",
+        "Nextcloud",
+        "Nextstack",
+        "Oxide Computer",
+        "Phantom",
+        "Pivotal Health",
+        "Playrix",
+        "Playsource",
+        "PowerToFly",
+        "Provectus",
+        "Pure Storage",
+        "RVC",
+        "RaccoonSoft",
+        "Redcore",
+        "Remote 100k",
+        "Remote Backend Jobs",
+        "Remote Backend Jobs PHP",
+        "Remote Backend Jobs Python",
+        "Remote Hunt DEC",
+        "Remote Hunt QA",
+        "Remote Nomad Jobs",
+        "Remote OK",
+        "Remote Rocketship",
+        "Remote.co",
+        "RemoteHunter PHP",
+        "RemoteHunter Python",
+        "RemoteLeaf",
+        "RemoteOtter",
+        "RemoteWorkMate",
+        "Remotes",
+        "Remotive",
+        "Rocket Systems",
+        "Rockinrole",
+        "Root",
+        "RunPod",
+        "SCAYLE",
+        "SambaNova",
+        "SiGMA World",
+        "Sidecar Health",
+        "SkipTheDrive",
+        "Smartcat",
+        "SoftConstruct",
+        "Stedi",
+        "Supabase",
+        "TUMO",
+        "Talanto DEV",
+        "Talanto QA",
+        "TensorWave",
+        "Tether",
+        "Thumbtack",
+        "Trivago",
+        "TrueUp",
+        "Victra",
+        "Virtual Vocations",
+        "Vultr",
+        "WEKA",
+        "We Work Remotely",
+        "Webiz",
+        "Wellfound",
+        "Whatnot",
+        "Whitesnake",
+        "Workable",
+        "Workew",
+        "Working Nomads",
+        "Workx",
+        "Xsolla",
+        "YozmaTech",
+        "himalayas",
+        "iGaming Hunt",
+        "remoteok",
+        "remotive",
+        "weworkremotely",
+        "web search"
+      ],
+      "found": 3224,
+      "matched": 4,
+      "new": 4
+    },
     {
       "searched_at": "2026-12-11T13:34:17+04:00",
       "sources": [
@@ -170,6 +335,135 @@
   ],
   "jobs": [
     {
+      "id": "0aefeb831ed3648c6a6409ad1312f6214b126c8f",
+      "fingerprint": "ef7100edacccef8f47359f1952e5a27eb93e7c24",
+      "title": "PHP Developer (Flex-Time, Remote/Global)",
+      "company": "Motu Novu LLC",
+      "links": {
+        "official": null,
+        "secondary": "https://hirehi.ru/development/php-developer-flex-time-remote-global-362480"
+      },
+      "urls": [
+        "https://hirehi.ru/development/php-developer-flex-time-remote-global-362480"
+      ],
+      "posted_date": "2026-12-10",
+      "deadline_date": null,
+      "found_at": "2026-12-12T18:39:18+04:00",
+      "last_seen_at": "2026-12-12T18:39:18+04:00",
+      "source": "HireHi",
+      "location": "Remote (Global)",
+      "work_mode": "remote",
+      "employment_type": "Contract, part-time",
+      "salary": "$35–50/hour",
+      "score": 63,
+      "reasons": [
+        "Remote worldwide (Armenia allowed)",
+        "PHP + Symfony",
+        "English B2 asked"
+      ],
+      "missing": [
+        "Part-time 15–25 h/week, independent contractor"
+      ],
+      "status": "new"
+    },
+    {
+      "id": "a676b8230ce1505f6e6c56e2b96bc6cb5864ef96",
+      "fingerprint": "5236cc3d64de0878f374f5f9af0394fabc33ed22",
+      "title": "PHP/MySQL Developer – Business Web Application (Contract)",
+      "company": "Chang-Sam Corporate Solutions",
+      "links": {
+        "official": null,
+        "secondary": "https://hirehi.ru/development/php-mysql-developer-business-web-application-contract-311325"
+      },
+      "urls": [
+        "https://hirehi.ru/development/php-mysql-developer-business-web-application-contract-311325"
+      ],
+      "posted_date": "2026-11-29",
+      "deadline_date": null,
+      "found_at": "2026-12-12T18:39:18+04:00",
+      "last_seen_at": "2026-12-12T18:39:18+04:00",
+      "source": "HireHi",
+      "location": "Remote (any country)",
+      "work_mode": "remote",
+      "employment_type": "Contract",
+      "salary": null,
+      "score": 60,
+      "reasons": [
+        "Remote, open to any country",
+        "Core PHP + MySQL",
+        "Overlap with GMT+4 = Yerevan time"
+      ],
+      "missing": [
+        "Contract handover project, not permanent",
+        "HR/payroll domain"
+      ],
+      "status": "new"
+    },
+    {
+      "id": "b15111caa8624572a5fcb45b09484f6a20b871c5",
+      "fingerprint": "117f8c896651bfadd5cd9ea5bc2174b7dabcb0dc",
+      "title": "PHP Developer (payment gateway)",
+      "company": "Jobgether (client: fintech)",
+      "links": {
+        "official": null,
+        "secondary": "https://remotebackendjobs.com/cmxhrk5q603uj6f11rmvtrg33-php-developer"
+      },
+      "urls": [
+        "https://remotebackendjobs.com/cmxhrk5q603uj6f11rmvtrg33-php-developer"
+      ],
+      "posted_date": "2026-12-10",
+      "deadline_date": null,
+      "found_at": "2026-12-12T18:39:18+04:00",
+      "last_seen_at": "2026-12-12T18:39:18+04:00",
+      "source": "Remote Backend Jobs",
+      "location": "Worldwide",
+      "work_mode": "remote",
+      "employment_type": "Full-time",
+      "salary": null,
+      "score": 76,
+      "reasons": [
+        "Fully remote, worldwide",
+        "5+ years PHP 8, Clean Architecture/DDD",
+        "MySQL, Redis, payment integrations"
+      ],
+      "missing": [
+        "Employer name hidden behind Jobgether"
+      ],
+      "status": "new"
+    },
+    {
+      "id": "61527009b85ee1a4c3866811ac78fec90167339c",
+      "fingerprint": "d5c755d30d32c0ceec84e57f6d9f5349e94b420b",
+      "title": "Senior Backend Developer (PHP)",
+      "company": "Gamingtec",
+      "links": {
+        "official": "https://gamingtec.com/careers/senior-php-developer",
+        "secondary": null
+      },
+      "urls": [
+        "https://gamingtec.com/careers/senior-php-developer"
+      ],
+      "posted_date": "2026-09-11",
+      "deadline_date": null,
+      "found_at": "2026-12-12T18:39:18+04:00",
+      "last_seen_at": "2026-12-12T18:39:18+04:00",
+      "source": "web search",
+      "location": "Yerevan, Armenia (also London, Limassol, Tbilisi)",
+      "work_mode": null,
+      "employment_type": "Full-time",
+      "salary": null,
+      "score": 86,
+      "reasons": [
+        "iGaming platform",
+        "Laravel + Symfony, PHP 8",
+        "Yerevan office listed"
+      ],
+      "missing": [
+        "MongoDB/ELK nice-to-have"
+      ],
+      "status": "new"
+    },
+    {
       "id": "8fa701c3afe3c11b0e7195899fa3ac0211f06934",
       "fingerprint": "2ca2eaa9f5b0eb903df43f47358a75b0563ee7d4",
       "title": "Senior PHP Developer (Программист PHP)",
@@ -198,7 +492,7 @@
       "missing": [
         "Details only visible after login: check stack and whether remote from Armenia is allowed"
       ],
-      "status": "new"
+      "status": "active"
     },
     {
       "id": "3d018f63dfdfe82baa6c6e9bb0dfb03ed495bd01",
@@ -215,7 +509,7 @@
       "posted_date": "2026-12-03",
       "deadline_date": null,
       "found_at": "2026-12-11T13:34:17+04:00",
-      "last_seen_at": "2026-12-11T13:34:17+04:00",
+      "last_seen_at": "2026-12-12T18:39:18+04:00",
       "source": "Hirify PHP",
       "location": "Remote (Global)",
       "work_mode": "remote",
@@ -232,7 +526,7 @@
         "Outsourcing model",
         "Company name hidden"
       ],
-      "status": "new"
+      "status": "active"
     },
     {
       "id": "16ae92e9e761c92354c07e82f9b14c9502e9580e",
@@ -249,7 +543,7 @@
       "posted_date": "2026-12-01",
       "deadline_date": null,
       "found_at": "2026-12-11T13:34:17+04:00",
-      "last_seen_at": "2026-12-11T13:34:17+04:00",
+      "last_seen_at": "2026-12-12T18:39:18+04:00",
       "source": "Hirify PHP",
       "location": "Remote (Global)",
       "work_mode": "remote",
@@ -267,7 +561,7 @@
         "Company name hidden",
         "Salary not stated"
       ],
-      "status": "new"
+      "status": "active"
     },
     {
       "id": "5a62957236ebb8d8101ba2ee5fe2feab266f8f01",
@@ -300,7 +594,7 @@
       "missing": [
         "Listed as Vilnius, Lithuania: remote may be limited to Lithuania; check before applying"
       ],
-      "status": "new"
+      "status": "active"
     }
   ]
 }

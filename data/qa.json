@@ -1,7 +1,172 @@
 {
   "role": "qa",
-  "last_search_at": "2026-12-11T13:34:17+04:00",
+  "last_search_at": "2026-12-12T18:39:18+04:00",
   "searches": [
+    {
+      "searched_at": "2026-12-12T18:39:18+04:00",
+      "sources": [
+        "Addevice",
+        "Align Technology",
+        "Apollo GraphQL",
+        "ArCa",
+        "Arc.dev",
+        "Armtechblog",
+        "Authentic Jobs",
+        "Backblaze",
+        "BeyondTrust",
+        "Bonapolia",
+        "Built In",
+        "Censys",
+        "Cerebras",
+        "Close",
+        "Coalition Technologies",
+        "Coinbase",
+        "Commit",
+        "CoreWeave",
+        "Cornelis Networks",
+        "Crossover",
+        "Crusoe",
+        "Cryptocurrency Jobs",
+        "Current",
+        "Customer.io",
+        "DailyRemote",
+        "Databento",
+        "Dice",
+        "Digitain",
+        "Doximity",
+        "Dribbble Jobs",
+        "Dropzone AI",
+        "Dynamite Jobs",
+        "EPAM",
+        "EU Remote Jobs",
+        "Eneba",
+        "Eurodyn",
+        "Evoca",
+        "Evolve",
+        "Fingerprint",
+        "Firebird",
+        "Fireworks AI",
+        "Flatworld",
+        "Foorilla",
+        "Fortra",
+        "Freedom Finance Armenia",
+        "Freehire",
+        "Fundraise Up",
+        "Gamingtec",
+        "GitLab",
+        "GlobalDev",
+        "GuidePoint Security",
+        "Hammerspace",
+        "Himalayas Engineer",
+        "Himalayas Jobs",
+        "Himalayas PHP",
+        "Himalayas Python",
+        "HireHi",
+        "Hirify PHP",
+        "Honeycomb",
+        "Hud",
+        "Humain Dev Systems",
+        "Hyperbolic",
+        "Instacart",
+        "Intetics",
+        "JS Remotely",
+        "Jobgether DEV",
+        "Jobgether QA",
+        "Jobnewspost",
+        "Jobspresso",
+        "Jooble DEV",
+        "Jooble QA",
+        "JustRemote",
+        "Kake",
+        "Kin",
+        "Krisp",
+        "Lambda US",
+        "LaraJobs",
+        "Lightning AI",
+        "Mac's List",
+        "Metabase",
+        "Microchip",
+        "Motu Novu",
+        "N-iX",
+        "NRGaming",
+        "Naghashyan",
+        "Nextcloud",
+        "Nextstack",
+        "Oxide Computer",
+        "Phantom",
+        "Pivotal Health",
+        "Playrix",
+        "Playsource",
+        "PowerToFly",
+        "Provectus",
+        "Pure Storage",
+        "RVC",
+        "RaccoonSoft",
+        "Redcore",
+        "Remote 100k",
+        "Remote Backend Jobs",
+        "Remote Backend Jobs PHP",
+        "Remote Backend Jobs Python",
+        "Remote Hunt DEC",
+        "Remote Hunt QA",
+        "Remote Nomad Jobs",
+        "Remote OK",
+        "Remote Rocketship",
+        "Remote.co",
+        "RemoteHunter PHP",
+        "RemoteHunter Python",
+        "RemoteLeaf",
+        "RemoteOtter",
+        "RemoteWorkMate",
+        "Remotes",
+        "Remotive",
+        "Rocket Systems",
+        "Rockinrole",
+        "Root",
+        "RunPod",
+        "SCAYLE",
+        "SambaNova",
+        "SiGMA World",
+        "Sidecar Health",
+        "SkipTheDrive",
+        "Smartcat",
+        "SoftConstruct",
+        "Stedi",
+        "Supabase",
+        "TUMO",
+        "Talanto DEV",
+        "Talanto QA",
+        "TensorWave",
+        "Tether",
+        "Thumbtack",
+        "Trivago",
+        "TrueUp",
+        "Victra",
+        "Virtual Vocations",
+        "Vultr",
+        "WEKA",
+        "We Work Remotely",
+        "Webiz",
+        "Wellfound",
+        "Whatnot",
+        "Whitesnake",
+        "Workable",
+        "Workew",
+        "Working Nomads",
+        "Workx",
+        "Xsolla",
+        "YozmaTech",
+        "himalayas",
+        "iGaming Hunt",
+        "remoteok",
+        "remotive",
+        "weworkremotely",
+        "web search"
+      ],
+      "found": 3224,
+      "matched": 3,
+      "new": 3
+    },
     {
       "searched_at": "2026-12-11T13:34:17+04:00",
       "sources": [
@@ -170,6 +335,105 @@
   ],
   "jobs": [
     {
+      "id": "a3aee2d1409b4914f1811d9d210d73e376c75268",
+      "fingerprint": "9fd89f75cc0c14ba98ddf6038f5e424e481bd965",
+      "title": "QA Engineer",
+      "company": "Equiti",
+      "links": {
+        "official": null,
+        "secondary": "https://staff.am/jobs/quality-assurance/qa-engineer-1740"
+      },
+      "urls": [
+        "https://staff.am/jobs/quality-assurance/qa-engineer-1740"
+      ],
+      "posted_date": null,
+      "deadline_date": "2026-12-20",
+      "found_at": "2026-12-12T18:39:18+04:00",
+      "last_seen_at": "2026-12-12T18:39:18+04:00",
+      "source": "staff.am",
+      "location": "Yerevan, Armenia",
+      "work_mode": "onsite",
+      "employment_type": "Full-time",
+      "salary": null,
+      "score": 66,
+      "reasons": [
+        "Yerevan office, fintech",
+        "Automation + manual + API + load testing",
+        "Selenium/Playwright, SQL, CI/CD"
+      ],
+      "missing": [
+        "Automation in JS/TypeScript, not Java"
+      ],
+      "status": "new"
+    },
+    {
+      "id": "d6ef87dd0438f2b645d75ed3b2f799f57b6eb3d6",
+      "fingerprint": "5e4bcb5fb234e292122f9f547e4c2498f58ed8e4",
+      "title": "QA Automation Engineer",
+      "company": "Insight Armenia",
+      "links": {
+        "official": null,
+        "secondary": "https://staff.am/jobs/quality-assurance/qa-automation-engineer-560"
+      },
+      "urls": [
+        "https://staff.am/jobs/quality-assurance/qa-automation-engineer-560"
+      ],
+      "posted_date": null,
+      "deadline_date": "2026-12-23",
+      "found_at": "2026-12-12T18:39:18+04:00",
+      "last_seen_at": "2026-12-12T18:39:18+04:00",
+      "source": "staff.am",
+      "location": "Yerevan, Armenia",
+      "work_mode": null,
+      "employment_type": "Full-time",
+      "salary": null,
+      "score": 62,
+      "reasons": [
+        "Yerevan",
+        "Senior-level automation ownership, CI/CD",
+        "Web + API testing"
+      ],
+      "missing": [
+        "Playwright + TypeScript",
+        "Mobile automation (Appium)",
+        "AI agent testing"
+      ],
+      "status": "new"
+    },
+    {
+      "id": "b1da342e32fc442ab5d3483b9faca3be4e687b82",
+      "fingerprint": "74721af18c0729da33d5995543a3d8d8a06bb891",
+      "title": "Automation QA Engineer",
+      "company": "Imagine Live (Digitain Group)",
+      "links": {
+        "official": null,
+        "secondary": "https://staff.am/jobs/quality-assurance/automation-qa-engineer-imagine-live-25"
+      },
+      "urls": [
+        "https://staff.am/jobs/quality-assurance/automation-qa-engineer-imagine-live-25"
+      ],
+      "posted_date": null,
+      "deadline_date": "2027-01-08",
+      "found_at": "2026-12-12T18:39:18+04:00",
+      "last_seen_at": "2026-12-12T18:39:18+04:00",
+      "source": "staff.am",
+      "location": "Yerevan, Armenia",
+      "work_mode": null,
+      "employment_type": "Full-time",
+      "salary": null,
+      "score": 62,
+      "reasons": [
+        "iGaming (live casino)",
+        "Yerevan",
+        "E2E + API automation, page objects"
+      ],
+      "missing": [
+        "Playwright/Cypress with JS/TypeScript",
+        "Mid level (2+ years)"
+      ],
+      "status": "new"
+    },
+    {
       "id": "81edcdcdc924f9ac6470e6ca5cd0fcfb019ba639",
       "fingerprint": "b47944812a7d34054c8faeb62acd009f0b4528bf",
       "title": "Senior QA Engineer",
@@ -184,7 +448,7 @@
       "posted_date": null,
       "deadline_date": null,
       "found_at": "2026-12-11T13:34:17+04:00",
-      "last_seen_at": "2026-12-11T13:34:17+04:00",
+      "last_seen_at": "2026-12-12T18:39:18+04:00",
       "source": "Kake",
       "location": "Remote",
       "work_mode": "remote",
@@ -200,7 +464,7 @@
         "Exact allowed countries not stated",
         "Talent network rather than a single employer"
       ],
-      "status": "new"
+      "status": "active"
     },
     {
       "id": "ad183a40d9d7c29ac2c5b519f460f0d5f7319857",
@@ -231,7 +495,7 @@
       "missing": [
         "Details only visible after login: check stack and whether remote from Armenia is allowed"
       ],
-      "status": "new"
+      "status": "active"
     },
     {
       "id": "c78a7fff26d7432a7d112426886c495f469c48d2",
@@ -248,7 +512,7 @@
       "posted_date": "2026-11-10",
       "deadline_date": null,
       "found_at": "2026-12-11T13:34:17+04:00",
-      "last_seen_at": "2026-12-11T13:34:17+04:00",
+      "last_seen_at": "2026-12-12T18:39:18+04:00",
       "source": "Fortra",
       "location": "Armenia",
       "work_mode": "remote",
@@ -264,7 +528,7 @@
       "missing": [
         "Java not listed; Python/Playwright stack"
       ],
-      "status": "new"
+      "status": "active"
     },
     {
       "id": "251ecd4a9bf4929239bd38915597912270021697",
@@ -281,7 +545,7 @@
       "posted_date": "2026-11-10",
       "deadline_date": null,
       "found_at": "2026-12-11T13:34:17+04:00",
-      "last_seen_at": "2026-12-11T13:34:17+04:00",
+      "last_seen_at": "2026-12-12T18:39:18+04:00",
       "source": "Fortra",
       "location": "Armenia",
       "work_mode": "remote",
@@ -297,7 +561,7 @@
       "missing": [
         "Java not listed; Python/Playwright stack"
       ],
-      "status": "new"
+      "status": "active"
     },
     {
       "id": "d835780365e1b96b3905e8773631f04dd684b694",
@@ -330,7 +594,7 @@
         "Uses Python"
       ],
       "missing": [],
-      "status": "new"
+      "status": "active"
     },
     {
       "id": "21bd8924c275c7b4b9c60cc243a52407d13d26bb",
@@ -363,7 +627,7 @@
         "Uses SQL"
       ],
       "missing": [],
-      "status": "new"
+      "status": "active"
     }
   ]
 }
