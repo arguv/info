@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-12T18:39:18+04:00",
+  "updated_at": "2026-12-13T18:05:55+04:00",
   "requirements_hash": {
-    "dev": "d2643c70ddc608db8ee5e3de8f8f28c4ba642ccc",
-    "qa": "82319d1a096036e4612c7a1100d36c136674cc4c"
+    "dev": "2dd86e397316856944b3e645e7ee38ffd8fde48c",
+    "qa": "359b954218497a012e0812654aa1b36ee72d177a"
   },
   "sources": {},
   "entries": {
@@ -358,11 +358,11 @@
       "url": "https://hirehi.ru/vacancies/qa-automation",
       "fingerprint": "8fd11bbe5aa07aee00ddbe09e9cab5d0e582ce6e",
       "first_seen": "2026-12-11T13:34:17+04:00",
-      "last_seen": "2026-12-11T13:34:17+04:00",
+      "last_seen": "2026-12-13T18:05:55+04:00",
       "decisions": {
         "qa": {
           "result": "rejected",
-          "requirements_hash": "82319d1a096036e4612c7a1100d36c136674cc4c"
+          "requirements_hash": "359b954218497a012e0812654aa1b36ee72d177a"
         }
       }
     },
@@ -382,11 +382,11 @@
       "url": "https://remotebackendjobs.com/cmx3m0mp500fr17jzkyrqsz41-i-cpt-0001-php-developer-wordpress",
       "fingerprint": "9a99fe161d15471bd0fe9e563d3659af16f544c0",
       "first_seen": "2026-12-11T13:34:17+04:00",
-      "last_seen": "2026-12-11T13:34:17+04:00",
+      "last_seen": "2026-12-13T18:05:55+04:00",
       "decisions": {
         "dev": {
           "result": "rejected",
-          "requirements_hash": "d2643c70ddc608db8ee5e3de8f8f28c4ba642ccc"
+          "requirements_hash": "2dd86e397316856944b3e645e7ee38ffd8fde48c"
         }
       }
     },
@@ -394,11 +394,11 @@
       "url": "https://test.io/",
       "fingerprint": "0f1e83d22b8e4f0fd7464aa0396201235f322098",
       "first_seen": "2026-12-11T13:34:17+04:00",
-      "last_seen": "2026-12-11T13:34:17+04:00",
+      "last_seen": "2026-12-13T18:05:55+04:00",
       "decisions": {
         "qa": {
           "result": "rejected",
-          "requirements_hash": "82319d1a096036e4612c7a1100d36c136674cc4c"
+          "requirements_hash": "359b954218497a012e0812654aa1b36ee72d177a"
         }
       }
     },
@@ -406,11 +406,11 @@
       "url": "https://app.testedrecruits.com/posting/16869",
       "fingerprint": "be4ec13443bb4d8a3352a960b21214a6cd274f66",
       "first_seen": "2026-12-11T13:34:17+04:00",
-      "last_seen": "2026-12-11T13:34:17+04:00",
+      "last_seen": "2026-12-13T18:05:55+04:00",
       "decisions": {
         "dev": {
           "result": "rejected",
-          "requirements_hash": "d2643c70ddc608db8ee5e3de8f8f28c4ba642ccc"
+          "requirements_hash": "2dd86e397316856944b3e645e7ee38ffd8fde48c"
         }
       }
     },
@@ -454,11 +454,11 @@
       "url": "https://jobnewspost.com/jobs/laravel-developer-full-time-remote-job-20-hour",
       "fingerprint": "155634b1c47dfb4a5368fb5a191213f302b85d12",
       "first_seen": "2026-12-11T13:34:17+04:00",
-      "last_seen": "2026-12-11T13:34:17+04:00",
+      "last_seen": "2026-12-13T18:05:55+04:00",
       "decisions": {
         "dev": {
           "result": "rejected",
-          "requirements_hash": "d2643c70ddc608db8ee5e3de8f8f28c4ba642ccc"
+          "requirements_hash": "2dd86e397316856944b3e645e7ee38ffd8fde48c"
         }
       }
     },
@@ -466,11 +466,11 @@
       "url": "https://jobnewspost.com/jobs/full-stack-web-developer-node-js-php-remote",
       "fingerprint": "fe59bba4eaeb894abdac9a979979d4f68a9dcc66",
       "first_seen": "2026-12-11T13:34:17+04:00",
-      "last_seen": "2026-12-11T13:34:17+04:00",
+      "last_seen": "2026-12-13T18:05:55+04:00",
       "decisions": {
         "dev": {
           "result": "rejected",
-          "requirements_hash": "d2643c70ddc608db8ee5e3de8f8f28c4ba642ccc"
+          "requirements_hash": "2dd86e397316856944b3e645e7ee38ffd8fde48c"
         }
       }
     },
@@ -502,11 +502,11 @@
       "url": "https://wd5.myworkdaysite.com/en-US/recruiting/microchiphr/External/job/Germany---Heilbronn-MCHP/Senior-Test-Engineer-1_R4952-26",
       "fingerprint": "8edf36a6e2018c5eb3833f52e8c1c96f26c6af4c",
       "first_seen": "2026-12-11T13:34:17+04:00",
-      "last_seen": "2026-12-11T13:34:17+04:00",
+      "last_seen": "2026-12-13T18:05:55+04:00",
       "decisions": {
         "qa": {
           "result": "rejected",
-          "requirements_hash": "82319d1a096036e4612c7a1100d36c136674cc4c"
+          "requirements_hash": "359b954218497a012e0812654aa1b36ee72d177a"
         }
       }
     },
@@ -646,11 +646,11 @@
       "url": "https://hirehi.ru/development/php-backend-developer-373734",
       "fingerprint": "7b3a960b4b19b6009d40933b13f81f160e78695e",
       "first_seen": "2026-12-12T18:39:18+04:00",
-      "last_seen": "2026-12-12T18:39:18+04:00",
+      "last_seen": "2026-12-13T18:05:55+04:00",
       "decisions": {
         "dev": {
           "result": "rejected",
-          "requirements_hash": "d2643c70ddc608db8ee5e3de8f8f28c4ba642ccc"
+          "requirements_hash": "2dd86e397316856944b3e645e7ee38ffd8fde48c"
         }
       }
     },
@@ -658,11 +658,11 @@
       "url": "https://hirehi.ru/development/b2b-php-developer-373655",
       "fingerprint": "a44ec49a32a25fab71b1a42142c6641a6c229107",
       "first_seen": "2026-12-12T18:39:18+04:00",
-      "last_seen": "2026-12-12T18:39:18+04:00",
+      "last_seen": "2026-12-13T18:05:55+04:00",
       "decisions": {
         "dev": {
           "result": "rejected",
-          "requirements_hash": "d2643c70ddc608db8ee5e3de8f8f28c4ba642ccc"
+          "requirements_hash": "2dd86e397316856944b3e645e7ee38ffd8fde48c"
         }
       }
     },
@@ -670,11 +670,11 @@
       "url": "https://hirehi.ru/development/freelance-php-laravel-developer-notmyjob-373530",
       "fingerprint": "01114d71fb38da0e8bb888aeaa0f37cb07305c9c",
       "first_seen": "2026-12-12T18:39:18+04:00",
-      "last_seen": "2026-12-12T18:39:18+04:00",
+      "last_seen": "2026-12-13T18:05:55+04:00",
       "decisions": {
         "dev": {
           "result": "rejected",
-          "requirements_hash": "d2643c70ddc608db8ee5e3de8f8f28c4ba642ccc"
+          "requirements_hash": "2dd86e397316856944b3e645e7ee38ffd8fde48c"
         }
       }
     },
@@ -682,11 +682,11 @@
       "url": "https://hirehi.ru/development/backend-engineer-php-370191",
       "fingerprint": "daecd464615f1bb18d2811da1fceab40823a15c1",
       "first_seen": "2026-12-12T18:39:18+04:00",
-      "last_seen": "2026-12-12T18:39:18+04:00",
+      "last_seen": "2026-12-13T18:05:55+04:00",
       "decisions": {
         "dev": {
           "result": "rejected",
-          "requirements_hash": "d2643c70ddc608db8ee5e3de8f8f28c4ba642ccc"
+          "requirements_hash": "2dd86e397316856944b3e645e7ee38ffd8fde48c"
         }
       }
     },
@@ -694,11 +694,11 @@
       "url": "https://hirehi.ru/development/php-engineer-368794",
       "fingerprint": "7eebb5d32577c7797254aa5ebf3089efc0d64e1d",
       "first_seen": "2026-12-12T18:39:18+04:00",
-      "last_seen": "2026-12-12T18:39:18+04:00",
+      "last_seen": "2026-12-13T18:05:55+04:00",
       "decisions": {
         "dev": {
           "result": "rejected",
-          "requirements_hash": "d2643c70ddc608db8ee5e3de8f8f28c4ba642ccc"
+          "requirements_hash": "2dd86e397316856944b3e645e7ee38ffd8fde48c"
         }
       }
     },
@@ -706,11 +706,11 @@
       "url": "https://hirehi.ru/development/php-wordpress-developer-366533",
       "fingerprint": "9f732155a3c5d0e93a621d2a3aec06bf9815a50c",
       "first_seen": "2026-12-12T18:39:18+04:00",
-      "last_seen": "2026-12-12T18:39:18+04:00",
+      "last_seen": "2026-12-13T18:05:55+04:00",
       "decisions": {
         "dev": {
           "result": "rejected",
-          "requirements_hash": "d2643c70ddc608db8ee5e3de8f8f28c4ba642ccc"
+          "requirements_hash": "2dd86e397316856944b3e645e7ee38ffd8fde48c"
         }
       }
     },
@@ -718,11 +718,11 @@
       "url": "https://hirehi.ru/development/backend-engineer-php-364799",
       "fingerprint": "11479145ccaab53dbcedd1563365bfe55ef8c2d9",
       "first_seen": "2026-12-12T18:39:18+04:00",
-      "last_seen": "2026-12-12T18:39:18+04:00",
+      "last_seen": "2026-12-13T18:05:55+04:00",
       "decisions": {
         "dev": {
           "result": "rejected",
-          "requirements_hash": "d2643c70ddc608db8ee5e3de8f8f28c4ba642ccc"
+          "requirements_hash": "2dd86e397316856944b3e645e7ee38ffd8fde48c"
         }
       }
     },
@@ -730,11 +730,11 @@
       "url": "https://hirehi.ru/development/php-engineer-364128",
       "fingerprint": "b204dd71e5118505f03ec2feb5ccb0f9b7be755b",
       "first_seen": "2026-12-12T18:39:18+04:00",
-      "last_seen": "2026-12-12T18:39:18+04:00",
+      "last_seen": "2026-12-13T18:05:55+04:00",
       "decisions": {
         "dev": {
           "result": "rejected",
-          "requirements_hash": "d2643c70ddc608db8ee5e3de8f8f28c4ba642ccc"
+          "requirements_hash": "2dd86e397316856944b3e645e7ee38ffd8fde48c"
         }
       }
     },
@@ -754,11 +754,11 @@
       "url": "https://hirehi.ru/development/backend-engineer-php-361961",
       "fingerprint": "11479145ccaab53dbcedd1563365bfe55ef8c2d9",
       "first_seen": "2026-12-12T18:39:18+04:00",
-      "last_seen": "2026-12-12T18:39:18+04:00",
+      "last_seen": "2026-12-13T18:05:55+04:00",
       "decisions": {
         "dev": {
           "result": "rejected",
-          "requirements_hash": "d2643c70ddc608db8ee5e3de8f8f28c4ba642ccc"
+          "requirements_hash": "2dd86e397316856944b3e645e7ee38ffd8fde48c"
         }
       }
     },
@@ -766,11 +766,11 @@
       "url": "https://hirehi.ru/development/php-engineer-with-ai-llm-361756",
       "fingerprint": "d1ce8b794c05fdeda7415cf9cd3d1fdae27409f3",
       "first_seen": "2026-12-12T18:39:18+04:00",
-      "last_seen": "2026-12-12T18:39:18+04:00",
+      "last_seen": "2026-12-13T18:05:55+04:00",
       "decisions": {
         "dev": {
           "result": "rejected",
-          "requirements_hash": "d2643c70ddc608db8ee5e3de8f8f28c4ba642ccc"
+          "requirements_hash": "2dd86e397316856944b3e645e7ee38ffd8fde48c"
         }
       }
     },
@@ -778,11 +778,11 @@
       "url": "https://hirehi.ru/development/php-backend-developer-361474",
       "fingerprint": "6bcaef7b8ceecd818bb2d08c33dd62138e6fe42c",
       "first_seen": "2026-12-12T18:39:18+04:00",
-      "last_seen": "2026-12-12T18:39:18+04:00",
+      "last_seen": "2026-12-13T18:05:55+04:00",
       "decisions": {
         "dev": {
           "result": "rejected",
-          "requirements_hash": "d2643c70ddc608db8ee5e3de8f8f28c4ba642ccc"
+          "requirements_hash": "2dd86e397316856944b3e645e7ee38ffd8fde48c"
         }
       }
     },
@@ -790,11 +790,11 @@
       "url": "https://hirehi.ru/development/backend-engineer-php-360583",
       "fingerprint": "c3de8e6d3bf762ea25164a30f458e72b94057edf",
       "first_seen": "2026-12-12T18:39:18+04:00",
-      "last_seen": "2026-12-12T18:39:18+04:00",
+      "last_seen": "2026-12-13T18:05:55+04:00",
       "decisions": {
         "dev": {
           "result": "rejected",
-          "requirements_hash": "d2643c70ddc608db8ee5e3de8f8f28c4ba642ccc"
+          "requirements_hash": "2dd86e397316856944b3e645e7ee38ffd8fde48c"
         }
       }
     },
@@ -802,11 +802,11 @@
       "url": "https://hirehi.ru/development/backend-developer-php-freelance-or-part-time-359091",
       "fingerprint": "3b7b3204a65493478abbeda6ea84b8a8225a3ea8",
       "first_seen": "2026-12-12T18:39:18+04:00",
-      "last_seen": "2026-12-12T18:39:18+04:00",
+      "last_seen": "2026-12-13T18:05:55+04:00",
       "decisions": {
         "dev": {
           "result": "rejected",
-          "requirements_hash": "d2643c70ddc608db8ee5e3de8f8f28c4ba642ccc"
+          "requirements_hash": "2dd86e397316856944b3e645e7ee38ffd8fde48c"
         }
       }
     },
@@ -814,11 +814,11 @@
       "url": "https://hirehi.ru/development/php-developer-349768",
       "fingerprint": "00dfc049b9859280d4773552bed86e73ac31cbad",
       "first_seen": "2026-12-12T18:39:18+04:00",
-      "last_seen": "2026-12-12T18:39:18+04:00",
+      "last_seen": "2026-12-13T18:05:55+04:00",
       "decisions": {
         "dev": {
           "result": "rejected",
-          "requirements_hash": "d2643c70ddc608db8ee5e3de8f8f28c4ba642ccc"
+          "requirements_hash": "2dd86e397316856944b3e645e7ee38ffd8fde48c"
         }
       }
     },
@@ -826,11 +826,11 @@
       "url": "https://hirehi.ru/development/php-engineer-349438",
       "fingerprint": "8f4747ee5d97c9247a09c5ae344d027787fee414",
       "first_seen": "2026-12-12T18:39:18+04:00",
-      "last_seen": "2026-12-12T18:39:18+04:00",
+      "last_seen": "2026-12-13T18:05:55+04:00",
       "decisions": {
         "dev": {
           "result": "rejected",
-          "requirements_hash": "d2643c70ddc608db8ee5e3de8f8f28c4ba642ccc"
+          "requirements_hash": "2dd86e397316856944b3e645e7ee38ffd8fde48c"
         }
       }
     },
@@ -838,11 +838,11 @@
       "url": "https://hirehi.ru/development/php-developer-in-insurance-348467",
       "fingerprint": "6d9b464ff4e4f7303af7afc200cd55809ff45658",
       "first_seen": "2026-12-12T18:39:18+04:00",
-      "last_seen": "2026-12-12T18:39:18+04:00",
+      "last_seen": "2026-12-13T18:05:55+04:00",
       "decisions": {
         "dev": {
           "result": "rejected",
-          "requirements_hash": "d2643c70ddc608db8ee5e3de8f8f28c4ba642ccc"
+          "requirements_hash": "2dd86e397316856944b3e645e7ee38ffd8fde48c"
         }
       }
     },
@@ -850,11 +850,11 @@
       "url": "https://hirehi.ru/development/php-engineer-348032",
       "fingerprint": "645bc13e0a2e5400ad6cb4c2415f970922aa2597",
       "first_seen": "2026-12-12T18:39:18+04:00",
-      "last_seen": "2026-12-12T18:39:18+04:00",
+      "last_seen": "2026-12-13T18:05:55+04:00",
       "decisions": {
         "dev": {
           "result": "rejected",
-          "requirements_hash": "d2643c70ddc608db8ee5e3de8f8f28c4ba642ccc"
+          "requirements_hash": "2dd86e397316856944b3e645e7ee38ffd8fde48c"
         }
       }
     },
@@ -862,11 +862,11 @@
       "url": "https://hirehi.ru/development/php-developer-347513",
       "fingerprint": "56e7ef2b21fe816679803f950d6182c47909d1b6",
       "first_seen": "2026-12-12T18:39:18+04:00",
-      "last_seen": "2026-12-12T18:39:18+04:00",
+      "last_seen": "2026-12-13T18:05:55+04:00",
       "decisions": {
         "dev": {
           "result": "rejected",
-          "requirements_hash": "d2643c70ddc608db8ee5e3de8f8f28c4ba642ccc"
+          "requirements_hash": "2dd86e397316856944b3e645e7ee38ffd8fde48c"
         }
       }
     },
@@ -874,11 +874,11 @@
       "url": "https://hirehi.ru/development/php-developer-344720",
       "fingerprint": "b10c1b52fdeb3cf3a3308617cc18e23242ff5962",
       "first_seen": "2026-12-12T18:39:18+04:00",
-      "last_seen": "2026-12-12T18:39:18+04:00",
+      "last_seen": "2026-12-13T18:05:55+04:00",
       "decisions": {
         "dev": {
           "result": "rejected",
-          "requirements_hash": "d2643c70ddc608db8ee5e3de8f8f28c4ba642ccc"
+          "requirements_hash": "2dd86e397316856944b3e645e7ee38ffd8fde48c"
         }
       }
     },
@@ -886,11 +886,11 @@
       "url": "https://hirehi.ru/development/freelancer-php-developer-100-remote-344442",
       "fingerprint": "20983d5a439d67333444b5d1e5ac5df1e011eb68",
       "first_seen": "2026-12-12T18:39:18+04:00",
-      "last_seen": "2026-12-12T18:39:18+04:00",
+      "last_seen": "2026-12-13T18:05:55+04:00",
       "decisions": {
         "dev": {
           "result": "rejected",
-          "requirements_hash": "d2643c70ddc608db8ee5e3de8f8f28c4ba642ccc"
+          "requirements_hash": "2dd86e397316856944b3e645e7ee38ffd8fde48c"
         }
       }
     },
@@ -898,11 +898,11 @@
       "url": "https://hirehi.ru/development/developer-php-python-342497",
       "fingerprint": "17c381e1fa929cbf4212d6bbd762ace31cacb9b4",
       "first_seen": "2026-12-12T18:39:18+04:00",
-      "last_seen": "2026-12-12T18:39:18+04:00",
+      "last_seen": "2026-12-13T18:05:55+04:00",
       "decisions": {
         "dev": {
           "result": "rejected",
-          "requirements_hash": "d2643c70ddc608db8ee5e3de8f8f28c4ba642ccc"
+          "requirements_hash": "2dd86e397316856944b3e645e7ee38ffd8fde48c"
         }
       }
     },
@@ -910,11 +910,11 @@
       "url": "https://hirehi.ru/development/php-developer-341706",
       "fingerprint": "75523ad1ab836fb4ac34ff4e1b6de239626e642a",
       "first_seen": "2026-12-12T18:39:18+04:00",
-      "last_seen": "2026-12-12T18:39:18+04:00",
+      "last_seen": "2026-12-13T18:05:55+04:00",
       "decisions": {
         "dev": {
           "result": "rejected",
-          "requirements_hash": "d2643c70ddc608db8ee5e3de8f8f28c4ba642ccc"
+          "requirements_hash": "2dd86e397316856944b3e645e7ee38ffd8fde48c"
         }
       }
     },
@@ -922,11 +922,11 @@
       "url": "https://hirehi.ru/development/php-developer-335020",
       "fingerprint": "2fd44afd334237ee91d9dac0b8b0492b0cf32c83",
       "first_seen": "2026-12-12T18:39:18+04:00",
-      "last_seen": "2026-12-12T18:39:18+04:00",
+      "last_seen": "2026-12-13T18:05:55+04:00",
       "decisions": {
         "dev": {
           "result": "rejected",
-          "requirements_hash": "d2643c70ddc608db8ee5e3de8f8f28c4ba642ccc"
+          "requirements_hash": "2dd86e397316856944b3e645e7ee38ffd8fde48c"
         }
       }
     },
@@ -946,11 +946,11 @@
       "url": "https://hirehi.ru/development/drupal-developer-326590",
       "fingerprint": "39e562a785f7e9ec651b7a99d0a6eb5f957e98f9",
       "first_seen": "2026-12-12T18:39:18+04:00",
-      "last_seen": "2026-12-12T18:39:18+04:00",
+      "last_seen": "2026-12-13T18:05:55+04:00",
       "decisions": {
         "dev": {
           "result": "rejected",
-          "requirements_hash": "d2643c70ddc608db8ee5e3de8f8f28c4ba642ccc"
+          "requirements_hash": "2dd86e397316856944b3e645e7ee38ffd8fde48c"
         }
       }
     },
@@ -958,11 +958,11 @@
       "url": "https://hirehi.ru/development/wordpress-developer-php-323387",
       "fingerprint": "54117810ed2c6cfce3ba2d7d6bda63d2b7f5cdd0",
       "first_seen": "2026-12-12T18:39:18+04:00",
-      "last_seen": "2026-12-12T18:39:18+04:00",
+      "last_seen": "2026-12-13T18:05:55+04:00",
       "decisions": {
         "dev": {
           "result": "rejected",
-          "requirements_hash": "d2643c70ddc608db8ee5e3de8f8f28c4ba642ccc"
+          "requirements_hash": "2dd86e397316856944b3e645e7ee38ffd8fde48c"
         }
       }
     },
@@ -970,11 +970,11 @@
       "url": "https://hirehi.ru/development/software-engineer-php-313606",
       "fingerprint": "59fdb50e4426beb31f90302a47f423360a063e4b",
       "first_seen": "2026-12-12T18:39:18+04:00",
-      "last_seen": "2026-12-12T18:39:18+04:00",
+      "last_seen": "2026-12-13T18:05:55+04:00",
       "decisions": {
         "dev": {
           "result": "rejected",
-          "requirements_hash": "d2643c70ddc608db8ee5e3de8f8f28c4ba642ccc"
+          "requirements_hash": "2dd86e397316856944b3e645e7ee38ffd8fde48c"
         }
       }
     },
@@ -982,11 +982,11 @@
       "url": "https://hirehi.ru/development/laravel-developer-for-a-saas-platform-312794",
       "fingerprint": "9e14f688a8815f7a9fb7e84dafc8530fe2f3996f",
       "first_seen": "2026-12-12T18:39:18+04:00",
-      "last_seen": "2026-12-12T18:39:18+04:00",
+      "last_seen": "2026-12-13T18:05:55+04:00",
       "decisions": {
         "dev": {
           "result": "rejected",
-          "requirements_hash": "d2643c70ddc608db8ee5e3de8f8f28c4ba642ccc"
+          "requirements_hash": "2dd86e397316856944b3e645e7ee38ffd8fde48c"
         }
       }
     },
@@ -1006,11 +1006,11 @@
       "url": "https://hirehi.ru/development/php-developer-308048",
       "fingerprint": "68400adcc9fec3ef4c602ae82d18bb52b091deab",
       "first_seen": "2026-12-12T18:39:18+04:00",
-      "last_seen": "2026-12-12T18:39:18+04:00",
+      "last_seen": "2026-12-13T18:05:55+04:00",
       "decisions": {
         "dev": {
           "result": "rejected",
-          "requirements_hash": "d2643c70ddc608db8ee5e3de8f8f28c4ba642ccc"
+          "requirements_hash": "2dd86e397316856944b3e645e7ee38ffd8fde48c"
         }
       }
     },
@@ -1018,11 +1018,11 @@
       "url": "https://hirehi.ru/development/php-developer-306434",
       "fingerprint": "a71565358c3c969fd3db1d25c9195e38a6b5930b",
       "first_seen": "2026-12-12T18:39:18+04:00",
-      "last_seen": "2026-12-12T18:39:18+04:00",
+      "last_seen": "2026-12-13T18:05:55+04:00",
       "decisions": {
         "dev": {
           "result": "rejected",
-          "requirements_hash": "d2643c70ddc608db8ee5e3de8f8f28c4ba642ccc"
+          "requirements_hash": "2dd86e397316856944b3e645e7ee38ffd8fde48c"
         }
       }
     },
@@ -1030,11 +1030,11 @@
       "url": "https://hirehi.ru/development/php-wordpress-developer-301402",
       "fingerprint": "6ac9ca06fef785d5d583d5818d9b684ce734b3d6",
       "first_seen": "2026-12-12T18:39:18+04:00",
-      "last_seen": "2026-12-12T18:39:18+04:00",
+      "last_seen": "2026-12-13T18:05:55+04:00",
       "decisions": {
         "dev": {
           "result": "rejected",
-          "requirements_hash": "d2643c70ddc608db8ee5e3de8f8f28c4ba642ccc"
+          "requirements_hash": "2dd86e397316856944b3e645e7ee38ffd8fde48c"
         }
       }
     },
@@ -1042,11 +1042,11 @@
       "url": "https://hirehi.ru/development/php-developer-in-fintech-291121",
       "fingerprint": "427a29e2f0051b2c71257e85a074e2abea698a1f",
       "first_seen": "2026-12-12T18:39:18+04:00",
-      "last_seen": "2026-12-12T18:39:18+04:00",
+      "last_seen": "2026-12-13T18:05:55+04:00",
       "decisions": {
         "dev": {
           "result": "rejected",
-          "requirements_hash": "d2643c70ddc608db8ee5e3de8f8f28c4ba642ccc"
+          "requirements_hash": "2dd86e397316856944b3e645e7ee38ffd8fde48c"
         }
       }
     },
@@ -1054,11 +1054,11 @@
       "url": "https://hirehi.ru/development/drupal-developer-268982",
       "fingerprint": "28773508eac667092636d273d0cbcbe6d33157d6",
       "first_seen": "2026-12-12T18:39:18+04:00",
-      "last_seen": "2026-12-12T18:39:18+04:00",
+      "last_seen": "2026-12-13T18:05:55+04:00",
       "decisions": {
         "dev": {
           "result": "rejected",
-          "requirements_hash": "d2643c70ddc608db8ee5e3de8f8f28c4ba642ccc"
+          "requirements_hash": "2dd86e397316856944b3e645e7ee38ffd8fde48c"
         }
       }
     },
@@ -1066,11 +1066,11 @@
       "url": "https://hirehi.ru/development/php-developer-265206",
       "fingerprint": "ee968941f32ce7b20c34676ee4d3c8b3223c3baa",
       "first_seen": "2026-12-12T18:39:18+04:00",
-      "last_seen": "2026-12-12T18:39:18+04:00",
+      "last_seen": "2026-12-13T18:05:55+04:00",
       "decisions": {
         "dev": {
           "result": "rejected",
-          "requirements_hash": "d2643c70ddc608db8ee5e3de8f8f28c4ba642ccc"
+          "requirements_hash": "2dd86e397316856944b3e645e7ee38ffd8fde48c"
         }
       }
     },
@@ -1102,11 +1102,11 @@
       "url": "https://rocketsystems.net/hire-web-developers",
       "fingerprint": "2c721e44e176819f8f75bd56bdfa2a553d387d7a",
       "first_seen": "2026-12-12T18:39:18+04:00",
-      "last_seen": "2026-12-12T18:39:18+04:00",
+      "last_seen": "2026-12-13T18:05:55+04:00",
       "decisions": {
         "dev": {
           "result": "rejected",
-          "requirements_hash": "d2643c70ddc608db8ee5e3de8f8f28c4ba642ccc"
+          "requirements_hash": "2dd86e397316856944b3e645e7ee38ffd8fde48c"
         }
       }
     },
@@ -1114,11 +1114,11 @@
       "url": "https://rocketsystems.net/hire-qa-engineers",
       "fingerprint": "9e015a525802fdc514a0fbbf3ac7f57e1ff8e2b0",
       "first_seen": "2026-12-12T18:39:18+04:00",
-      "last_seen": "2026-12-12T18:39:18+04:00",
+      "last_seen": "2026-12-13T18:05:55+04:00",
       "decisions": {
         "qa": {
           "result": "rejected",
-          "requirements_hash": "82319d1a096036e4612c7a1100d36c136674cc4c"
+          "requirements_hash": "359b954218497a012e0812654aa1b36ee72d177a"
         }
       }
     },
@@ -1126,11 +1126,11 @@
       "url": "https://larajobs.com/jobs/notmyjob-freelance-php-laravel-developer-notmyjob-9424",
       "fingerprint": "647c19114b3808ec738c345d15228188175b1c54",
       "first_seen": "2026-12-12T18:39:18+04:00",
-      "last_seen": "2026-12-12T18:39:18+04:00",
+      "last_seen": "2026-12-13T18:05:55+04:00",
       "decisions": {
         "dev": {
           "result": "rejected",
-          "requirements_hash": "d2643c70ddc608db8ee5e3de8f8f28c4ba642ccc"
+          "requirements_hash": "2dd86e397316856944b3e645e7ee38ffd8fde48c"
         }
       }
     },
@@ -1138,15 +1138,15 @@
       "url": "https://larajobs.com/jobs/ethixbase360-backend-test-automation-software-engineer-php-9410",
       "fingerprint": "de04c8df872b06e0c33d1a12cbcdecf8623be142",
       "first_seen": "2026-12-12T18:39:18+04:00",
-      "last_seen": "2026-12-12T18:39:18+04:00",
+      "last_seen": "2026-12-13T18:05:55+04:00",
       "decisions": {
         "dev": {
           "result": "rejected",
-          "requirements_hash": "d2643c70ddc608db8ee5e3de8f8f28c4ba642ccc"
+          "requirements_hash": "2dd86e397316856944b3e645e7ee38ffd8fde48c"
         },
         "qa": {
           "result": "rejected",
-          "requirements_hash": "82319d1a096036e4612c7a1100d36c136674cc4c"
+          "requirements_hash": "359b954218497a012e0812654aa1b36ee72d177a"
         }
       }
     },
@@ -1154,11 +1154,11 @@
       "url": "https://larajobs.com/jobs/medserv-engineering-team-lead-php-9404",
       "fingerprint": "b23cadb2ffba096f768f5cc67109cc0b60d8eb6f",
       "first_seen": "2026-12-12T18:39:18+04:00",
-      "last_seen": "2026-12-12T18:39:18+04:00",
+      "last_seen": "2026-12-13T18:05:55+04:00",
       "decisions": {
         "dev": {
           "result": "rejected",
-          "requirements_hash": "d2643c70ddc608db8ee5e3de8f8f28c4ba642ccc"
+          "requirements_hash": "2dd86e397316856944b3e645e7ee38ffd8fde48c"
         }
       }
     },
@@ -1166,11 +1166,11 @@
       "url": "https://larajobs.com/jobs/uniparticle-senior-software-developer-phplaravel-9401",
       "fingerprint": "d73be5663428fc13a1a882767581088531ec2a1d",
       "first_seen": "2026-12-12T18:39:18+04:00",
-      "last_seen": "2026-12-12T18:39:18+04:00",
+      "last_seen": "2026-12-13T18:05:55+04:00",
       "decisions": {
         "dev": {
           "result": "rejected",
-          "requirements_hash": "d2643c70ddc608db8ee5e3de8f8f28c4ba642ccc"
+          "requirements_hash": "2dd86e397316856944b3e645e7ee38ffd8fde48c"
         }
       }
     },
@@ -1178,11 +1178,11 @@
       "url": "https://larajobs.com/jobs/seargin-php-developer-9392",
       "fingerprint": "ee8bdbd19351e404ffd6a453d570593b64d4e277",
       "first_seen": "2026-12-12T18:39:18+04:00",
-      "last_seen": "2026-12-12T18:39:18+04:00",
+      "last_seen": "2026-12-13T18:05:55+04:00",
       "decisions": {
         "dev": {
           "result": "rejected",
-          "requirements_hash": "d2643c70ddc608db8ee5e3de8f8f28c4ba642ccc"
+          "requirements_hash": "2dd86e397316856944b3e645e7ee38ffd8fde48c"
         }
       }
     },
@@ -1190,11 +1190,11 @@
       "url": "https://larajobs.com/jobs/paytr-senior-php-developer-9384",
       "fingerprint": "09e3c7578f4411638cbb064ecc20a10e76cf3328",
       "first_seen": "2026-12-12T18:39:18+04:00",
-      "last_seen": "2026-12-12T18:39:18+04:00",
+      "last_seen": "2026-12-13T18:05:55+04:00",
       "decisions": {
         "dev": {
           "result": "rejected",
-          "requirements_hash": "d2643c70ddc608db8ee5e3de8f8f28c4ba642ccc"
+          "requirements_hash": "2dd86e397316856944b3e645e7ee38ffd8fde48c"
         }
       }
     },
@@ -1202,11 +1202,11 @@
       "url": "https://larajobs.com/jobs/affinity-php-developer-6610",
       "fingerprint": "0e9f3928c04f9321f24ca8e371fa241569f3f91c",
       "first_seen": "2026-12-12T18:39:18+04:00",
-      "last_seen": "2026-12-12T18:39:18+04:00",
+      "last_seen": "2026-12-13T18:05:55+04:00",
       "decisions": {
         "dev": {
           "result": "rejected",
-          "requirements_hash": "d2643c70ddc608db8ee5e3de8f8f28c4ba642ccc"
+          "requirements_hash": "2dd86e397316856944b3e645e7ee38ffd8fde48c"
         }
       }
     },
@@ -1255,6 +1255,382 @@
         "qa": {
           "result": "matched",
           "job_id": "b1da342e32fc442ab5d3483b9faca3be4e687b82"
+        }
+      }
+    },
+    "43bd29ac2be4209b1348673e44ebac6125b6f304": {
+      "url": "https://hirehi.ru/development/php-full-stack-engineer-in-domain-management-264471",
+      "fingerprint": "c8d549484ac793bed7f5f6a3e1e95459f525f52f",
+      "first_seen": "2026-12-13T18:05:55+04:00",
+      "last_seen": "2026-12-13T18:05:55+04:00",
+      "decisions": {
+        "dev": {
+          "result": "rejected",
+          "requirements_hash": "2dd86e397316856944b3e645e7ee38ffd8fde48c"
+        }
+      }
+    },
+    "9813f3bab69e4d050d6dc7e328dc44384b810900": {
+      "url": "https://aparg.com/full-stack-vue-laravel-engineer",
+      "fingerprint": "49d7a9a0d8b5724068e91f6b590023be67541d0e",
+      "first_seen": "2026-12-13T18:05:55+04:00",
+      "last_seen": "2026-12-13T18:05:55+04:00",
+      "decisions": {
+        "dev": {
+          "result": "matched",
+          "job_id": "9813f3bab69e4d050d6dc7e328dc44384b810900"
+        }
+      }
+    },
+    "6ca383d044a5ec93b367a42d410630be7c6cbbb2": {
+      "url": "https://aparg.com/qa-engineer",
+      "fingerprint": "d799dfff0dc825b878a44dd87fb547e4629e8997",
+      "first_seen": "2026-12-13T18:05:55+04:00",
+      "last_seen": "2026-12-13T18:05:55+04:00",
+      "decisions": {
+        "qa": {
+          "result": "matched",
+          "job_id": "6ca383d044a5ec93b367a42d410630be7c6cbbb2"
+        }
+      }
+    },
+    "f1f2ffb1c16768dd031af3a86913604ab2fe7e8d": {
+      "url": "https://vecto.digital/services/product-design/user-testing",
+      "fingerprint": "13d84bba599a47b268002d4dd5f0b51291e3e437",
+      "first_seen": "2026-12-13T18:05:55+04:00",
+      "last_seen": "2026-12-13T18:05:55+04:00",
+      "decisions": {
+        "qa": {
+          "result": "rejected",
+          "requirements_hash": "359b954218497a012e0812654aa1b36ee72d177a"
+        }
+      }
+    },
+    "8a98a5813d6b8c66d23d1d5048c781c7b200ef72": {
+      "url": "https://staff.am/jobs/quality-assurance/quality-assurance-engineer-253",
+      "fingerprint": "930ec8400ce55bb47ab93b93829fcaa405d5ddce",
+      "first_seen": "2026-12-13T18:05:55+04:00",
+      "last_seen": "2026-12-13T18:05:55+04:00",
+      "decisions": {
+        "qa": {
+          "result": "matched",
+          "job_id": "8a98a5813d6b8c66d23d1d5048c781c7b200ef72"
+        }
+      }
+    },
+    "74f7608608f85fff52036af23fdb09740a95288e": {
+      "url": "https://staff.am/jobs/quality-assurance/service-quality-improvement-project-coordinator",
+      "fingerprint": "fb58183a7a02c08db9af13e12774cdecaf08c025",
+      "first_seen": "2026-12-13T18:05:55+04:00",
+      "last_seen": "2026-12-13T18:05:55+04:00",
+      "decisions": {
+        "qa": {
+          "result": "rejected",
+          "requirements_hash": "359b954218497a012e0812654aa1b36ee72d177a"
+        }
+      }
+    },
+    "90173769cd1eb56dbc0543243410f159a0872e04": {
+      "url": "https://remjobs.works/job/sigma-group-xx/php-developer-435aa9211970e4ce",
+      "fingerprint": "c9a4804388aaeeec09ba44e75a2b56f44bc35e7d",
+      "first_seen": "2026-12-13T18:05:55+04:00",
+      "last_seen": "2026-12-13T18:05:55+04:00",
+      "decisions": {
+        "dev": {
+          "result": "rejected",
+          "requirements_hash": "2dd86e397316856944b3e645e7ee38ffd8fde48c"
+        }
+      }
+    },
+    "b129c97825f2f145abb4eba57d1cdbec0704169d": {
+      "url": "https://remjobs.works/job/gamingtec/senior-backend-developer-php-7f5ed1847732b1fc",
+      "fingerprint": "d5c755d30d32c0ceec84e57f6d9f5349e94b420b",
+      "first_seen": "2026-12-13T18:05:55+04:00",
+      "last_seen": "2026-12-13T18:05:55+04:00",
+      "decisions": {
+        "dev": {
+          "result": "matched",
+          "job_id": "61527009b85ee1a4c3866811ac78fec90167339c"
+        }
+      }
+    },
+    "42d637a6a5ddcfe235f8fb8da8f895ea5d4cbce7": {
+      "url": "https://remjobs.works/job/exante-ge/qa-engineer-mobile-7159aac45b391814",
+      "fingerprint": "94c4a867bdea048d50015f519773ded283530156",
+      "first_seen": "2026-12-13T18:05:55+04:00",
+      "last_seen": "2026-12-13T18:05:55+04:00",
+      "decisions": {
+        "qa": {
+          "result": "rejected",
+          "requirements_hash": "359b954218497a012e0812654aa1b36ee72d177a"
+        }
+      }
+    },
+    "653789b21e3de97f6279e4120688db6676882279": {
+      "url": "https://remjobs.works/job/digitain/senior-qa-engineer-manual-imagine-live-b3bf4ed817c68802",
+      "fingerprint": "1d19ba6a348ad3616a56b11befe8a29933152ee9",
+      "first_seen": "2026-12-13T18:05:55+04:00",
+      "last_seen": "2026-12-13T18:05:55+04:00",
+      "decisions": {
+        "qa": {
+          "result": "rejected",
+          "requirements_hash": "359b954218497a012e0812654aa1b36ee72d177a"
+        }
+      }
+    },
+    "f2eba41b8adcd409bda5b8ffa2b1e7d6d7c6c46b": {
+      "url": "https://remjobs.works/job/digitain/senior-automation-qa-engineer-bcbd7fc7c68c70a8",
+      "fingerprint": "4cb983dddfe475603da89119ae1b302c0047f9da",
+      "first_seen": "2026-12-13T18:05:55+04:00",
+      "last_seen": "2026-12-13T18:05:55+04:00",
+      "decisions": {
+        "qa": {
+          "result": "rejected",
+          "requirements_hash": "359b954218497a012e0812654aa1b36ee72d177a"
+        }
+      }
+    },
+    "05c0f6e16402b271769430ab2e62f5fc2bb39319": {
+      "url": "https://remjobs.works/job/digitain/automation-qa-engineer-imagine-live-ee435d3b87b1b853",
+      "fingerprint": "16dcf16f1b0216269bed05742f4463df25c1a6a5",
+      "first_seen": "2026-12-13T18:05:55+04:00",
+      "last_seen": "2026-12-13T18:05:55+04:00",
+      "decisions": {
+        "qa": {
+          "result": "matched",
+          "job_id": "b1da342e32fc442ab5d3483b9faca3be4e687b82"
+        }
+      }
+    },
+    "c3cf0c5e1ab1617252fb5bac30161c16f95f53c2": {
+      "url": "https://remjobs.works/job/kx/qa-engineer-be71d26909e98dd6",
+      "fingerprint": "1a76c9198a2edffb63a5ba4a405949d023abbc66",
+      "first_seen": "2026-12-13T18:05:55+04:00",
+      "last_seen": "2026-12-13T18:05:55+04:00",
+      "decisions": {
+        "qa": {
+          "result": "rejected",
+          "requirements_hash": "359b954218497a012e0812654aa1b36ee72d177a"
+        }
+      }
+    },
+    "81ce7d98642a5e78a13a33aa2966f76fe5388245": {
+      "url": "https://remjobs.works/job/commit-il/qa-engineer-manual-and-ui-automation-playwright-f34970eeeeeaf9d2",
+      "fingerprint": "295bf50f168f592a7c73715b51f0d7c8b71e1eed",
+      "first_seen": "2026-12-13T18:05:55+04:00",
+      "last_seen": "2026-12-13T18:05:55+04:00",
+      "decisions": {
+        "qa": {
+          "result": "rejected",
+          "requirements_hash": "359b954218497a012e0812654aa1b36ee72d177a"
+        }
+      }
+    },
+    "7911eded3978d331d0401d94cc7018aaedcf0447": {
+      "url": "https://remjobs.works/job/lineate/senior-qa-engineer-6324c29e2cf06a35",
+      "fingerprint": "84eb3bc0284b0f0e97cf7fe80b39db204a310db4",
+      "first_seen": "2026-12-13T18:05:55+04:00",
+      "last_seen": "2026-12-13T18:05:55+04:00",
+      "decisions": {
+        "qa": {
+          "result": "matched",
+          "job_id": "21bd8924c275c7b4b9c60cc243a52407d13d26bb"
+        }
+      }
+    },
+    "56c791c3cbb18843eeb8e6dba1d74c9712b36825": {
+      "url": "https://remjobs.works/job/lineate/senior-qa-engineer-automation-focused-3eec277a0be7b1ef",
+      "fingerprint": "e3024b48f5497cd0e0653c7be24f924aa489a10f",
+      "first_seen": "2026-12-13T18:05:55+04:00",
+      "last_seen": "2026-12-13T18:05:55+04:00",
+      "decisions": {
+        "qa": {
+          "result": "matched",
+          "job_id": "d835780365e1b96b3905e8773631f04dd684b694"
+        }
+      }
+    },
+    "ac97c8cff7e4f3a3a66b3d2519fb5b3f00e60f66": {
+      "url": "https://larajobs.com/jobs/moveo-source-phplaravel-react-developer-9477",
+      "fingerprint": "112dc8db2e8da7cf49da4a123b01405ead9d3042",
+      "first_seen": "2026-12-13T18:05:55+04:00",
+      "last_seen": "2026-12-13T18:05:55+04:00",
+      "decisions": {
+        "dev": {
+          "result": "rejected",
+          "requirements_hash": "2dd86e397316856944b3e645e7ee38ffd8fde48c"
+        }
+      }
+    },
+    "56eb18c06cf8b27f1b26839e165def4a94cf5163": {
+      "url": "https://larajobs.com/jobs/webnet-developpeur-php-hf-7168",
+      "fingerprint": "40a70c2a07dd4661f2c1f08d4ee24083453eefa6",
+      "first_seen": "2026-12-13T18:05:55+04:00",
+      "last_seen": "2026-12-13T18:05:55+04:00",
+      "decisions": {
+        "dev": {
+          "result": "rejected",
+          "requirements_hash": "2dd86e397316856944b3e645e7ee38ffd8fde48c"
+        }
+      }
+    },
+    "c06065de1f58b8c3688aa791bf3140b2a3fcbeb0": {
+      "url": "https://larajobs.com/jobs/people-dynamics-software-developer-laravel-and-php-9471",
+      "fingerprint": "a6ca534b57496caf9813d209c2ed505ad42cd603",
+      "first_seen": "2026-12-13T18:05:55+04:00",
+      "last_seen": "2026-12-13T18:05:55+04:00",
+      "decisions": {
+        "dev": {
+          "result": "rejected",
+          "requirements_hash": "2dd86e397316856944b3e645e7ee38ffd8fde48c"
+        },
+        "qa": {
+          "result": "rejected",
+          "requirements_hash": "359b954218497a012e0812654aa1b36ee72d177a"
+        }
+      }
+    },
+    "f8dd49b880c748fa18bb59d51d328600cce85169": {
+      "url": "https://laravelpodcast.com/",
+      "fingerprint": "c0dfb38c0f9068311d912f1fe651725936a1ffe4",
+      "first_seen": "2026-12-13T18:05:55+04:00",
+      "last_seen": "2026-12-13T18:05:55+04:00",
+      "decisions": {
+        "dev": {
+          "result": "rejected",
+          "requirements_hash": "2dd86e397316856944b3e645e7ee38ffd8fde48c"
+        }
+      }
+    },
+    "477f0918064439a55d1f89ac1967cd9178d155a1": {
+      "url": "https://businessoflaravel.com/",
+      "fingerprint": "738e3911bcc7a1e0d830a2f79c11df8acc069bed",
+      "first_seen": "2026-12-13T18:05:55+04:00",
+      "last_seen": "2026-12-13T18:05:55+04:00",
+      "decisions": {
+        "dev": {
+          "result": "rejected",
+          "requirements_hash": "2dd86e397316856944b3e645e7ee38ffd8fde48c"
+        }
+      }
+    },
+    "6e84b9132a4bf8edb3cac31b608d7eac7648c86d": {
+      "url": "https://onramp.dev/",
+      "fingerprint": "bda7de1426cab9227684e2b4081b3b7781329e06",
+      "first_seen": "2026-12-13T18:05:55+04:00",
+      "last_seen": "2026-12-13T18:05:55+04:00",
+      "decisions": {
+        "dev": {
+          "result": "rejected",
+          "requirements_hash": "2dd86e397316856944b3e645e7ee38ffd8fde48c"
+        }
+      }
+    },
+    "fb2a6f6590973d1724fb7237c698d8f6b04de58b": {
+      "url": "https://builtwithlaravel.com/",
+      "fingerprint": "364d9885a976446959803a52753472a2923751ce",
+      "first_seen": "2026-12-13T18:05:55+04:00",
+      "last_seen": "2026-12-13T18:05:55+04:00",
+      "decisions": {
+        "dev": {
+          "result": "rejected",
+          "requirements_hash": "2dd86e397316856944b3e645e7ee38ffd8fde48c"
+        }
+      }
+    },
+    "072f1a4c75f9e6e0e6e580e59184c9aff5d8b53d": {
+      "url": "https://laravelversions.com/",
+      "fingerprint": "462b2c73feaf3211ea8c29aad577c3dc09828bf4",
+      "first_seen": "2026-12-13T18:05:55+04:00",
+      "last_seen": "2026-12-13T18:05:55+04:00",
+      "decisions": {
+        "dev": {
+          "result": "rejected",
+          "requirements_hash": "2dd86e397316856944b3e645e7ee38ffd8fde48c"
+        }
+      }
+    },
+    "38e237cb1b2da915282f564337f0cfb9c946918c": {
+      "url": "https://tmcyc.yerevan.am/en/career-inner/20",
+      "fingerprint": "37e328610ca5baf14748c8c8e11419b0d3cb2585",
+      "first_seen": "2026-12-13T18:05:55+04:00",
+      "last_seen": "2026-12-13T18:05:55+04:00",
+      "decisions": {
+        "qa": {
+          "result": "matched",
+          "job_id": "38e237cb1b2da915282f564337f0cfb9c946918c"
+        }
+      }
+    },
+    "8a907f03e870fbb7262d586720da19f4ce6753e1": {
+      "url": "https://app.rvc.global/vacancy/view/peratera-php-developer-735851",
+      "fingerprint": "b7b9caeb5ff02ac8c6437a1b660202e622ef392b",
+      "first_seen": "2026-12-13T18:05:55+04:00",
+      "last_seen": "2026-12-13T18:05:55+04:00",
+      "decisions": {
+        "dev": {
+          "result": "matched",
+          "job_id": "8a907f03e870fbb7262d586720da19f4ce6753e1"
+        }
+      }
+    },
+    "ec85d5d956a41f984847ffccec0cd0365e3056a6": {
+      "url": "https://app.rvc.global/vacancy/view/ness-senior-automation-engineer-733437",
+      "fingerprint": "d45488d344dc901442607b4c1ec32e552185c512",
+      "first_seen": "2026-12-13T18:05:55+04:00",
+      "last_seen": "2026-12-13T18:05:55+04:00",
+      "decisions": {
+        "qa": {
+          "result": "matched",
+          "job_id": "ec85d5d956a41f984847ffccec0cd0365e3056a6"
+        }
+      }
+    },
+    "5de44ee3345372bb00c34357adaae19e7f7b8bf5": {
+      "url": "https://app.rvc.global/vacancy/view/coorb-qa-engineer-b2b-integration-platform-corporate-banking-apis-730118",
+      "fingerprint": "8eb9aec6a032ecbf0200a8857e628aeb928f89fe",
+      "first_seen": "2026-12-13T18:05:55+04:00",
+      "last_seen": "2026-12-13T18:05:55+04:00",
+      "decisions": {
+        "qa": {
+          "result": "matched",
+          "job_id": "5de44ee3345372bb00c34357adaae19e7f7b8bf5"
+        }
+      }
+    },
+    "e3b14157efdd2bda707846058ca6b51986eb38ad": {
+      "url": "https://app.rvc.global/vacancy/view/lucky-21-senior-laravel-and-aws-engineer-711094",
+      "fingerprint": "f3e016ec31d6f3de0a9894123a9d8e7481c37cf9",
+      "first_seen": "2026-12-13T18:05:55+04:00",
+      "last_seen": "2026-12-13T18:05:55+04:00",
+      "decisions": {
+        "dev": {
+          "result": "rejected",
+          "requirements_hash": "2dd86e397316856944b3e645e7ee38ffd8fde48c"
+        }
+      }
+    },
+    "7c25ff554a62c6d00712892e0d5ecc7513c97b81": {
+      "url": "https://boards.greenhouse.io/mariadbplc/jobs/4962480101",
+      "fingerprint": "2e95d37b907843d6517ebad2e4d113ec5af4f3cd",
+      "first_seen": "2026-12-13T18:05:55+04:00",
+      "last_seen": "2026-12-13T18:05:55+04:00",
+      "decisions": {
+        "qa": {
+          "result": "rejected",
+          "requirements_hash": "359b954218497a012e0812654aa1b36ee72d177a"
+        }
+      }
+    },
+    "ec47835a328b5aad2d9f661cbf92c4ac4fa7ee9b": {
+      "url": "https://job.am/job/mid-level-php-backend-developer-76146",
+      "fingerprint": "94bf8c39a555e9996cca16f61003763cbd385fed",
+      "first_seen": "2026-12-13T18:05:55+04:00",
+      "last_seen": "2026-12-13T18:05:55+04:00",
+      "decisions": {
+        "dev": {
+          "result": "rejected",
+          "requirements_hash": "2dd86e397316856944b3e645e7ee38ffd8fde48c"
         }
       }
     }

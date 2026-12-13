@@ -1,7 +1,406 @@
 {
   "role": "dev",
-  "last_search_at": "2026-12-12T18:39:18+04:00",
+  "last_search_at": "2026-12-13T18:05:55+04:00",
   "searches": [
+    {
+      "searched_at": "2026-12-13T18:05:55+04:00",
+      "sources": [
+        "ABL Jobs",
+        "ACBA",
+        "AEB",
+        "Addevice",
+        "Align Technology",
+        "Ameriabank",
+        "Aparg",
+        "Apollo GraphQL",
+        "ArCa",
+        "Arc.dev",
+        "Armtechblog",
+        "Authentic Jobs",
+        "Backblaze",
+        "BeyondTrust",
+        "Bonapolia",
+        "Built In",
+        "Censys",
+        "Cerebras",
+        "Close",
+        "Coalition Technologies",
+        "Coinbase",
+        "Commit",
+        "CoreWeave",
+        "Cornelis Networks",
+        "Crossover",
+        "Crusoe",
+        "Cryptocurrency Jobs",
+        "Current",
+        "Customer.io",
+        "DailyRemote",
+        "Databento",
+        "Dev Studio 360",
+        "Dice",
+        "Digitain",
+        "Doximity",
+        "Dribbble Jobs",
+        "Dropzone AI",
+        "Dynamite Jobs",
+        "E-Works",
+        "EPAM",
+        "EU Remote Jobs",
+        "Eneba",
+        "Ethixbase360",
+        "Eurodyn",
+        "Evoca",
+        "Evolve",
+        "FCC",
+        "Fingerprint",
+        "Firebird",
+        "Fireworks AI",
+        "Flatworld",
+        "Foorilla",
+        "Fortra",
+        "Freedom Finance Armenia",
+        "Freedom Finance EU",
+        "Freehire",
+        "Fundraise Up",
+        "Gamingtec",
+        "GitLab",
+        "GlobalDev",
+        "GuidePoint Security",
+        "HN Hiring",
+        "Hacker News",
+        "Hammerspace",
+        "Himalayas DEV",
+        "Himalayas QA",
+        "HireHi",
+        "Hirify PHP",
+        "Honeycomb",
+        "Hud",
+        "Humain Dev Systems",
+        "Hyperbolic",
+        "ITA Jobs",
+        "Indeed DEV",
+        "Indeed QA",
+        "Instacart",
+        "Intetics",
+        "JS Remotely",
+        "Jobgether DEV",
+        "Jobgether QA",
+        "Jobnewspost",
+        "Jobspresso",
+        "Jooble DEV",
+        "Jooble QA",
+        "JustRemote",
+        "Kake",
+        "Kin",
+        "Krisp",
+        "Lambda US",
+        "LaraJobs",
+        "Lightning AI",
+        "Mac's List",
+        "Metabase",
+        "Microchip",
+        "Motu Novu",
+        "N-iX",
+        "NRGaming",
+        "Naghashyan",
+        "Nextcloud",
+        "Nextstack",
+        "Oxide Computer",
+        "Phantom",
+        "Pivotal Health",
+        "Playrix",
+        "Playsource",
+        "PowerToFly",
+        "Provectus",
+        "Pure Storage",
+        "RVC",
+        "RVC PHP",
+        "RVC QA",
+        "RaccoonSoft",
+        "Redcore",
+        "RemJobs",
+        "Remote 100k",
+        "Remote Backend Jobs",
+        "Remote Backend Jobs PHP",
+        "Remote Backend Jobs Python",
+        "Remote Hunt DEV",
+        "Remote Hunt QA",
+        "Remote Nomad Jobs",
+        "Remote Rocketship",
+        "Remote.co",
+        "RemoteHunter PHP",
+        "RemoteHunter Python",
+        "RemoteLeaf",
+        "RemoteOtter",
+        "RemoteWorkMate",
+        "Remoteok",
+        "Remotes",
+        "Remotive",
+        "Rocket Systems",
+        "Rockinrole",
+        "Root",
+        "RunPod",
+        "SCAYLE",
+        "SambaNova",
+        "Scopic Software",
+        "SensioLabs",
+        "Shopware",
+        "SiGMA World",
+        "Sidecar Health",
+        "SkipTheDrive",
+        "Smartcat",
+        "SoftConstruct",
+        "Softmedia",
+        "Spatie",
+        "Spryker",
+        "Staff.am",
+        "Staff.am Categories",
+        "Stedi",
+        "Supabase",
+        "Sylius",
+        "TUMO",
+        "Talanto DEV",
+        "Talanto QA",
+        "TensorWave",
+        "Tether",
+        "Thumbtack",
+        "Tighten",
+        "Trivago",
+        "TrueUp",
+        "Upsun",
+        "Vecto Digital",
+        "Victra",
+        "Virtual Vocations",
+        "Vultr",
+        "WEKA",
+        "We Work Remotely",
+        "WeConstruct AI",
+        "Webiz",
+        "Wellfound",
+        "Whatnot",
+        "Whitesnake",
+        "Wikimedia",
+        "Workable",
+        "Workew",
+        "Working Nomads",
+        "Workx",
+        "Xsolla",
+        "Yerevan TMCYC",
+        "YozmaTech",
+        "himalayas",
+        "iFix Group",
+        "iGaming Hunt",
+        "remoteok",
+        "remotive",
+        "weworkremotely",
+        "web search"
+      ],
+      "found": 2011,
+      "matched": 3,
+      "new": 2,
+      "errors": [
+        {
+          "source": "Armtechblog",
+          "message": "URLError: <urlopen error Tunnel connection failed: 403 not in this command's allowed_domains ? re-run the command with this host listed if it needs it>"
+        },
+        {
+          "source": "Rockinrole",
+          "message": "URLError: <urlopen error Tunnel connection failed: 403 not in this command's allowed_domains ? re-run the command with this host listed if it needs it>"
+        },
+        {
+          "source": "RemoteWorkMate",
+          "message": "URLError: <urlopen error Tunnel connection failed: 403 not in this command's allowed_domains ? re-run the command with this host listed if it needs it>"
+        },
+        {
+          "source": "JustRemote",
+          "message": "URLError: <urlopen error Tunnel connection failed: 403 not in this command's allowed_domains ? re-run the command with this host listed if it needs it>"
+        },
+        {
+          "source": "Indeed DEV",
+          "message": "URLError: <urlopen error Tunnel connection failed: 403 not in this command's allowed_domains ? re-run the command with this host listed if it needs it>"
+        },
+        {
+          "source": "Indeed QA",
+          "message": "URLError: <urlopen error Tunnel connection failed: 403 not in this command's allowed_domains ? re-run the command with this host listed if it needs it>"
+        },
+        {
+          "source": "Crossover",
+          "message": "URLError: <urlopen error Tunnel connection failed: 403 not in this command's allowed_domains ? re-run the command with this host listed if it needs it>"
+        },
+        {
+          "source": "Dynamite Jobs",
+          "message": "URLError: <urlopen error Tunnel connection failed: 403 not in this command's allowed_domains ? re-run the command with this host listed if it needs it>"
+        },
+        {
+          "source": "Remote.co",
+          "message": "URLError: <urlopen error Tunnel connection failed: 403 not in this command's allowed_domains ? re-run the command with this host listed if it needs it>"
+        },
+        {
+          "source": "Virtual Vocations",
+          "message": "URLError: <urlopen error Tunnel connection failed: 403 not in this command's allowed_domains ? re-run the command with this host listed if it needs it>"
+        },
+        {
+          "source": "DailyRemote",
+          "message": "URLError: <urlopen error Tunnel connection failed: 403 not in this command's allowed_domains ? re-run the command with this host listed if it needs it>"
+        },
+        {
+          "source": "Wellfound",
+          "message": "URLError: <urlopen error Tunnel connection failed: 403 not in this command's allowed_domains ? re-run the command with this host listed if it needs it>"
+        },
+        {
+          "source": "Flatworld",
+          "message": "URLError: <urlopen error Tunnel connection failed: 403 not in this command's allowed_domains ? re-run the command with this host listed if it needs it>"
+        },
+        {
+          "source": "Remote Rocketship",
+          "message": "URLError: <urlopen error Tunnel connection failed: 403 not in this command's allowed_domains ? re-run the command with this host listed if it needs it>"
+        },
+        {
+          "source": "Working Nomads",
+          "message": "URLError: <urlopen error Tunnel connection failed: 403 not in this command's allowed_domains ? re-run the command with this host listed if it needs it>"
+        },
+        {
+          "source": "JS Remotely",
+          "message": "URLError: <urlopen error Tunnel connection failed: 403 not in this command's allowed_domains ? re-run the command with this host listed if it needs it>"
+        },
+        {
+          "source": "Jobspresso",
+          "message": "URLError: <urlopen error Tunnel connection failed: 403 not in this command's allowed_domains ? re-run the command with this host listed if it needs it>"
+        },
+        {
+          "source": "Arc.dev",
+          "message": "URLError: <urlopen error Tunnel connection failed: 403 not in this command's allowed_domains ? re-run the command with this host listed if it needs it>"
+        },
+        {
+          "source": "Jooble DEV",
+          "message": "URLError: <urlopen error Tunnel connection failed: 403 not in this command's allowed_domains ? re-run the command with this host listed if it needs it>"
+        },
+        {
+          "source": "Jooble QA",
+          "message": "URLError: <urlopen error Tunnel connection failed: 403 not in this command's allowed_domains ? re-run the command with this host listed if it needs it>"
+        },
+        {
+          "source": "SkipTheDrive",
+          "message": "URLError: <urlopen error Tunnel connection failed: 403 not in this command's allowed_domains ? re-run the command with this host listed if it needs it>"
+        },
+        {
+          "source": "PowerToFly",
+          "message": "URLError: <urlopen error Tunnel connection failed: 403 not in this command's allowed_domains ? re-run the command with this host listed if it needs it>"
+        },
+        {
+          "source": "Built In",
+          "message": "URLError: <urlopen error Tunnel connection failed: 403 not in this command's allowed_domains ? re-run the command with this host listed if it needs it>"
+        },
+        {
+          "source": "Authentic Jobs",
+          "message": "URLError: <urlopen error Tunnel connection failed: 403 not in this command's allowed_domains ? re-run the command with this host listed if it needs it>"
+        },
+        {
+          "source": "Remotes",
+          "message": "URLError: <urlopen error Tunnel connection failed: 403 not in this command's allowed_domains ? re-run the command with this host listed if it needs it>"
+        },
+        {
+          "source": "Workew",
+          "message": "URLError: <urlopen error Tunnel connection failed: 403 not in this command's allowed_domains ? re-run the command with this host listed if it needs it>"
+        },
+        {
+          "source": "RemoteLeaf",
+          "message": "URLError: <urlopen error Tunnel connection failed: 403 not in this command's allowed_domains ? re-run the command with this host listed if it needs it>"
+        },
+        {
+          "source": "Jobgether DEV",
+          "message": "URLError: <urlopen error Tunnel connection failed: 403 not in this command's allowed_domains ? re-run the command with this host listed if it needs it>"
+        },
+        {
+          "source": "Jobgether QA",
+          "message": "URLError: <urlopen error Tunnel connection failed: 403 not in this command's allowed_domains ? re-run the command with this host listed if it needs it>"
+        },
+        {
+          "source": "Mac's List",
+          "message": "URLError: <urlopen error Tunnel connection failed: 403 not in this command's allowed_domains ? re-run the command with this host listed if it needs it>"
+        },
+        {
+          "source": "Dice",
+          "message": "URLError: <urlopen error Tunnel connection failed: 403 not in this command's allowed_domains ? re-run the command with this host listed if it needs it>"
+        },
+        {
+          "source": "Dribbble Jobs",
+          "message": "URLError: <urlopen error Tunnel connection failed: 403 not in this command's allowed_domains ? re-run the command with this host listed if it needs it>"
+        },
+        {
+          "source": "Remote 100k",
+          "message": "URLError: <urlopen error Tunnel connection failed: 403 not in this command's allowed_domains ? re-run the command with this host listed if it needs it>"
+        },
+        {
+          "source": "GitLab",
+          "message": "URLError: <urlopen error Tunnel connection failed: 403 not in this command's allowed_domains ? re-run the command with this host listed if it needs it>"
+        },
+        {
+          "source": "Supabase",
+          "message": "URLError: <urlopen error Tunnel connection failed: 403 not in this command's allowed_domains ? re-run the command with this host listed if it needs it>"
+        },
+        {
+          "source": "Hud",
+          "message": "URLError: <urlopen error Tunnel connection failed: 403 not in this command's allowed_domains ? re-run the command with this host listed if it needs it>"
+        },
+        {
+          "source": "Honeycomb",
+          "message": "URLError: <urlopen error Tunnel connection failed: 403 not in this command's allowed_domains ? re-run the command with this host listed if it needs it>"
+        },
+        {
+          "source": "Customer.io",
+          "message": "URLError: <urlopen error Tunnel connection failed: 403 not in this command's allowed_domains ? re-run the command with this host listed if it needs it>"
+        },
+        {
+          "source": "Metabase",
+          "message": "URLError: <urlopen error Tunnel connection failed: 403 not in this command's allowed_domains ? re-run the command with this host listed if it needs it>"
+        },
+        {
+          "source": "Databento",
+          "message": "URLError: <urlopen error Tunnel connection failed: 403 not in this command's allowed_domains ? re-run the command with this host listed if it needs it>"
+        },
+        {
+          "source": "Apollo GraphQL",
+          "message": "URLError: <urlopen error Tunnel connection failed: 403 not in this command's allowed_domains ? re-run the command with this host listed if it needs it>"
+        },
+        {
+          "source": "Close",
+          "message": "URLError: <urlopen error Tunnel connection failed: 403 not in this command's allowed_domains ? re-run the command with this host listed if it needs it>"
+        },
+        {
+          "source": "Instacart",
+          "message": "URLError: <urlopen error Tunnel connection failed: 403 not in this command's allowed_domains ? re-run the command with this host listed if it needs it>"
+        },
+        {
+          "source": "Whatnot",
+          "message": "URLError: <urlopen error Tunnel connection failed: 403 not in this command's allowed_domains ? re-run the command with this host listed if it needs it>"
+        },
+        {
+          "source": "Thumbtack",
+          "message": "URLError: <urlopen error Tunnel connection failed: 403 not in this command's allowed_domains ? re-run the command with this host listed if it needs it>"
+        },
+        {
+          "source": "Evolve",
+          "message": "URLError: <urlopen error Tunnel connection failed: 403 not in this command's allowed_domains ? re-run the command with this host listed if it needs it>"
+        },
+        {
+          "source": "Coinbase",
+          "message": "URLError: <urlopen error Tunnel connection failed: 403 not in this command's allowed_domains ? re-run the command with this host listed if it needs it>"
+        },
+        {
+          "source": "Kin",
+          "message": "URLError: <urlopen error Tunnel connection failed: 403 not in this command's allowed_domains ? re-run the command with this host listed if it needs it>"
+        },
+        {
+          "source": "Root",
+          "message": "URLError: <urlopen error Tunnel connection failed: 403 not in this command's allowed_domains ? re-run the command with this host listed if it needs it>"
+        },
+        {
+          "source": "Phantom",
+          "message": "URLError: <urlopen error Tunnel connection failed: 403 not in this command's allowed_domains ? re-run the command with this host listed if it needs it>"
+        }
+      ]
+    },
     {
       "searched_at": "2026-12-12T18:39:18+04:00",
       "sources": [
@@ -335,21 +734,91 @@
   ],
   "jobs": [
     {
+      "id": "9813f3bab69e4d050d6dc7e328dc44384b810900",
+      "fingerprint": "49d7a9a0d8b5724068e91f6b590023be67541d0e",
+      "title": "Full-Stack Vue/Laravel Engineer",
+      "company": "Aparg",
+      "links": {
+        "official": "https://aparg.com/full-stack-vue-laravel-engineer",
+        "secondary": null
+      },
+      "urls": [
+        "https://aparg.com/full-stack-vue-laravel-engineer"
+      ],
+      "posted_date": null,
+      "deadline_date": null,
+      "found_at": "2026-12-13T18:05:55+04:00",
+      "last_seen_at": "2026-12-13T18:05:55+04:00",
+      "source": "aparg.com",
+      "location": "Yerevan, Armenia",
+      "work_mode": null,
+      "employment_type": "Full-time",
+      "salary": null,
+      "score": 68,
+      "reasons": [
+        "Laravel (modern PHP) backend",
+        "Yerevan, Armenia",
+        "REST APIs, MySQL/PostgreSQL, OOP/design patterns",
+        "AI-assisted development"
+      ],
+      "missing": [
+        "Vue.js-heavy full-stack",
+        "Outsourcing company, not iGaming",
+        "LLM/RAG/MCP experience"
+      ],
+      "status": "new"
+    },
+    {
+      "id": "8a907f03e870fbb7262d586720da19f4ce6753e1",
+      "fingerprint": "b7b9caeb5ff02ac8c6437a1b660202e622ef392b",
+      "title": "PHP Developer",
+      "company": "Peratera",
+      "links": {
+        "official": null,
+        "secondary": "https://app.rvc.global/vacancy/view/peratera-php-developer-735851"
+      },
+      "urls": [
+        "https://app.rvc.global/vacancy/view/peratera-php-developer-735851"
+      ],
+      "posted_date": "2026-12-10",
+      "deadline_date": null,
+      "found_at": "2026-12-13T18:05:55+04:00",
+      "last_seen_at": "2026-12-13T18:05:55+04:00",
+      "source": "rvc.global",
+      "location": "Remote (Worldwide per RVC)",
+      "work_mode": "remote",
+      "employment_type": "Full-time",
+      "salary": null,
+      "score": 70,
+      "reasons": [
+        "PHP 8.3 payment gateway (fintech)",
+        "Payment provider integrations, REST API, webhooks",
+        "MySQL, Grafana, Docker/Kubernetes",
+        "Incident investigation and RCA"
+      ],
+      "missing": [
+        "Remote scope: RVC lists it as worldwide, but the country list shows Europe/Georgia/Middle East and not Armenia, so check eligibility",
+        "Legacy CodeIgniter + DDD rather than Symfony"
+      ],
+      "status": "new"
+    },
+    {
       "id": "0aefeb831ed3648c6a6409ad1312f6214b126c8f",
       "fingerprint": "ef7100edacccef8f47359f1952e5a27eb93e7c24",
       "title": "PHP Developer (Flex-Time, Remote/Global)",
       "company": "Motu Novu LLC",
       "links": {
-        "official": null,
+        "official": "https://motunovu.com/php-developer-flex-remote-global",
         "secondary": "https://hirehi.ru/development/php-developer-flex-time-remote-global-362480"
       },
       "urls": [
-        "https://hirehi.ru/development/php-developer-flex-time-remote-global-362480"
+        "https://hirehi.ru/development/php-developer-flex-time-remote-global-362480",
+        "https://motunovu.com/php-developer-flex-remote-global"
       ],
       "posted_date": "2026-12-10",
       "deadline_date": null,
       "found_at": "2026-12-12T18:39:18+04:00",
-      "last_seen_at": "2026-12-12T18:39:18+04:00",
+      "last_seen_at": "2026-12-13T18:05:55+04:00",
       "source": "HireHi",
       "location": "Remote (Global)",
       "work_mode": "remote",
@@ -364,7 +833,7 @@
       "missing": [
         "Part-time 15–25 h/week, independent contractor"
       ],
-      "status": "new"
+      "status": "active"
     },
     {
       "id": "a676b8230ce1505f6e6c56e2b96bc6cb5864ef96",
@@ -381,7 +850,7 @@
       "posted_date": "2026-11-29",
       "deadline_date": null,
       "found_at": "2026-12-12T18:39:18+04:00",
-      "last_seen_at": "2026-12-12T18:39:18+04:00",
+      "last_seen_at": "2026-12-13T18:05:55+04:00",
       "source": "HireHi",
       "location": "Remote (any country)",
       "work_mode": "remote",
@@ -397,7 +866,7 @@
         "Contract handover project, not permanent",
         "HR/payroll domain"
       ],
-      "status": "new"
+      "status": "active"
     },
     {
       "id": "b15111caa8624572a5fcb45b09484f6a20b871c5",
@@ -414,7 +883,7 @@
       "posted_date": "2026-12-10",
       "deadline_date": null,
       "found_at": "2026-12-12T18:39:18+04:00",
-      "last_seen_at": "2026-12-12T18:39:18+04:00",
+      "last_seen_at": "2026-12-13T18:05:55+04:00",
       "source": "Remote Backend Jobs",
       "location": "Worldwide",
       "work_mode": "remote",
@@ -429,7 +898,7 @@
       "missing": [
         "Employer name hidden behind Jobgether"
       ],
-      "status": "new"
+      "status": "active"
     },
     {
       "id": "61527009b85ee1a4c3866811ac78fec90167339c",
@@ -438,15 +907,16 @@
       "company": "Gamingtec",
       "links": {
         "official": "https://gamingtec.com/careers/senior-php-developer",
-        "secondary": null
+        "secondary": "https://remjobs.works/job/gamingtec/senior-backend-developer-php-7f5ed1847732b1fc"
       },
       "urls": [
-        "https://gamingtec.com/careers/senior-php-developer"
+        "https://gamingtec.com/careers/senior-php-developer",
+        "https://remjobs.works/job/gamingtec/senior-backend-developer-php-7f5ed1847732b1fc"
       ],
       "posted_date": "2026-09-11",
       "deadline_date": null,
       "found_at": "2026-12-12T18:39:18+04:00",
-      "last_seen_at": "2026-12-12T18:39:18+04:00",
+      "last_seen_at": "2026-12-13T18:05:55+04:00",
       "source": "web search",
       "location": "Yerevan, Armenia (also London, Limassol, Tbilisi)",
       "work_mode": null,
@@ -454,14 +924,14 @@
       "salary": null,
       "score": 86,
       "reasons": [
-        "iGaming platform",
-        "Laravel + Symfony, PHP 8",
-        "Yerevan office listed"
+        "iGaming",
+        "Senior PHP backend",
+        "Yerevan office"
       ],
       "missing": [
         "MongoDB/ELK nice-to-have"
       ],
-      "status": "new"
+      "status": "active"
     },
     {
       "id": "8fa701c3afe3c11b0e7195899fa3ac0211f06934",
@@ -509,7 +979,7 @@
       "posted_date": "2026-12-03",
       "deadline_date": null,
       "found_at": "2026-12-11T13:34:17+04:00",
-      "last_seen_at": "2026-12-12T18:39:18+04:00",
+      "last_seen_at": "2026-12-13T18:05:55+04:00",
       "source": "Hirify PHP",
       "location": "Remote (Global)",
       "work_mode": "remote",
@@ -543,7 +1013,7 @@
       "posted_date": "2026-12-01",
       "deadline_date": null,
       "found_at": "2026-12-11T13:34:17+04:00",
-      "last_seen_at": "2026-12-12T18:39:18+04:00",
+      "last_seen_at": "2026-12-13T18:05:55+04:00",
       "source": "Hirify PHP",
       "location": "Remote (Global)",
       "work_mode": "remote",

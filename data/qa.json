@@ -1,7 +1,406 @@
 {
   "role": "qa",
-  "last_search_at": "2026-12-12T18:39:18+04:00",
+  "last_search_at": "2026-12-13T18:05:55+04:00",
   "searches": [
+    {
+      "searched_at": "2026-12-13T18:05:55+04:00",
+      "sources": [
+        "ABL Jobs",
+        "ACBA",
+        "AEB",
+        "Addevice",
+        "Align Technology",
+        "Ameriabank",
+        "Aparg",
+        "Apollo GraphQL",
+        "ArCa",
+        "Arc.dev",
+        "Armtechblog",
+        "Authentic Jobs",
+        "Backblaze",
+        "BeyondTrust",
+        "Bonapolia",
+        "Built In",
+        "Censys",
+        "Cerebras",
+        "Close",
+        "Coalition Technologies",
+        "Coinbase",
+        "Commit",
+        "CoreWeave",
+        "Cornelis Networks",
+        "Crossover",
+        "Crusoe",
+        "Cryptocurrency Jobs",
+        "Current",
+        "Customer.io",
+        "DailyRemote",
+        "Databento",
+        "Dev Studio 360",
+        "Dice",
+        "Digitain",
+        "Doximity",
+        "Dribbble Jobs",
+        "Dropzone AI",
+        "Dynamite Jobs",
+        "E-Works",
+        "EPAM",
+        "EU Remote Jobs",
+        "Eneba",
+        "Ethixbase360",
+        "Eurodyn",
+        "Evoca",
+        "Evolve",
+        "FCC",
+        "Fingerprint",
+        "Firebird",
+        "Fireworks AI",
+        "Flatworld",
+        "Foorilla",
+        "Fortra",
+        "Freedom Finance Armenia",
+        "Freedom Finance EU",
+        "Freehire",
+        "Fundraise Up",
+        "Gamingtec",
+        "GitLab",
+        "GlobalDev",
+        "GuidePoint Security",
+        "HN Hiring",
+        "Hacker News",
+        "Hammerspace",
+        "Himalayas DEV",
+        "Himalayas QA",
+        "HireHi",
+        "Hirify PHP",
+        "Honeycomb",
+        "Hud",
+        "Humain Dev Systems",
+        "Hyperbolic",
+        "ITA Jobs",
+        "Indeed DEV",
+        "Indeed QA",
+        "Instacart",
+        "Intetics",
+        "JS Remotely",
+        "Jobgether DEV",
+        "Jobgether QA",
+        "Jobnewspost",
+        "Jobspresso",
+        "Jooble DEV",
+        "Jooble QA",
+        "JustRemote",
+        "Kake",
+        "Kin",
+        "Krisp",
+        "Lambda US",
+        "LaraJobs",
+        "Lightning AI",
+        "Mac's List",
+        "Metabase",
+        "Microchip",
+        "Motu Novu",
+        "N-iX",
+        "NRGaming",
+        "Naghashyan",
+        "Nextcloud",
+        "Nextstack",
+        "Oxide Computer",
+        "Phantom",
+        "Pivotal Health",
+        "Playrix",
+        "Playsource",
+        "PowerToFly",
+        "Provectus",
+        "Pure Storage",
+        "RVC",
+        "RVC PHP",
+        "RVC QA",
+        "RaccoonSoft",
+        "Redcore",
+        "RemJobs",
+        "Remote 100k",
+        "Remote Backend Jobs",
+        "Remote Backend Jobs PHP",
+        "Remote Backend Jobs Python",
+        "Remote Hunt DEV",
+        "Remote Hunt QA",
+        "Remote Nomad Jobs",
+        "Remote Rocketship",
+        "Remote.co",
+        "RemoteHunter PHP",
+        "RemoteHunter Python",
+        "RemoteLeaf",
+        "RemoteOtter",
+        "RemoteWorkMate",
+        "Remoteok",
+        "Remotes",
+        "Remotive",
+        "Rocket Systems",
+        "Rockinrole",
+        "Root",
+        "RunPod",
+        "SCAYLE",
+        "SambaNova",
+        "Scopic Software",
+        "SensioLabs",
+        "Shopware",
+        "SiGMA World",
+        "Sidecar Health",
+        "SkipTheDrive",
+        "Smartcat",
+        "SoftConstruct",
+        "Softmedia",
+        "Spatie",
+        "Spryker",
+        "Staff.am",
+        "Staff.am Categories",
+        "Stedi",
+        "Supabase",
+        "Sylius",
+        "TUMO",
+        "Talanto DEV",
+        "Talanto QA",
+        "TensorWave",
+        "Tether",
+        "Thumbtack",
+        "Tighten",
+        "Trivago",
+        "TrueUp",
+        "Upsun",
+        "Vecto Digital",
+        "Victra",
+        "Virtual Vocations",
+        "Vultr",
+        "WEKA",
+        "We Work Remotely",
+        "WeConstruct AI",
+        "Webiz",
+        "Wellfound",
+        "Whatnot",
+        "Whitesnake",
+        "Wikimedia",
+        "Workable",
+        "Workew",
+        "Working Nomads",
+        "Workx",
+        "Xsolla",
+        "Yerevan TMCYC",
+        "YozmaTech",
+        "himalayas",
+        "iFix Group",
+        "iGaming Hunt",
+        "remoteok",
+        "remotive",
+        "weworkremotely",
+        "web search"
+      ],
+      "found": 2011,
+      "matched": 8,
+      "new": 5,
+      "errors": [
+        {
+          "source": "Armtechblog",
+          "message": "URLError: <urlopen error Tunnel connection failed: 403 not in this command's allowed_domains ? re-run the command with this host listed if it needs it>"
+        },
+        {
+          "source": "Rockinrole",
+          "message": "URLError: <urlopen error Tunnel connection failed: 403 not in this command's allowed_domains ? re-run the command with this host listed if it needs it>"
+        },
+        {
+          "source": "RemoteWorkMate",
+          "message": "URLError: <urlopen error Tunnel connection failed: 403 not in this command's allowed_domains ? re-run the command with this host listed if it needs it>"
+        },
+        {
+          "source": "JustRemote",
+          "message": "URLError: <urlopen error Tunnel connection failed: 403 not in this command's allowed_domains ? re-run the command with this host listed if it needs it>"
+        },
+        {
+          "source": "Indeed DEV",
+          "message": "URLError: <urlopen error Tunnel connection failed: 403 not in this command's allowed_domains ? re-run the command with this host listed if it needs it>"
+        },
+        {
+          "source": "Indeed QA",
+          "message": "URLError: <urlopen error Tunnel connection failed: 403 not in this command's allowed_domains ? re-run the command with this host listed if it needs it>"
+        },
+        {
+          "source": "Crossover",
+          "message": "URLError: <urlopen error Tunnel connection failed: 403 not in this command's allowed_domains ? re-run the command with this host listed if it needs it>"
+        },
+        {
+          "source": "Dynamite Jobs",
+          "message": "URLError: <urlopen error Tunnel connection failed: 403 not in this command's allowed_domains ? re-run the command with this host listed if it needs it>"
+        },
+        {
+          "source": "Remote.co",
+          "message": "URLError: <urlopen error Tunnel connection failed: 403 not in this command's allowed_domains ? re-run the command with this host listed if it needs it>"
+        },
+        {
+          "source": "Virtual Vocations",
+          "message": "URLError: <urlopen error Tunnel connection failed: 403 not in this command's allowed_domains ? re-run the command with this host listed if it needs it>"
+        },
+        {
+          "source": "DailyRemote",
+          "message": "URLError: <urlopen error Tunnel connection failed: 403 not in this command's allowed_domains ? re-run the command with this host listed if it needs it>"
+        },
+        {
+          "source": "Wellfound",
+          "message": "URLError: <urlopen error Tunnel connection failed: 403 not in this command's allowed_domains ? re-run the command with this host listed if it needs it>"
+        },
+        {
+          "source": "Flatworld",
+          "message": "URLError: <urlopen error Tunnel connection failed: 403 not in this command's allowed_domains ? re-run the command with this host listed if it needs it>"
+        },
+        {
+          "source": "Remote Rocketship",
+          "message": "URLError: <urlopen error Tunnel connection failed: 403 not in this command's allowed_domains ? re-run the command with this host listed if it needs it>"
+        },
+        {
+          "source": "Working Nomads",
+          "message": "URLError: <urlopen error Tunnel connection failed: 403 not in this command's allowed_domains ? re-run the command with this host listed if it needs it>"
+        },
+        {
+          "source": "JS Remotely",
+          "message": "URLError: <urlopen error Tunnel connection failed: 403 not in this command's allowed_domains ? re-run the command with this host listed if it needs it>"
+        },
+        {
+          "source": "Jobspresso",
+          "message": "URLError: <urlopen error Tunnel connection failed: 403 not in this command's allowed_domains ? re-run the command with this host listed if it needs it>"
+        },
+        {
+          "source": "Arc.dev",
+          "message": "URLError: <urlopen error Tunnel connection failed: 403 not in this command's allowed_domains ? re-run the command with this host listed if it needs it>"
+        },
+        {
+          "source": "Jooble DEV",
+          "message": "URLError: <urlopen error Tunnel connection failed: 403 not in this command's allowed_domains ? re-run the command with this host listed if it needs it>"
+        },
+        {
+          "source": "Jooble QA",
+          "message": "URLError: <urlopen error Tunnel connection failed: 403 not in this command's allowed_domains ? re-run the command with this host listed if it needs it>"
+        },
+        {
+          "source": "SkipTheDrive",
+          "message": "URLError: <urlopen error Tunnel connection failed: 403 not in this command's allowed_domains ? re-run the command with this host listed if it needs it>"
+        },
+        {
+          "source": "PowerToFly",
+          "message": "URLError: <urlopen error Tunnel connection failed: 403 not in this command's allowed_domains ? re-run the command with this host listed if it needs it>"
+        },
+        {
+          "source": "Built In",
+          "message": "URLError: <urlopen error Tunnel connection failed: 403 not in this command's allowed_domains ? re-run the command with this host listed if it needs it>"
+        },
+        {
+          "source": "Authentic Jobs",
+          "message": "URLError: <urlopen error Tunnel connection failed: 403 not in this command's allowed_domains ? re-run the command with this host listed if it needs it>"
+        },
+        {
+          "source": "Remotes",
+          "message": "URLError: <urlopen error Tunnel connection failed: 403 not in this command's allowed_domains ? re-run the command with this host listed if it needs it>"
+        },
+        {
+          "source": "Workew",
+          "message": "URLError: <urlopen error Tunnel connection failed: 403 not in this command's allowed_domains ? re-run the command with this host listed if it needs it>"
+        },
+        {
+          "source": "RemoteLeaf",
+          "message": "URLError: <urlopen error Tunnel connection failed: 403 not in this command's allowed_domains ? re-run the command with this host listed if it needs it>"
+        },
+        {
+          "source": "Jobgether DEV",
+          "message": "URLError: <urlopen error Tunnel connection failed: 403 not in this command's allowed_domains ? re-run the command with this host listed if it needs it>"
+        },
+        {
+          "source": "Jobgether QA",
+          "message": "URLError: <urlopen error Tunnel connection failed: 403 not in this command's allowed_domains ? re-run the command with this host listed if it needs it>"
+        },
+        {
+          "source": "Mac's List",
+          "message": "URLError: <urlopen error Tunnel connection failed: 403 not in this command's allowed_domains ? re-run the command with this host listed if it needs it>"
+        },
+        {
+          "source": "Dice",
+          "message": "URLError: <urlopen error Tunnel connection failed: 403 not in this command's allowed_domains ? re-run the command with this host listed if it needs it>"
+        },
+        {
+          "source": "Dribbble Jobs",
+          "message": "URLError: <urlopen error Tunnel connection failed: 403 not in this command's allowed_domains ? re-run the command with this host listed if it needs it>"
+        },
+        {
+          "source": "Remote 100k",
+          "message": "URLError: <urlopen error Tunnel connection failed: 403 not in this command's allowed_domains ? re-run the command with this host listed if it needs it>"
+        },
+        {
+          "source": "GitLab",
+          "message": "URLError: <urlopen error Tunnel connection failed: 403 not in this command's allowed_domains ? re-run the command with this host listed if it needs it>"
+        },
+        {
+          "source": "Supabase",
+          "message": "URLError: <urlopen error Tunnel connection failed: 403 not in this command's allowed_domains ? re-run the command with this host listed if it needs it>"
+        },
+        {
+          "source": "Hud",
+          "message": "URLError: <urlopen error Tunnel connection failed: 403 not in this command's allowed_domains ? re-run the command with this host listed if it needs it>"
+        },
+        {
+          "source": "Honeycomb",
+          "message": "URLError: <urlopen error Tunnel connection failed: 403 not in this command's allowed_domains ? re-run the command with this host listed if it needs it>"
+        },
+        {
+          "source": "Customer.io",
+          "message": "URLError: <urlopen error Tunnel connection failed: 403 not in this command's allowed_domains ? re-run the command with this host listed if it needs it>"
+        },
+        {
+          "source": "Metabase",
+          "message": "URLError: <urlopen error Tunnel connection failed: 403 not in this command's allowed_domains ? re-run the command with this host listed if it needs it>"
+        },
+        {
+          "source": "Databento",
+          "message": "URLError: <urlopen error Tunnel connection failed: 403 not in this command's allowed_domains ? re-run the command with this host listed if it needs it>"
+        },
+        {
+          "source": "Apollo GraphQL",
+          "message": "URLError: <urlopen error Tunnel connection failed: 403 not in this command's allowed_domains ? re-run the command with this host listed if it needs it>"
+        },
+        {
+          "source": "Close",
+          "message": "URLError: <urlopen error Tunnel connection failed: 403 not in this command's allowed_domains ? re-run the command with this host listed if it needs it>"
+        },
+        {
+          "source": "Instacart",
+          "message": "URLError: <urlopen error Tunnel connection failed: 403 not in this command's allowed_domains ? re-run the command with this host listed if it needs it>"
+        },
+        {
+          "source": "Whatnot",
+          "message": "URLError: <urlopen error Tunnel connection failed: 403 not in this command's allowed_domains ? re-run the command with this host listed if it needs it>"
+        },
+        {
+          "source": "Thumbtack",
+          "message": "URLError: <urlopen error Tunnel connection failed: 403 not in this command's allowed_domains ? re-run the command with this host listed if it needs it>"
+        },
+        {
+          "source": "Evolve",
+          "message": "URLError: <urlopen error Tunnel connection failed: 403 not in this command's allowed_domains ? re-run the command with this host listed if it needs it>"
+        },
+        {
+          "source": "Coinbase",
+          "message": "URLError: <urlopen error Tunnel connection failed: 403 not in this command's allowed_domains ? re-run the command with this host listed if it needs it>"
+        },
+        {
+          "source": "Kin",
+          "message": "URLError: <urlopen error Tunnel connection failed: 403 not in this command's allowed_domains ? re-run the command with this host listed if it needs it>"
+        },
+        {
+          "source": "Root",
+          "message": "URLError: <urlopen error Tunnel connection failed: 403 not in this command's allowed_domains ? re-run the command with this host listed if it needs it>"
+        },
+        {
+          "source": "Phantom",
+          "message": "URLError: <urlopen error Tunnel connection failed: 403 not in this command's allowed_domains ? re-run the command with this host listed if it needs it>"
+        }
+      ]
+    },
     {
       "searched_at": "2026-12-12T18:39:18+04:00",
       "sources": [
@@ -335,6 +734,174 @@
   ],
   "jobs": [
     {
+      "id": "6ca383d044a5ec93b367a42d410630be7c6cbbb2",
+      "fingerprint": "d799dfff0dc825b878a44dd87fb547e4629e8997",
+      "title": "QA Engineer",
+      "company": "Aparg",
+      "links": {
+        "official": "https://aparg.com/qa-engineer",
+        "secondary": null
+      },
+      "urls": [
+        "https://aparg.com/qa-engineer"
+      ],
+      "posted_date": null,
+      "deadline_date": null,
+      "found_at": "2026-12-13T18:05:55+04:00",
+      "last_seen_at": "2026-12-13T18:05:55+04:00",
+      "source": "aparg.com",
+      "location": "Yerevan, Armenia",
+      "work_mode": null,
+      "employment_type": "Full-time",
+      "salary": null,
+      "score": 62,
+      "reasons": [
+        "Yerevan, Armenia",
+        "Manual + automated testing of web and mobile",
+        "Playwright",
+        "AI tools in testing"
+      ],
+      "missing": [
+        "Java not used (JS/TS)",
+        "LLM evaluation experience"
+      ],
+      "status": "new"
+    },
+    {
+      "id": "8a98a5813d6b8c66d23d1d5048c781c7b200ef72",
+      "fingerprint": "930ec8400ce55bb47ab93b93829fcaa405d5ddce",
+      "title": "Quality Assurance Engineer",
+      "company": "Siemens Industry Software CJSC",
+      "links": {
+        "official": null,
+        "secondary": "https://staff.am/jobs/quality-assurance/quality-assurance-engineer-253"
+      },
+      "urls": [
+        "https://staff.am/jobs/quality-assurance/quality-assurance-engineer-253"
+      ],
+      "posted_date": null,
+      "deadline_date": "2027-01-07",
+      "found_at": "2026-12-13T18:05:55+04:00",
+      "last_seen_at": "2026-12-13T18:05:55+04:00",
+      "source": "staff.am",
+      "location": "16 Halabyan St, Yerevan, Armenia",
+      "work_mode": "onsite",
+      "employment_type": "Full-time",
+      "salary": null,
+      "score": 68,
+      "reasons": [
+        "Yerevan, Armenia",
+        "Test automation and process improvement",
+        "Enterprise software product company",
+        "Mid level, permanent full-time"
+      ],
+      "missing": [
+        "Stack not stated in the post"
+      ],
+      "status": "new"
+    },
+    {
+      "id": "38e237cb1b2da915282f564337f0cfb9c946918c",
+      "fingerprint": "37e328610ca5baf14748c8c8e11419b0d3cb2585",
+      "title": "Strong Mid-Level QA Engineer",
+      "company": "TMCYC (Yerevan Municipality IT center)",
+      "links": {
+        "official": "https://tmcyc.yerevan.am/en/career-inner/20",
+        "secondary": null
+      },
+      "urls": [
+        "https://tmcyc.yerevan.am/en/career-inner/20"
+      ],
+      "posted_date": null,
+      "deadline_date": null,
+      "found_at": "2026-12-13T18:05:55+04:00",
+      "last_seen_at": "2026-12-13T18:05:55+04:00",
+      "source": "tmcyc.yerevan.am",
+      "location": "Yerevan, Armenia",
+      "work_mode": null,
+      "employment_type": "Full-time",
+      "salary": null,
+      "score": 72,
+      "reasons": [
+        "Yerevan, Armenia",
+        "Manual + automated testing",
+        "Selenium, TestNG, JUnit, Java",
+        "JMeter performance testing"
+      ],
+      "missing": [
+        "Public-sector employer",
+        "Posted date not shown"
+      ],
+      "status": "new"
+    },
+    {
+      "id": "ec85d5d956a41f984847ffccec0cd0365e3056a6",
+      "fingerprint": "d45488d344dc901442607b4c1ec32e552185c512",
+      "title": "Senior Automation Engineer",
+      "company": "Ness",
+      "links": {
+        "official": null,
+        "secondary": "https://app.rvc.global/vacancy/view/ness-senior-automation-engineer-733437"
+      },
+      "urls": [
+        "https://app.rvc.global/vacancy/view/ness-senior-automation-engineer-733437"
+      ],
+      "posted_date": "2026-12-09",
+      "deadline_date": null,
+      "found_at": "2026-12-13T18:05:55+04:00",
+      "last_seen_at": "2026-12-13T18:05:55+04:00",
+      "source": "rvc.global",
+      "location": "Remote (Worldwide per RVC)",
+      "work_mode": "remote",
+      "employment_type": "Full-time",
+      "salary": null,
+      "score": 76,
+      "reasons": [
+        "Java automation frameworks",
+        "Playwright",
+        "API test automation and backend quality",
+        "Test strategy ownership"
+      ],
+      "missing": [
+        "Remote scope: RVC lists it as worldwide, but the country list does not name Armenia, so check eligibility"
+      ],
+      "status": "new"
+    },
+    {
+      "id": "5de44ee3345372bb00c34357adaae19e7f7b8bf5",
+      "fingerprint": "8eb9aec6a032ecbf0200a8857e628aeb928f89fe",
+      "title": "QA Engineer – B2B Integration Platform (Corporate Banking APIs)",
+      "company": "Coorb",
+      "links": {
+        "official": null,
+        "secondary": "https://app.rvc.global/vacancy/view/coorb-qa-engineer-b2b-integration-platform-corporate-banking-apis-730118"
+      },
+      "urls": [
+        "https://app.rvc.global/vacancy/view/coorb-qa-engineer-b2b-integration-platform-corporate-banking-apis-730118"
+      ],
+      "posted_date": "2026-12-08",
+      "deadline_date": null,
+      "found_at": "2026-12-13T18:05:55+04:00",
+      "last_seen_at": "2026-12-13T18:05:55+04:00",
+      "source": "rvc.global",
+      "location": "Remote",
+      "work_mode": "remote",
+      "employment_type": "Full-time",
+      "salary": null,
+      "score": 72,
+      "reasons": [
+        "Senior API/backend QA",
+        "Java API test automation in CI/CD",
+        "Test strategy and plans",
+        "Performance testing, UAT, fintech/banking"
+      ],
+      "missing": [
+        "Little UI automation",
+        "Remote scope: RVC lists it as worldwide, but the country list does not name Armenia, so check eligibility"
+      ],
+      "status": "new"
+    },
+    {
       "id": "a3aee2d1409b4914f1811d9d210d73e376c75268",
       "fingerprint": "9fd89f75cc0c14ba98ddf6038f5e424e481bd965",
       "title": "QA Engineer",
@@ -364,7 +931,7 @@
       "missing": [
         "Automation in JS/TypeScript, not Java"
       ],
-      "status": "new"
+      "status": "active"
     },
     {
       "id": "d6ef87dd0438f2b645d75ed3b2f799f57b6eb3d6",
@@ -398,7 +965,7 @@
         "Mobile automation (Appium)",
         "AI agent testing"
       ],
-      "status": "new"
+      "status": "active"
     },
     {
       "id": "b1da342e32fc442ab5d3483b9faca3be4e687b82",
@@ -410,12 +977,13 @@
         "secondary": "https://staff.am/jobs/quality-assurance/automation-qa-engineer-imagine-live-25"
       },
       "urls": [
-        "https://staff.am/jobs/quality-assurance/automation-qa-engineer-imagine-live-25"
+        "https://staff.am/jobs/quality-assurance/automation-qa-engineer-imagine-live-25",
+        "https://remjobs.works/job/digitain/automation-qa-engineer-imagine-live-ee435d3b87b1b853"
       ],
       "posted_date": null,
       "deadline_date": "2027-01-08",
       "found_at": "2026-12-12T18:39:18+04:00",
-      "last_seen_at": "2026-12-12T18:39:18+04:00",
+      "last_seen_at": "2026-12-13T18:05:55+04:00",
       "source": "staff.am",
       "location": "Yerevan, Armenia",
       "work_mode": null,
@@ -423,15 +991,14 @@
       "salary": null,
       "score": 62,
       "reasons": [
-        "iGaming (live casino)",
         "Yerevan",
-        "E2E + API automation, page objects"
+        "Automation QA"
       ],
       "missing": [
         "Playwright/Cypress with JS/TypeScript",
         "Mid level (2+ years)"
       ],
-      "status": "new"
+      "status": "active"
     },
     {
       "id": "81edcdcdc924f9ac6470e6ca5cd0fcfb019ba639",
@@ -448,7 +1015,7 @@
       "posted_date": null,
       "deadline_date": null,
       "found_at": "2026-12-11T13:34:17+04:00",
-      "last_seen_at": "2026-12-12T18:39:18+04:00",
+      "last_seen_at": "2026-12-13T18:05:55+04:00",
       "source": "Kake",
       "location": "Remote",
       "work_mode": "remote",
@@ -512,7 +1079,7 @@
       "posted_date": "2026-11-10",
       "deadline_date": null,
       "found_at": "2026-12-11T13:34:17+04:00",
-      "last_seen_at": "2026-12-12T18:39:18+04:00",
+      "last_seen_at": "2026-12-13T18:05:55+04:00",
       "source": "Fortra",
       "location": "Armenia",
       "work_mode": "remote",
@@ -545,7 +1112,7 @@
       "posted_date": "2026-11-10",
       "deadline_date": null,
       "found_at": "2026-12-11T13:34:17+04:00",
-      "last_seen_at": "2026-12-12T18:39:18+04:00",
+      "last_seen_at": "2026-12-13T18:05:55+04:00",
       "source": "Fortra",
       "location": "Armenia",
       "work_mode": "remote",
@@ -570,15 +1137,16 @@
       "company": "Lineate",
       "links": {
         "official": "https://boards.greenhouse.io/lineate/jobs/8391717",
-        "secondary": null
+        "secondary": "https://remjobs.works/job/lineate/senior-qa-engineer-automation-focused-3eec277a0be7b1ef"
       },
       "urls": [
-        "https://boards.greenhouse.io/lineate/jobs/8391717"
+        "https://boards.greenhouse.io/lineate/jobs/8391717",
+        "https://remjobs.works/job/lineate/senior-qa-engineer-automation-focused-3eec277a0be7b1ef"
       ],
       "posted_date": "2026-11-15",
       "deadline_date": null,
       "found_at": "2026-12-11T13:34:17+04:00",
-      "last_seen_at": "2026-12-11T13:34:17+04:00",
+      "last_seen_at": "2026-12-13T18:05:55+04:00",
       "source": "web search",
       "location": "Yerevan, Armenia; Georgia office",
       "work_mode": null,
@@ -586,12 +1154,8 @@
       "salary": null,
       "score": 88,
       "reasons": [
-        "Yerevan office (Armenia)",
-        "Senior level",
-        "Uses Java",
-        "Uses Selenium",
-        "Uses Playwright",
-        "Uses Python"
+        "Yerevan, Armenia",
+        "Senior QA"
       ],
       "missing": [],
       "status": "active"
@@ -603,15 +1167,16 @@
       "company": "Lineate",
       "links": {
         "official": "https://boards.greenhouse.io/lineate/jobs/8398402",
-        "secondary": null
+        "secondary": "https://remjobs.works/job/lineate/senior-qa-engineer-6324c29e2cf06a35"
       },
       "urls": [
-        "https://boards.greenhouse.io/lineate/jobs/8398402"
+        "https://boards.greenhouse.io/lineate/jobs/8398402",
+        "https://remjobs.works/job/lineate/senior-qa-engineer-6324c29e2cf06a35"
       ],
       "posted_date": "2026-11-18",
       "deadline_date": null,
       "found_at": "2026-12-11T13:34:17+04:00",
-      "last_seen_at": "2026-12-11T13:34:17+04:00",
+      "last_seen_at": "2026-12-13T18:05:55+04:00",
       "source": "web search",
       "location": "Yerevan, Armenia; Georgia office",
       "work_mode": null,
@@ -619,12 +1184,8 @@
       "salary": null,
       "score": 82,
       "reasons": [
-        "Yerevan office (Armenia)",
-        "Senior level",
-        "Uses API",
-        "Uses Postman",
-        "Uses CI/CD",
-        "Uses SQL"
+        "Yerevan, Armenia",
+        "Senior QA"
       ],
       "missing": [],
       "status": "active"
