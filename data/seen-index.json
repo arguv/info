@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T18:05:55+04:00",
+  "updated_at": "2026-12-14T20:50:45+04:00",
   "requirements_hash": {
     "dev": "2dd86e397316856944b3e645e7ee38ffd8fde48c",
     "qa": "359b954218497a012e0812654aa1b36ee72d177a"
@@ -1631,6 +1631,222 @@
         "dev": {
           "result": "rejected",
           "requirements_hash": "2dd86e397316856944b3e645e7ee38ffd8fde48c"
+        }
+      }
+    },
+    "9c4a654a1e90e649142270a55f88e750b90bb742": {
+      "url": "https://jobs.lever.co/xsolla/164a8740-d61a-41ee-9d10-8892b60ac0cb",
+      "fingerprint": "9b2d5209d63dbb4d0eab611ea1bb62cc4f60437b",
+      "first_seen": "2026-12-14T20:50:45+04:00",
+      "last_seen": "2026-12-14T20:50:45+04:00",
+      "decisions": {
+        "dev": {
+          "result": "matched",
+          "job_id": "9c4a654a1e90e649142270a55f88e750b90bb742"
+        }
+      }
+    },
+    "38acb8e113ae26def11820e6174b565b657bde41": {
+      "url": "https://workingnomads.com/jobs/senior-qa-automation-engineer-proxify-2086614",
+      "fingerprint": "cf217a601a6010c77d07270801826b338af77cfd",
+      "first_seen": "2026-12-14T20:50:45+04:00",
+      "last_seen": "2026-12-14T20:50:45+04:00",
+      "decisions": {
+        "qa": {
+          "result": "matched",
+          "job_id": "38acb8e113ae26def11820e6174b565b657bde41"
+        }
+      }
+    },
+    "c8cf510c6538efed007a92a113757ce02139bd6f": {
+      "url": "https://himalayas.app/companies/mailerlite/jobs/engineering-manager",
+      "fingerprint": "8741521f98eacfeec4dd4d9a0b17fac07e2582cd",
+      "first_seen": "2026-12-14T20:50:45+04:00",
+      "last_seen": "2026-12-14T20:50:45+04:00",
+      "decisions": {
+        "dev": {
+          "result": "rejected",
+          "requirements_hash": "2dd86e397316856944b3e645e7ee38ffd8fde48c"
+        }
+      }
+    },
+    "81b627ed7fb60c5edbd0852518513978adabfa5c": {
+      "url": "https://jobs.lever.co/xsolla/0017fccd-82d6-42a8-8231-ccda407463f9",
+      "fingerprint": "cd5e38b526c44f9681196a1ba447ada8fe57ecff",
+      "first_seen": "2026-12-14T20:50:45+04:00",
+      "last_seen": "2026-12-14T20:50:45+04:00",
+      "decisions": {
+        "dev": {
+          "result": "rejected",
+          "requirements_hash": "2dd86e397316856944b3e645e7ee38ffd8fde48c"
+        }
+      }
+    },
+    "21243d8ccaa46a9ccd3be62e9fee2fda356a4dd2": {
+      "url": "https://t.me/iJobAm_IT/9231",
+      "fingerprint": "54a39b61acac0a618781309721b9a2a925eec692",
+      "first_seen": "2026-12-14T20:50:45+04:00",
+      "last_seen": "2026-12-14T20:50:45+04:00",
+      "decisions": {
+        "dev": {
+          "result": "rejected",
+          "requirements_hash": "2dd86e397316856944b3e645e7ee38ffd8fde48c"
+        }
+      }
+    },
+    "a90f75c4da7f3b9bd1a2379b5a786c76912570e8": {
+      "url": "https://t.me/iJobAm_IT/9240",
+      "fingerprint": "80a9d3acaf9041f243c6da055180f8f2a9da1e8e",
+      "first_seen": "2026-12-14T20:50:45+04:00",
+      "last_seen": "2026-12-14T20:50:45+04:00",
+      "decisions": {
+        "dev": {
+          "result": "rejected",
+          "requirements_hash": "2dd86e397316856944b3e645e7ee38ffd8fde48c"
+        }
+      }
+    },
+    "4575fd0e39b4ccb294fa4daff94aab764203e36f": {
+      "url": "https://t.me/iJobAm_IT/9244",
+      "fingerprint": "73910833624d46dcec88453e926f1f31f0a74b3c",
+      "first_seen": "2026-12-14T20:50:45+04:00",
+      "last_seen": "2026-12-14T20:50:45+04:00",
+      "decisions": {
+        "dev": {
+          "result": "rejected",
+          "requirements_hash": "2dd86e397316856944b3e645e7ee38ffd8fde48c"
+        }
+      }
+    },
+    "931cc8866a400edb08e48f9449b06696fbbaf22c": {
+      "url": "https://t.me/iJobAm_IT/9245",
+      "fingerprint": "f2cf1d594d0b95f0b21af9daa1f6dd35b7a6aca7",
+      "first_seen": "2026-12-14T20:50:45+04:00",
+      "last_seen": "2026-12-14T20:50:45+04:00",
+      "decisions": {
+        "dev": {
+          "result": "rejected",
+          "requirements_hash": "2dd86e397316856944b3e645e7ee38ffd8fde48c"
+        }
+      }
+    },
+    "33df7eff03ca58b924bc77546a6ef082f2944c95": {
+      "url": "https://linkedin.com/jobs/view/4501967319",
+      "fingerprint": "7cf1bf23e92e7c05ee91c185ce1b9a0308be049b",
+      "first_seen": "2026-12-14T20:50:45+04:00",
+      "last_seen": "2026-12-14T20:50:45+04:00",
+      "decisions": {
+        "dev": {
+          "result": "rejected",
+          "requirements_hash": "2dd86e397316856944b3e645e7ee38ffd8fde48c"
+        }
+      }
+    },
+    "db69fcaf50b0b88172d199122462a64979cd9337": {
+      "url": "https://linkedin.com/jobs/view/4501548158",
+      "fingerprint": "367e223d3f5f57e0cbd29699fabafcc931287b42",
+      "first_seen": "2026-12-14T20:50:45+04:00",
+      "last_seen": "2026-12-14T20:50:45+04:00",
+      "decisions": {
+        "dev": {
+          "result": "rejected",
+          "requirements_hash": "2dd86e397316856944b3e645e7ee38ffd8fde48c"
+        }
+      }
+    },
+    "d1d04de2ba9688c0bb50ecbdfb1542d0f793c724": {
+      "url": "https://staff.am/jobs/software-development/full-stack-developer-408",
+      "fingerprint": "86a33544da84bf04cd53413e8b03040fa7dfa6e4",
+      "first_seen": "2026-12-14T20:50:45+04:00",
+      "last_seen": "2026-12-14T20:50:45+04:00",
+      "decisions": {
+        "dev": {
+          "result": "rejected",
+          "requirements_hash": "2dd86e397316856944b3e645e7ee38ffd8fde48c"
+        }
+      }
+    },
+    "14b3946198921572f5b6ffee9e37ceb41899f281": {
+      "url": "https://jobs.workable.com/view/o58YHA3sdmzDnt2BvQEf9R/remote-senior-software-engineer---php-in-lithuania-at-creditstar",
+      "fingerprint": "bbab229864cdc85cebf17c59d274efe60624d65c",
+      "first_seen": "2026-12-14T20:50:45+04:00",
+      "last_seen": "2026-12-14T20:50:45+04:00",
+      "decisions": {
+        "dev": {
+          "result": "rejected",
+          "requirements_hash": "2dd86e397316856944b3e645e7ee38ffd8fde48c"
+        }
+      }
+    },
+    "531fd88930585ea55eeeac8da63e4057ac20b4fa": {
+      "url": "https://larajobs.com/jobs/juno-lead-backend-php-developer-9542",
+      "fingerprint": "5de778933b011df2f14124a8765b97a8bab733bf",
+      "first_seen": "2026-12-14T20:50:45+04:00",
+      "last_seen": "2026-12-14T20:50:45+04:00",
+      "decisions": {
+        "dev": {
+          "result": "rejected",
+          "requirements_hash": "2dd86e397316856944b3e645e7ee38ffd8fde48c"
+        }
+      }
+    },
+    "4d5977c92ae716a3068eabe6da0e555f8160b9df": {
+      "url": "https://larajobs.com/jobs/eugen-sr-backend-100-remoto-9598",
+      "fingerprint": "bbeed64c108b492550b28864d81d72244b270ed7",
+      "first_seen": "2026-12-14T20:50:45+04:00",
+      "last_seen": "2026-12-14T20:50:45+04:00",
+      "decisions": {
+        "dev": {
+          "result": "rejected",
+          "requirements_hash": "2dd86e397316856944b3e645e7ee38ffd8fde48c"
+        }
+      }
+    },
+    "87095e127c4a7c6dbc609ba7a8ed7b5c758e241c": {
+      "url": "https://larajobs.com/jobs/dmed-php-laravel-middle-razrabotcik-9549",
+      "fingerprint": "6b4b0666a56d774d46a0a3d2c65a1c465d053a1c",
+      "first_seen": "2026-12-14T20:50:45+04:00",
+      "last_seen": "2026-12-14T20:50:45+04:00",
+      "decisions": {
+        "dev": {
+          "result": "rejected",
+          "requirements_hash": "2dd86e397316856944b3e645e7ee38ffd8fde48c"
+        }
+      }
+    },
+    "166c4de3128a04c1d20fa6de2c6c9caa289fd313": {
+      "url": "https://larajobs.com/jobs/orion-placement-head-of-engineering-9567",
+      "fingerprint": "f434cb104eb42612bc98606a1ece0e0b27b71495",
+      "first_seen": "2026-12-14T20:50:45+04:00",
+      "last_seen": "2026-12-14T20:50:45+04:00",
+      "decisions": {
+        "dev": {
+          "result": "rejected",
+          "requirements_hash": "2dd86e397316856944b3e645e7ee38ffd8fde48c"
+        }
+      }
+    },
+    "bea3a6dc5f5d68a36f57d3b16fa611bae576bfc3": {
+      "url": "https://linkedin.com/jobs/view/4484892041",
+      "fingerprint": "99910130c814975dd32ce6ba23662af51e1d2e40",
+      "first_seen": "2026-12-14T20:50:45+04:00",
+      "last_seen": "2026-12-14T20:50:45+04:00",
+      "decisions": {
+        "qa": {
+          "result": "rejected",
+          "requirements_hash": "359b954218497a012e0812654aa1b36ee72d177a"
+        }
+      }
+    },
+    "aebb4df542154b96530f3d13b468eb05d52f7b39": {
+      "url": "https://himalayas.app/companies/convertr/jobs/qa-engineer",
+      "fingerprint": "c51a4f911f47f7df61869c62439fa33f1fe77c8c",
+      "first_seen": "2026-12-14T20:50:45+04:00",
+      "last_seen": "2026-12-14T20:50:45+04:00",
+      "decisions": {
+        "qa": {
+          "result": "rejected",
+          "requirements_hash": "359b954218497a012e0812654aa1b36ee72d177a"
         }
       }
     }
