@@ -34,12 +34,26 @@ LINK_RE = re.compile(r'<a[^>]+href="([^"]+)"[^>]*>(.*?)</a>', re.S | re.I)
 
 
 # ---------- careers list ----------
+SECTION_RE = re.compile(r'<tr[^>]*class="[^"]*section-row[^"]*"[^>]*>\s*<th[^>]*>(.*?)</th>', re.I | re.S)
+
+
+def sites_section(page: str) -> str:
+    """Only the links under the "Sites" heading of the careers list; the "Ignore" section is skipped."""
+    heads = list(SECTION_RE.finditer(page))
+    for i, m in enumerate(heads):
+        if plain(m.group(1)).strip().lower() == "sites":
+            end = heads[i + 1].start() if i + 1 < len(heads) else len(page)
+            return page[m.end():end]
+    print("WARNING: no 'Sites' section found on the careers list; reading the whole page", flush=True)
+    return page
+
+
 def read_list(list_url: str) -> list[dict]:
     r = fetch(list_url)
     if not r.ok:
         raise SystemExit(f"Could not read the careers list {list_url}: {r.error or r.status}")
     out, seen = [], set()
-    for href, name in LINK_RE.findall(r.text()):
+    for href, name in LINK_RE.findall(sites_section(r.text())):
         href = plain(href)
         if not href.startswith("http"):
             continue

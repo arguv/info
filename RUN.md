@@ -9,7 +9,7 @@ Work in the project folder. Don't change code, requirements, rules or pages duri
 
 **Your own search is the main source of jobs.** Search the way you would without any list: the job boards, hiring systems, communities and channels you know, for Armenia and for remote work open to this region. Spend most of the run here.
 
-The careers list (https://arguv.github.io/book/list.html) is **extra help only**. `collect` reads it automatically, so it costs little. Use it to catch companies or sites you might have missed, not as the place to search.
+The careers list (https://arguv.github.io/book/list.html) is **extra help only**. `collect` reads it automatically, so it costs little. It reads only the **Sites** section of that page. The **Ignore** section is skipped: never open or check the links listed there. Use it to catch companies or sites you might have missed, not as the place to search.
 
 ## 1. Collect (automatic, quick)
 
