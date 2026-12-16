@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-15T18:08:53+04:00",
+  "checked_at": "2026-12-16T20:34:34+04:00",
   "sources": [
     {
       "name": "Armtechblog",
@@ -21,18 +21,6 @@
       "final_url": null,
       "skipped": null,
       "method": "greenhouse:validationcloud",
-      "posts_found": 1,
-      "last_browsed_at": null,
-      "matched_jobs": 0
-    },
-    {
-      "name": "FlexJobs",
-      "url": "https://www.flexjobs.com/",
-      "status": "ok",
-      "http_status": 200,
-      "final_url": null,
-      "skipped": "login_or_paid",
-      "method": null,
       "posts_found": 0,
       "last_browsed_at": null,
       "matched_jobs": 0
@@ -86,30 +74,6 @@
       "matched_jobs": 0
     },
     {
-      "name": "Indeed DEV",
-      "url": "https://www.indeed.com/jobs?q=php&l=Remote&sc=0kf%3Aattr%28DSQF7%29attr%28FQMG4%29%3B&sort=date",
-      "status": "blocked",
-      "http_status": 403,
-      "final_url": null,
-      "skipped": null,
-      "method": null,
-      "posts_found": 0,
-      "last_browsed_at": null,
-      "matched_jobs": 0
-    },
-    {
-      "name": "Indeed QA",
-      "url": "https://www.indeed.com/jobs?q=qa&l=Remote&sc=0kf%3Aattr%28DSQF7%29%3B&sort=date",
-      "status": "blocked",
-      "http_status": 403,
-      "final_url": null,
-      "skipped": null,
-      "method": null,
-      "posts_found": 0,
-      "last_browsed_at": null,
-      "matched_jobs": 0
-    },
-    {
       "name": "Crossover",
       "url": "https://www.crossover.com/",
       "status": "ok",
@@ -129,9 +93,9 @@
       "final_url": null,
       "skipped": null,
       "method": "page links",
-      "posts_found": 2,
+      "posts_found": 4,
       "last_browsed_at": null,
-      "matched_jobs": 0
+      "matched_jobs": 1
     },
     {
       "name": "Remote.co",
@@ -141,7 +105,7 @@
       "final_url": null,
       "skipped": null,
       "method": "page links",
-      "posts_found": 1,
+      "posts_found": 2,
       "last_browsed_at": null,
       "matched_jobs": 0
     },
@@ -177,25 +141,13 @@
       "final_url": null,
       "skipped": null,
       "method": "page links",
-      "posts_found": 5,
+      "posts_found": 11,
       "last_browsed_at": null,
       "matched_jobs": 0
     },
     {
       "name": "Freelancer",
       "url": "https://www.freelancer.com/",
-      "status": "ok",
-      "http_status": 200,
-      "final_url": null,
-      "skipped": "freelance",
-      "method": null,
-      "posts_found": 0,
-      "last_browsed_at": null,
-      "matched_jobs": 0
-    },
-    {
-      "name": "Toptal",
-      "url": "https://www.toptal.com/",
       "status": "ok",
       "http_status": 200,
       "final_url": null,
@@ -237,7 +189,7 @@
       "final_url": null,
       "skipped": null,
       "method": "page links",
-      "posts_found": 52,
+      "posts_found": 49,
       "last_browsed_at": null,
       "matched_jobs": 0
     },
@@ -254,48 +206,12 @@
       "matched_jobs": 0
     },
     {
-      "name": "Weblancer",
-      "url": "https://www.weblancer.net/",
-      "status": "ok",
-      "http_status": 200,
-      "final_url": null,
-      "skipped": "freelance",
-      "method": null,
-      "posts_found": 0,
-      "last_browsed_at": null,
-      "matched_jobs": 0
-    },
-    {
-      "name": "FreelanceHunt",
-      "url": "https://freelancehunt.com/jobs/category/backend",
-      "status": "blocked",
-      "http_status": 403,
-      "final_url": null,
-      "skipped": "freelance",
-      "method": null,
-      "posts_found": 0,
-      "last_browsed_at": null,
-      "matched_jobs": 0
-    },
-    {
       "name": "FreelanceJob",
       "url": "https://FreelanceJob.ru",
       "status": "ok",
       "http_status": 200,
       "final_url": null,
       "skipped": "freelance",
-      "method": null,
-      "posts_found": 0,
-      "last_browsed_at": null,
-      "matched_jobs": 0
-    },
-    {
-      "name": "Remote Rocketship",
-      "url": "https://remoterocketship.com/the-launch",
-      "status": "blocked",
-      "http_status": 403,
-      "final_url": null,
-      "skipped": null,
       "method": null,
       "posts_found": 0,
       "last_browsed_at": null,
@@ -314,26 +230,14 @@
       "matched_jobs": 0
     },
     {
-      "name": "JS Remotely",
-      "url": "https://jsremotely.com",
-      "status": "redirect",
-      "http_status": 200,
-      "final_url": "https://javascript.jobs/remote",
-      "skipped": null,
-      "method": "page links",
-      "posts_found": 10,
-      "last_browsed_at": null,
-      "matched_jobs": 0
-    },
-    {
       "name": "Jobspresso",
-      "url": "https://jobspresso.co",
+      "url": "https://jobspresso.co/remote-software-jobs/",
       "status": "ok",
       "http_status": 200,
       "final_url": null,
       "skipped": null,
       "method": "page links",
-      "posts_found": 1,
+      "posts_found": 6,
       "last_browsed_at": null,
       "matched_jobs": 0
     },
@@ -362,42 +266,6 @@
       "matched_jobs": 0
     },
     {
-      "name": "Jooble DEV",
-      "url": "https://jooble.org/SearchResult?date=8&loc=2&rgns=remote&ukw=php",
-      "status": "blocked",
-      "http_status": 403,
-      "final_url": null,
-      "skipped": null,
-      "method": null,
-      "posts_found": 0,
-      "last_browsed_at": null,
-      "matched_jobs": 0
-    },
-    {
-      "name": "Jooble QA",
-      "url": "https://jooble.org/SearchResult?date=8&loc=2&rgns=remote&ukw=qa",
-      "status": "blocked",
-      "http_status": 403,
-      "final_url": null,
-      "skipped": null,
-      "method": null,
-      "posts_found": 0,
-      "last_browsed_at": null,
-      "matched_jobs": 0
-    },
-    {
-      "name": "Guru",
-      "url": "https://www.guru.com/d/freelancers/skill/php/",
-      "status": "blocked",
-      "http_status": 403,
-      "final_url": null,
-      "skipped": "freelance",
-      "method": null,
-      "posts_found": 0,
-      "last_browsed_at": null,
-      "matched_jobs": 0
-    },
-    {
       "name": "PeoplePerHour",
       "url": "https://peopleperhour.com",
       "status": "ok",
@@ -417,8 +285,8 @@
       "final_url": null,
       "skipped": null,
       "method": "page links",
-      "posts_found": 2,
-      "last_browsed_at": null,
+      "posts_found": 0,
+      "last_browsed_at": "2026-12-16T20:34:34+04:00",
       "matched_jobs": 0
     },
     {
@@ -453,7 +321,7 @@
       "final_url": null,
       "skipped": null,
       "method": "page links",
-      "posts_found": 6,
+      "posts_found": 4,
       "last_browsed_at": null,
       "matched_jobs": 0
     },
@@ -466,7 +334,7 @@
       "skipped": null,
       "method": "page links",
       "posts_found": 0,
-      "last_browsed_at": null,
+      "last_browsed_at": "2026-12-16T20:34:34+04:00",
       "matched_jobs": 0
     },
     {
@@ -477,8 +345,8 @@
       "final_url": null,
       "skipped": null,
       "method": "page links",
-      "posts_found": 1,
-      "last_browsed_at": null,
+      "posts_found": 0,
+      "last_browsed_at": "2026-12-16T20:34:34+04:00",
       "matched_jobs": 0
     },
     {
@@ -488,8 +356,8 @@
       "http_status": 200,
       "final_url": null,
       "skipped": null,
-      "method": "greenhouse:cloudbeds",
-      "posts_found": 50,
+      "method": "greenhouse:zscaler",
+      "posts_found": 347,
       "last_browsed_at": null,
       "matched_jobs": 0
     },
@@ -518,42 +386,6 @@
       "matched_jobs": 0
     },
     {
-      "name": "Jobgether DEV",
-      "url": "https://jobgether.com/search-offers?location=anywhere&keyword=PHP",
-      "status": "blocked",
-      "http_status": 403,
-      "final_url": null,
-      "skipped": null,
-      "method": null,
-      "posts_found": 0,
-      "last_browsed_at": null,
-      "matched_jobs": 0
-    },
-    {
-      "name": "Jobgether QA",
-      "url": "https://jobgether.com/search-offers?location=anywhere&keyword=QA",
-      "status": "blocked",
-      "http_status": 403,
-      "final_url": null,
-      "skipped": null,
-      "method": null,
-      "posts_found": 0,
-      "last_browsed_at": null,
-      "matched_jobs": 0
-    },
-    {
-      "name": "WorldPackers",
-      "url": "https://worldpackers.com",
-      "status": "ok",
-      "http_status": 200,
-      "final_url": null,
-      "skipped": "not_jobs",
-      "method": null,
-      "posts_found": 0,
-      "last_browsed_at": null,
-      "matched_jobs": 0
-    },
-    {
       "name": "Mac's List",
       "url": "https://jobs.macslist.org/search",
       "status": "ok",
@@ -562,7 +394,7 @@
       "skipped": null,
       "method": "page links",
       "posts_found": 0,
-      "last_browsed_at": null,
+      "last_browsed_at": "2026-12-16T20:34:34+04:00",
       "matched_jobs": 0
     },
     {
@@ -621,7 +453,7 @@
       "final_url": null,
       "skipped": null,
       "method": "ashby:supabase",
-      "posts_found": 82,
+      "posts_found": 81,
       "last_browsed_at": null,
       "matched_jobs": 0
     },
@@ -669,7 +501,7 @@
       "final_url": null,
       "skipped": null,
       "method": "greenhouse:customerio",
-      "posts_found": 16,
+      "posts_found": 18,
       "last_browsed_at": null,
       "matched_jobs": 0
     },
@@ -705,7 +537,7 @@
       "final_url": null,
       "skipped": null,
       "method": "ashby:apollo-graphql",
-      "posts_found": 7,
+      "posts_found": 8,
       "last_browsed_at": null,
       "matched_jobs": 0
     },
@@ -753,7 +585,7 @@
       "final_url": null,
       "skipped": null,
       "method": "ashby:thumbtack",
-      "posts_found": 38,
+      "posts_found": 37,
       "last_browsed_at": null,
       "matched_jobs": 0
     },
@@ -789,7 +621,7 @@
       "final_url": null,
       "skipped": null,
       "method": "ashby:kin",
-      "posts_found": 19,
+      "posts_found": 20,
       "last_browsed_at": null,
       "matched_jobs": 0
     },
@@ -813,7 +645,7 @@
       "final_url": null,
       "skipped": null,
       "method": "ashby:phantom",
-      "posts_found": 18,
+      "posts_found": 17,
       "last_browsed_at": null,
       "matched_jobs": 0
     },
@@ -837,19 +669,7 @@
       "final_url": null,
       "skipped": null,
       "method": "greenhouse:lightningai",
-      "posts_found": 52,
-      "last_browsed_at": null,
-      "matched_jobs": 0
-    },
-    {
-      "name": "GuidePoint Security",
-      "url": "https://job-boards.greenhouse.io/guidepointsecurity",
-      "status": "redirect",
-      "http_status": 200,
-      "final_url": "https://www.guidepointsecurity.com/careers/",
-      "skipped": null,
-      "method": "greenhouse:guidepointsecurity",
-      "posts_found": 93,
+      "posts_found": 49,
       "last_browsed_at": null,
       "matched_jobs": 0
     },
@@ -861,7 +681,7 @@
       "final_url": null,
       "skipped": null,
       "method": "greenhouse:beyondtrust",
-      "posts_found": 35,
+      "posts_found": 36,
       "last_browsed_at": null,
       "matched_jobs": 0
     },
@@ -873,7 +693,7 @@
       "final_url": null,
       "skipped": null,
       "method": "greenhouse:doximity",
-      "posts_found": 13,
+      "posts_found": 14,
       "last_browsed_at": null,
       "matched_jobs": 0
     },
@@ -885,7 +705,7 @@
       "final_url": null,
       "skipped": null,
       "method": "greenhouse:purestorage",
-      "posts_found": 451,
+      "posts_found": 453,
       "last_browsed_at": null,
       "matched_jobs": 0
     },
@@ -897,7 +717,7 @@
       "final_url": null,
       "skipped": null,
       "method": "greenhouse:backblaze",
-      "posts_found": 33,
+      "posts_found": 34,
       "last_browsed_at": null,
       "matched_jobs": 0
     },
@@ -921,7 +741,7 @@
       "final_url": null,
       "skipped": null,
       "method": "greenhouse:censys",
-      "posts_found": 20,
+      "posts_found": 19,
       "last_browsed_at": null,
       "matched_jobs": 0
     },
@@ -969,7 +789,7 @@
       "final_url": null,
       "skipped": null,
       "method": "greenhouse:sidecarhealth",
-      "posts_found": 11,
+      "posts_found": 10,
       "last_browsed_at": null,
       "matched_jobs": 0
     },
@@ -1005,7 +825,7 @@
       "final_url": null,
       "skipped": null,
       "method": "ashby:Crusoe",
-      "posts_found": 258,
+      "posts_found": 251,
       "last_browsed_at": null,
       "matched_jobs": 0
     },
@@ -1017,7 +837,7 @@
       "final_url": null,
       "skipped": null,
       "method": "ashby:fireworks",
-      "posts_found": 103,
+      "posts_found": 105,
       "last_browsed_at": null,
       "matched_jobs": 0
     },
@@ -1041,7 +861,7 @@
       "final_url": null,
       "skipped": null,
       "method": "ashby:tensorwave",
-      "posts_found": 45,
+      "posts_found": 44,
       "last_browsed_at": null,
       "matched_jobs": 0
     },
@@ -1197,7 +1017,7 @@
       "final_url": null,
       "skipped": null,
       "method": "lever:xsolla",
-      "posts_found": 179,
+      "posts_found": 182,
       "last_browsed_at": null,
       "matched_jobs": 0
     },
@@ -1209,7 +1029,7 @@
       "final_url": null,
       "skipped": null,
       "method": "page links",
-      "posts_found": 4,
+      "posts_found": 3,
       "last_browsed_at": null,
       "matched_jobs": 0
     },
@@ -1233,7 +1053,7 @@
       "final_url": null,
       "skipped": null,
       "method": "page links",
-      "posts_found": 24,
+      "posts_found": 25,
       "last_browsed_at": null,
       "matched_jobs": 1
     },
@@ -1257,7 +1077,7 @@
       "final_url": null,
       "skipped": null,
       "method": "ashby:eneba",
-      "posts_found": 24,
+      "posts_found": 25,
       "last_browsed_at": null,
       "matched_jobs": 0
     },
@@ -1280,8 +1100,8 @@
       "http_status": 200,
       "final_url": null,
       "skipped": null,
-      "method": "lever:jobgether",
-      "posts_found": 4147,
+      "method": "greenhouse:postscript",
+      "posts_found": 8,
       "last_browsed_at": null,
       "matched_jobs": 1
     },
@@ -1308,18 +1128,6 @@
       "posts_found": 1,
       "last_browsed_at": null,
       "matched_jobs": 1
-    },
-    {
-      "name": "Victra",
-      "url": "https://victra.careers/vacancies?profession=software-engineer&country=AM",
-      "status": "blocked",
-      "http_status": 429,
-      "final_url": null,
-      "skipped": null,
-      "method": null,
-      "posts_found": 0,
-      "last_browsed_at": null,
-      "matched_jobs": 0
     },
     {
       "name": "SCAYLE",
@@ -1425,9 +1233,9 @@
       "final_url": null,
       "skipped": null,
       "method": "page links",
-      "posts_found": 0,
+      "posts_found": 1,
       "last_browsed_at": null,
-      "matched_jobs": 0
+      "matched_jobs": 1
     },
     {
       "name": "TUMO",
@@ -1473,7 +1281,7 @@
       "final_url": null,
       "skipped": null,
       "method": "page links",
-      "posts_found": 42,
+      "posts_found": 41,
       "last_browsed_at": null,
       "matched_jobs": 0
     },
@@ -1502,30 +1310,6 @@
       "matched_jobs": 0
     },
     {
-      "name": "Himalayas QA",
-      "url": "https://himalayas.app/jobs/countries/armenia?q=qa",
-      "status": "blocked",
-      "http_status": 403,
-      "final_url": null,
-      "skipped": null,
-      "method": "feed:himalayas",
-      "posts_found": null,
-      "last_browsed_at": null,
-      "matched_jobs": 0
-    },
-    {
-      "name": "Himalayas DEV",
-      "url": "https://himalayas.app/jobs/countries/armenia?q=php",
-      "status": "blocked",
-      "http_status": 403,
-      "final_url": null,
-      "skipped": null,
-      "method": "feed:himalayas",
-      "posts_found": null,
-      "last_browsed_at": null,
-      "matched_jobs": 0
-    },
-    {
       "name": "N-iX",
       "url": "https://careers.n-ix.com/jobs/?categories%5B%5D=Engineering+Management&subcat%5B%5D=Engineering+Management&categories%5B%5D=Hardware+Development&subcat%5B%5D=Hardware+Design&subcat%5B%5D=Data+Management&subcat%5B%5D=JavaScript&subcat%5B%5D=PHP&subcat%5B%5D=Python&subcat%5B%5D=Technical+Consulting&subcat%5B%5D=AI+Engineering&subcat%5B%5D=Workflow+Engineering&work_type%5B%5D=Remote&level%5B%5D=Senior&level%5B%5D=Middle&keyword=",
       "status": "ok",
@@ -1533,7 +1317,7 @@
       "final_url": null,
       "skipped": null,
       "method": "page links",
-      "posts_found": 4,
+      "posts_found": 3,
       "last_browsed_at": null,
       "matched_jobs": 0
     },
@@ -1562,18 +1346,6 @@
       "matched_jobs": 0
     },
     {
-      "name": "ArCa",
-      "url": "https://arca.am/careers",
-      "status": "blocked",
-      "http_status": 403,
-      "final_url": null,
-      "skipped": null,
-      "method": null,
-      "posts_found": 0,
-      "last_browsed_at": null,
-      "matched_jobs": 0
-    },
-    {
       "name": "Intetics",
       "url": "https://intetics.com/careers/global-vacancies/",
       "status": "ok",
@@ -1581,7 +1353,7 @@
       "final_url": null,
       "skipped": null,
       "method": "workable:intetics-2",
-      "posts_found": 161,
+      "posts_found": 150,
       "last_browsed_at": null,
       "matched_jobs": 0
     },
@@ -1689,7 +1461,7 @@
       "final_url": null,
       "skipped": null,
       "method": "ashby:igaminghunt",
-      "posts_found": 9,
+      "posts_found": 10,
       "last_browsed_at": null,
       "matched_jobs": 0
     },
@@ -1737,7 +1509,7 @@
       "final_url": null,
       "skipped": null,
       "method": "workable:freedomfinanceeu",
-      "posts_found": 43,
+      "posts_found": 44,
       "last_browsed_at": null,
       "matched_jobs": 0
     },
@@ -1833,7 +1605,7 @@
       "final_url": null,
       "skipped": null,
       "method": "page links",
-      "posts_found": 5,
+      "posts_found": 9,
       "last_browsed_at": null,
       "matched_jobs": 1
     },
@@ -1845,7 +1617,7 @@
       "final_url": null,
       "skipped": null,
       "method": "page links",
-      "posts_found": 0,
+      "posts_found": 2,
       "last_browsed_at": null,
       "matched_jobs": 0
     },
@@ -1870,6 +1642,42 @@
       "skipped": null,
       "method": "page links",
       "posts_found": 36,
+      "last_browsed_at": null,
+      "matched_jobs": 0
+    },
+    {
+      "name": "RemJobs worldwide",
+      "url": "https://www.remjobs.works/?q=PHP&role=software-engineering&workplace=remote®ion=worldwide",
+      "status": "error",
+      "http_status": null,
+      "final_url": null,
+      "skipped": null,
+      "method": null,
+      "posts_found": 0,
+      "last_browsed_at": null,
+      "matched_jobs": 0
+    },
+    {
+      "name": "RemJobs",
+      "url": "https://www.remjobs.works/jobs/remote/armenia/php-developer",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": null,
+      "skipped": null,
+      "method": "page links",
+      "posts_found": 27,
+      "last_browsed_at": null,
+      "matched_jobs": 0
+    },
+    {
+      "name": "RemJobs",
+      "url": "https://www.remjobs.works/jobs/remote/worldwide/php-developer",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": null,
+      "skipped": null,
+      "method": "page links",
+      "posts_found": 25,
       "last_browsed_at": null,
       "matched_jobs": 0
     },
@@ -1964,8 +1772,8 @@
       "http_status": 200,
       "final_url": null,
       "skipped": null,
-      "method": "ashby:people-data-labs",
-      "posts_found": 4,
+      "method": "page links",
+      "posts_found": 0,
       "last_browsed_at": null,
       "matched_jobs": 0
     },
@@ -2169,7 +1977,7 @@
       "final_url": null,
       "skipped": null,
       "method": "page links",
-      "posts_found": 0,
+      "posts_found": 1,
       "last_browsed_at": null,
       "matched_jobs": 0
     },
@@ -2187,15 +1995,15 @@
     },
     {
       "name": "LaraJobs",
-      "url": "https://larajobs.com/",
+      "url": "https://larajobs.com/?country%5B0%5D=AM&workplace%5B0%5D=remote",
       "status": "ok",
       "http_status": 200,
       "final_url": null,
       "skipped": null,
       "method": "page links",
-      "posts_found": 33,
+      "posts_found": 8,
       "last_browsed_at": null,
-      "matched_jobs": 1
+      "matched_jobs": 2
     },
     {
       "name": "RemoteOtter",
@@ -2217,9 +2025,9 @@
       "final_url": null,
       "skipped": null,
       "method": "page links",
-      "posts_found": 9,
+      "posts_found": 6,
       "last_browsed_at": null,
-      "matched_jobs": 0
+      "matched_jobs": 1
     },
     {
       "name": "Upsun",
@@ -2313,7 +2121,7 @@
       "final_url": null,
       "skipped": null,
       "method": "greenhouse:wikimedia",
-      "posts_found": 16,
+      "posts_found": 15,
       "last_browsed_at": null,
       "matched_jobs": 0
     },
@@ -2349,7 +2157,7 @@
       "final_url": null,
       "skipped": null,
       "method": "page links",
-      "posts_found": 0,
+      "posts_found": 1,
       "last_browsed_at": null,
       "matched_jobs": 0
     },
@@ -2361,6 +2169,162 @@
       "final_url": null,
       "skipped": null,
       "method": null,
+      "posts_found": 0,
+      "last_browsed_at": null,
+      "matched_jobs": 0
+    },
+    {
+      "name": "Work From Anywhere Armenia",
+      "url": "https://www.workfromanywhere.co/remote-jobs/for/armenia/",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": null,
+      "skipped": null,
+      "method": "page links",
+      "posts_found": 2,
+      "last_browsed_at": null,
+      "matched_jobs": 0
+    },
+    {
+      "name": "Globally Remote Jobs Armenia",
+      "url": "https://www.globallyremotejobs.com/country/am",
+      "status": "blocked",
+      "http_status": 403,
+      "final_url": null,
+      "skipped": null,
+      "method": null,
+      "posts_found": 0,
+      "last_browsed_at": null,
+      "matched_jobs": 0
+    },
+    {
+      "name": "Covesight Worldwide",
+      "url": "https://covesight.com/remote-jobs/open-worldwide/",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": null,
+      "skipped": null,
+      "method": "page links",
+      "posts_found": 8,
+      "last_browsed_at": null,
+      "matched_jobs": 0
+    },
+    {
+      "name": "Working Nomads",
+      "url": "https://www.workingnomads.com/jobs?location=anywhere,armenia",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": null,
+      "skipped": null,
+      "method": "page links",
+      "posts_found": 1,
+      "last_browsed_at": null,
+      "matched_jobs": 0
+    },
+    {
+      "name": "Jobicy Engineering",
+      "url": "https://jobicy.com/job-region/anywhere?search_categories=engineering",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": null,
+      "skipped": null,
+      "method": "page links",
+      "posts_found": 5,
+      "last_browsed_at": null,
+      "matched_jobs": 0
+    },
+    {
+      "name": "Jobicy QA",
+      "url": "https://jobicy.com/job-region/anywhere?search_categories=qa-testing",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": null,
+      "skipped": null,
+      "method": "page links",
+      "posts_found": 3,
+      "last_browsed_at": null,
+      "matched_jobs": 0
+    },
+    {
+      "name": "Dynamite Jobs Backend",
+      "url": "https://dynamitejobs.com/remote-jobs/development/backend",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": null,
+      "skipped": null,
+      "method": "page links",
+      "posts_found": 2,
+      "last_browsed_at": null,
+      "matched_jobs": 0
+    },
+    {
+      "name": "Remote Jobs Global DEV",
+      "url": "https://remotejobsglobal.com/?search=&tech%5B%5D=php&category%5B%5D=Software+Engineering&category%5B%5D=Backend+Developer&category%5B%5D=Full-stack+Developer",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": null,
+      "skipped": null,
+      "method": "greenhouse:givedirectly",
+      "posts_found": 26,
+      "last_browsed_at": null,
+      "matched_jobs": 0
+    },
+    {
+      "name": "Remote Jobs Global QA",
+      "url": "https://remotejobsglobal.com/?search=&tech%5B%5D=java&category%5B%5D=QA+%26+Testing",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": null,
+      "skipped": null,
+      "method": "ashby:trust-wallet",
+      "posts_found": 7,
+      "last_browsed_at": null,
+      "matched_jobs": 0
+    },
+    {
+      "name": "Arc",
+      "url": "https://arc.dev/remote-jobs",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": null,
+      "skipped": null,
+      "method": "page links",
+      "posts_found": 12,
+      "last_browsed_at": null,
+      "matched_jobs": 0
+    },
+    {
+      "name": "Symfony Jobs",
+      "url": "https://symfony.com/jobs",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": null,
+      "skipped": null,
+      "method": "page links",
+      "posts_found": 54,
+      "last_browsed_at": null,
+      "matched_jobs": 1
+    },
+    {
+      "name": "Jobs Radar",
+      "url": "https://jobs-radar.com/en/search?q=&kw_title=0&kw_title=1&kw_desc=0&kw_desc=1&roles%5B%5D=php&workplace%5B%5D=worldwide&workplace%5B%5D=remote&range=all&hide_seen=0&hide_applied=0",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": null,
+      "skipped": null,
+      "method": "greenhouse:feverup",
+      "posts_found": 601,
+      "last_browsed_at": null,
+      "matched_jobs": 0
+    },
+    {
+      "name": "UpdateCV",
+      "url": "https://updatecv.me/en/remote-jobs",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": null,
+      "skipped": null,
+      "method": "page links",
       "posts_found": 0,
       "last_browsed_at": null,
       "matched_jobs": 0

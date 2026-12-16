@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T18:08:53+04:00",
+  "updated_at": "2026-12-16T20:34:34+04:00",
   "requirements_hash": {
     "dev": "2dd86e397316856944b3e645e7ee38ffd8fde48c",
     "qa": "359b954218497a012e0812654aa1b36ee72d177a"
@@ -2075,6 +2075,990 @@
         "qa": {
           "result": "rejected",
           "requirements_hash": "359b954218497a012e0812654aa1b36ee72d177a"
+        }
+      }
+    },
+    "57abde7e877b18558c8c561b645d3022ea9a1064": {
+      "url": "https://dynamitejobs.com/company/rocketparts/remote-job/senior-qa-engineer-5",
+      "fingerprint": "3320938696ed9675c1f5683e05e3fd60298fce34",
+      "first_seen": "2026-12-16T20:34:34+04:00",
+      "last_seen": "2026-12-16T20:34:34+04:00",
+      "decisions": {
+        "qa": {
+          "result": "matched",
+          "job_id": "57abde7e877b18558c8c561b645d3022ea9a1064"
+        }
+      }
+    },
+    "7be74f9de92b4bee594ad779fb9c9d7750d8e379": {
+      "url": "https://dynamitejobs.com/skill/remote-api-testing-jobs",
+      "fingerprint": "d0fc3f5121f774f6cc0fb48f38677176d00ef64f",
+      "first_seen": "2026-12-16T20:34:34+04:00",
+      "last_seen": "2026-12-16T20:34:34+04:00",
+      "decisions": {
+        "qa": {
+          "result": "rejected",
+          "requirements_hash": "359b954218497a012e0812654aa1b36ee72d177a"
+        }
+      }
+    },
+    "0b7fbf8b3cf7cf937ae07234f2bb97b2c091ce6a": {
+      "url": "https://dailyremote.com/remote-job/test-automation-engineer-6070298",
+      "fingerprint": "b289a1322d52aee636b2685bbe043dba209e4945",
+      "first_seen": "2026-12-16T20:34:34+04:00",
+      "last_seen": "2026-12-16T20:34:34+04:00",
+      "decisions": {
+        "qa": {
+          "result": "rejected",
+          "requirements_hash": "359b954218497a012e0812654aa1b36ee72d177a"
+        }
+      }
+    },
+    "6e30347fc84fa2ddd2f64c684cb7bf5d4fc2669c": {
+      "url": "https://hirehi.ru/development/php-full-stack-developer-390463",
+      "fingerprint": "28f4876f6d39620344686511f1e54f1e61039b92",
+      "first_seen": "2026-12-16T20:34:34+04:00",
+      "last_seen": "2026-12-16T20:34:34+04:00",
+      "decisions": {
+        "dev": {
+          "result": "rejected",
+          "requirements_hash": "2dd86e397316856944b3e645e7ee38ffd8fde48c"
+        }
+      }
+    },
+    "84cce42f8039662c02edd73478d2f1d3ae3f1983": {
+      "url": "https://hirehi.ru/development/core-php-developer-308518",
+      "fingerprint": "fb230644b4b42a8026155d3560f5152430ca7428",
+      "first_seen": "2026-12-16T20:34:34+04:00",
+      "last_seen": "2026-12-16T20:34:34+04:00",
+      "decisions": {
+        "dev": {
+          "result": "rejected",
+          "requirements_hash": "2dd86e397316856944b3e645e7ee38ffd8fde48c"
+        }
+      }
+    },
+    "c370029c90422391c1089b08ab0ec6eae5fba2d7": {
+      "url": "https://hirehi.ru/development/remote-php-developer-with-elementor-expertise-302314",
+      "fingerprint": "ce607c2e1442a2862d68a7b6860c0bcf4f21716c",
+      "first_seen": "2026-12-16T20:34:34+04:00",
+      "last_seen": "2026-12-16T20:34:34+04:00",
+      "decisions": {
+        "dev": {
+          "result": "rejected",
+          "requirements_hash": "2dd86e397316856944b3e645e7ee38ffd8fde48c"
+        }
+      }
+    },
+    "ba2e37cf3a4525b46841e2ccbbf1b352d3960b61": {
+      "url": "https://hirehi.ru/development/php-razrabotchik-mobil-nogo-prilozheniia-258143",
+      "fingerprint": "119cc6f8f07e8d8a04fdb63cd370d08968ddae4e",
+      "first_seen": "2026-12-16T20:34:34+04:00",
+      "last_seen": "2026-12-16T20:34:34+04:00",
+      "decisions": {
+        "dev": {
+          "result": "rejected",
+          "requirements_hash": "2dd86e397316856944b3e645e7ee38ffd8fde48c"
+        }
+      }
+    },
+    "c9d0531fe79566f04de225b7520094689f5540c8": {
+      "url": "https://jobs.bonapolia.com/jobs/8893441-senior-php-symfony-developer",
+      "fingerprint": "42819aae3962c4fa480474266154bd7b1dba26af",
+      "first_seen": "2026-12-16T20:34:34+04:00",
+      "last_seen": "2026-12-16T20:34:34+04:00",
+      "decisions": {
+        "dev": {
+          "result": "matched",
+          "job_id": "c9d0531fe79566f04de225b7520094689f5540c8"
+        }
+      }
+    },
+    "7f1970fd54a80c941368f3fe78f9ea7846d4d6b4": {
+      "url": "https://staff.am/jobs/software-development/middle-backend-developer-python-php-javascript",
+      "fingerprint": "d997d45738317d4861c5f99e300950b945f432a1",
+      "first_seen": "2026-12-16T20:34:34+04:00",
+      "last_seen": "2026-12-16T20:34:34+04:00",
+      "decisions": {
+        "dev": {
+          "result": "rejected",
+          "requirements_hash": "2dd86e397316856944b3e645e7ee38ffd8fde48c"
+        }
+      }
+    },
+    "506188beec946ce1be92c7ca1d2bce26c71c0792": {
+      "url": "https://staff.am/jobs/software-development/symfony-developer-16",
+      "fingerprint": "c818255d9b826156318819fa9f83a161550adfd9",
+      "first_seen": "2026-12-16T20:34:34+04:00",
+      "last_seen": "2026-12-16T20:34:34+04:00",
+      "decisions": {
+        "dev": {
+          "result": "matched",
+          "job_id": "506188beec946ce1be92c7ca1d2bce26c71c0792"
+        }
+      }
+    },
+    "7380161a3c169b36107fa6d2d573b1d50db51d8d": {
+      "url": "https://staff.am/jobs/quality-assurance/qa-engineermiddle-11",
+      "fingerprint": "ae8dc694bb3038417bf8ce69bd118b2df0b7a3f0",
+      "first_seen": "2026-12-16T20:34:34+04:00",
+      "last_seen": "2026-12-16T20:34:34+04:00",
+      "decisions": {
+        "qa": {
+          "result": "matched",
+          "job_id": "7380161a3c169b36107fa6d2d573b1d50db51d8d"
+        }
+      }
+    },
+    "035549019910937a789214a9784114a9126bf667": {
+      "url": "https://staff.am/jobs/quality-assurance/qa-engineersenior-16",
+      "fingerprint": "6c90eb790e4a1c00ae2ef10fdcef2a22cdebd438",
+      "first_seen": "2026-12-16T20:34:34+04:00",
+      "last_seen": "2026-12-16T20:34:34+04:00",
+      "decisions": {
+        "qa": {
+          "result": "matched",
+          "job_id": "035549019910937a789214a9784114a9126bf667"
+        }
+      }
+    },
+    "497788a8d37b00901564147f0216dad2b19a9c49": {
+      "url": "https://remjobs.works/job/id-bank/qa-8bbebb4be86035c8",
+      "fingerprint": "6af14c47e2c99fcaaf3637f79dd967eec21ca908",
+      "first_seen": "2026-12-16T20:34:34+04:00",
+      "last_seen": "2026-12-16T20:34:34+04:00",
+      "decisions": {
+        "qa": {
+          "result": "matched",
+          "job_id": "c055beba5df6a962cb0a6084b0d6e12c23a07d8b"
+        }
+      }
+    },
+    "bc098cce4730df358dca825d8af0bbd54f82fc94": {
+      "url": "https://remjobs.works/job/overture-rede/php-developer-92edd996b2c6b520",
+      "fingerprint": "c9a4804388aaeeec09ba44e75a2b56f44bc35e7d",
+      "first_seen": "2026-12-16T20:34:34+04:00",
+      "last_seen": "2026-12-16T20:34:34+04:00",
+      "decisions": {
+        "dev": {
+          "result": "rejected",
+          "requirements_hash": "2dd86e397316856944b3e645e7ee38ffd8fde48c"
+        }
+      }
+    },
+    "8db28c5c483f9e0f9219798cb8e66b8ea7a2a709": {
+      "url": "https://remjobs.works/job/alttrix/php-developer-969c439727969f58",
+      "fingerprint": "c9a4804388aaeeec09ba44e75a2b56f44bc35e7d",
+      "first_seen": "2026-12-16T20:34:34+04:00",
+      "last_seen": "2026-12-16T20:34:34+04:00",
+      "decisions": {
+        "dev": {
+          "result": "rejected",
+          "requirements_hash": "2dd86e397316856944b3e645e7ee38ffd8fde48c"
+        }
+      }
+    },
+    "a1a2c4dd56215000be3b495f7bd08fa66c8afcb8": {
+      "url": "https://remjobs.works/job/alttrix/middle-php-developer-b64bab8fd3eb2de9",
+      "fingerprint": "bcbe3e815d398d8e556ed69da2c9d9fc2d781ebc",
+      "first_seen": "2026-12-16T20:34:34+04:00",
+      "last_seen": "2026-12-16T20:34:34+04:00",
+      "decisions": {
+        "dev": {
+          "result": "rejected",
+          "requirements_hash": "2dd86e397316856944b3e645e7ee38ffd8fde48c"
+        }
+      }
+    },
+    "2b23f7e3505bd36d2e391407fa6f0ebcaea4f68b": {
+      "url": "https://remjobs.works/job/alttrix/senior-php-developer-f9d0581b8c27beb5",
+      "fingerprint": "81296fc566f054704e8ae5023a85b20153ac5da6",
+      "first_seen": "2026-12-16T20:34:34+04:00",
+      "last_seen": "2026-12-16T20:34:34+04:00",
+      "decisions": {
+        "dev": {
+          "result": "rejected",
+          "requirements_hash": "2dd86e397316856944b3e645e7ee38ffd8fde48c"
+        }
+      }
+    },
+    "1541c1ea766f20d18d69770d62569206d23e72fd": {
+      "url": "https://remjobs.works/job/20four7va/i-cpt-0001-php-developer-wordpress-2adad0db823ad89d",
+      "fingerprint": "35e33b2944e3c2d84303b385610835f5836ef60b",
+      "first_seen": "2026-12-16T20:34:34+04:00",
+      "last_seen": "2026-12-16T20:34:34+04:00",
+      "decisions": {
+        "dev": {
+          "result": "rejected",
+          "requirements_hash": "2dd86e397316856944b3e645e7ee38ffd8fde48c"
+        }
+      }
+    },
+    "f49c7dcea611abc63ae6b5016015700248e1525a": {
+      "url": "https://remjobs.works/job/achter-autohaus-software-gmbh/senior-software-engineer-php-full-stack-entwickler-m-w-d-9472af8fa6209bb9",
+      "fingerprint": "a823715e84159e3e41de6e4637bcac3903682a4a",
+      "first_seen": "2026-12-16T20:34:34+04:00",
+      "last_seen": "2026-12-16T20:34:34+04:00",
+      "decisions": {
+        "dev": {
+          "result": "rejected",
+          "requirements_hash": "2dd86e397316856944b3e645e7ee38ffd8fde48c"
+        }
+      }
+    },
+    "bd32cee28c0f4e2bd3ffbce1e5019529b7cf3ebb": {
+      "url": "https://remjobs.works/job/e-edge-technology/php-developer-remote-8999d61504af4692",
+      "fingerprint": "c9a4804388aaeeec09ba44e75a2b56f44bc35e7d",
+      "first_seen": "2026-12-16T20:34:34+04:00",
+      "last_seen": "2026-12-16T20:34:34+04:00",
+      "decisions": {
+        "dev": {
+          "result": "rejected",
+          "requirements_hash": "2dd86e397316856944b3e645e7ee38ffd8fde48c"
+        }
+      }
+    },
+    "967b3c8153e0d08474fb223e1cc035bf92a90633": {
+      "url": "https://remjobs.works/job/eclipse-foundation-inc/web-developer-php-and-javascript-93b482f0f6c1f776",
+      "fingerprint": "2661f8e1d61f3c9d2c866b18f9ec26b629396941",
+      "first_seen": "2026-12-16T20:34:34+04:00",
+      "last_seen": "2026-12-16T20:34:34+04:00",
+      "decisions": {
+        "dev": {
+          "result": "rejected",
+          "requirements_hash": "2dd86e397316856944b3e645e7ee38ffd8fde48c"
+        }
+      }
+    },
+    "ba2adee5d50cdf994a84567f5a587a0884eb151d": {
+      "url": "https://remjobs.works/job/spassu/arquiteto-de-software-java-e-ou-php-5130025154533205",
+      "fingerprint": "8c6fda895bee885c49d93121ad526d556de3d906",
+      "first_seen": "2026-12-16T20:34:34+04:00",
+      "last_seen": "2026-12-16T20:34:34+04:00",
+      "decisions": {
+        "dev": {
+          "result": "rejected",
+          "requirements_hash": "2dd86e397316856944b3e645e7ee38ffd8fde48c"
+        }
+      }
+    },
+    "f088706d20123ffee5855fafd50b919d3a0967d2": {
+      "url": "https://remjobs.works/job/wiki-consultoria/desenvolvedor-php-63f2ac57df02bef4",
+      "fingerprint": "b7ff1e8cce20bef0a4518bbab0e32c07f2dc94d7",
+      "first_seen": "2026-12-16T20:34:34+04:00",
+      "last_seen": "2026-12-16T20:34:34+04:00",
+      "decisions": {
+        "dev": {
+          "result": "rejected",
+          "requirements_hash": "2dd86e397316856944b3e645e7ee38ffd8fde48c"
+        }
+      }
+    },
+    "bf103d5b2d65cb5ab1e18b198e492a23dff68ff6": {
+      "url": "https://remjobs.works/job/tara-blooms/project-lead-senior-wordpress-architect-developer-php-mysql-woocommerce-and-e-co-357f74e62888fa85",
+      "fingerprint": "d8461715279ff81b019c23266d5bec9ff6c90681",
+      "first_seen": "2026-12-16T20:34:34+04:00",
+      "last_seen": "2026-12-16T20:34:34+04:00",
+      "decisions": {
+        "dev": {
+          "result": "rejected",
+          "requirements_hash": "2dd86e397316856944b3e645e7ee38ffd8fde48c"
+        }
+      }
+    },
+    "bf7cb0d8ef3d12ef29eb2bdbeb7ab1e6b1edcda1": {
+      "url": "https://remjobs.works/job/housecall/senior-backend-software-engineer-php-laravel-fa7251fd407371c5",
+      "fingerprint": "d2b9701c466189120582a6fc849a0a44d78edf69",
+      "first_seen": "2026-12-16T20:34:34+04:00",
+      "last_seen": "2026-12-16T20:34:34+04:00",
+      "decisions": {
+        "dev": {
+          "result": "rejected",
+          "requirements_hash": "2dd86e397316856944b3e645e7ee38ffd8fde48c"
+        }
+      }
+    },
+    "71870785a8178497fbc42072296c8d683428e979": {
+      "url": "https://remjobs.works/job/scopic/talent-community-full-stack-php-developer-c4e8f9299ef81605",
+      "fingerprint": "dbb898fd13069ddfdf9738ef491098d6d92850c1",
+      "first_seen": "2026-12-16T20:34:34+04:00",
+      "last_seen": "2026-12-16T20:34:34+04:00",
+      "decisions": {
+        "dev": {
+          "result": "rejected",
+          "requirements_hash": "2dd86e397316856944b3e645e7ee38ffd8fde48c"
+        }
+      }
+    },
+    "4ea6988d368ce2ec17111ef1b1bf672d604363a4": {
+      "url": "https://remjobs.works/job/jobleads/senior-full-stack-developer-php-fully-remote-within-europe-m-f-d-d3e2a1cd7cc89ec9",
+      "fingerprint": "007590c50743db1700c1643b170aab8da60432a5",
+      "first_seen": "2026-12-16T20:34:34+04:00",
+      "last_seen": "2026-12-16T20:34:34+04:00",
+      "decisions": {
+        "dev": {
+          "result": "rejected",
+          "requirements_hash": "2dd86e397316856944b3e645e7ee38ffd8fde48c"
+        }
+      }
+    },
+    "47e9efe91a4dd90259acb4671d0b84de4cb31c89": {
+      "url": "https://remjobs.works/job/wish-a-cloud/lead-back-end-developer-php-42cab0705f1c56aa",
+      "fingerprint": "338cf923a0b38bdfb4a1c1f30ff8d3526f92b9f9",
+      "first_seen": "2026-12-16T20:34:34+04:00",
+      "last_seen": "2026-12-16T20:34:34+04:00",
+      "decisions": {
+        "dev": {
+          "result": "rejected",
+          "requirements_hash": "2dd86e397316856944b3e645e7ee38ffd8fde48c"
+        }
+      }
+    },
+    "3cb27f591e1920a5094445e5f52687af0ef14b55": {
+      "url": "https://remjobs.works/job/wish-a-cloud/back-end-developer-php-5c55d010598324b2",
+      "fingerprint": "e823100fbb780031197a639ea33fd7a69d8121b9",
+      "first_seen": "2026-12-16T20:34:34+04:00",
+      "last_seen": "2026-12-16T20:34:34+04:00",
+      "decisions": {
+        "dev": {
+          "result": "rejected",
+          "requirements_hash": "2dd86e397316856944b3e645e7ee38ffd8fde48c"
+        }
+      }
+    },
+    "217e643c2e3e776e77de3e1d90c54a4c6a5091d9": {
+      "url": "https://remjobs.works/job/wish-a-cloud/senior-back-end-developer-php-d450cf308362ca18",
+      "fingerprint": "7a1de4b59dacf17fe1bcddcf87e07e71566de404",
+      "first_seen": "2026-12-16T20:34:34+04:00",
+      "last_seen": "2026-12-16T20:34:34+04:00",
+      "decisions": {
+        "dev": {
+          "result": "rejected",
+          "requirements_hash": "2dd86e397316856944b3e645e7ee38ffd8fde48c"
+        }
+      }
+    },
+    "fd5315d462ec4ff86489f8ccae04f2b067fe5d3e": {
+      "url": "https://remjobs.works/jobs/remote/worldwide/php-developer",
+      "fingerprint": "7141386701caefba3598571d3bf7ef3ccce02365",
+      "first_seen": "2026-12-16T20:34:34+04:00",
+      "last_seen": "2026-12-16T20:34:34+04:00",
+      "decisions": {
+        "dev": {
+          "result": "rejected",
+          "requirements_hash": "2dd86e397316856944b3e645e7ee38ffd8fde48c"
+        }
+      }
+    },
+    "e422544fdc97d3d8cddef42d6db377961aef704a": {
+      "url": "https://larajobs.com/jobs/bairesdev-full-stack-developer-reactphp-remote-work-ref305851-8986",
+      "fingerprint": "1a972038e60ebb9ccd4fbbeb14fc8031985b011a",
+      "first_seen": "2026-12-16T20:34:34+04:00",
+      "last_seen": "2026-12-16T20:34:34+04:00",
+      "decisions": {
+        "dev": {
+          "result": "rejected",
+          "requirements_hash": "2dd86e397316856944b3e645e7ee38ffd8fde48c"
+        }
+      }
+    },
+    "1581d32816d1ae88d367391c00d97ebae616c98d": {
+      "url": "https://larajobs.com/jobs/mojam-senior-php-engineer-7702",
+      "fingerprint": "ac29c40e01f222217ee9f1a1e5558e9f7bddb949",
+      "first_seen": "2026-12-16T20:34:34+04:00",
+      "last_seen": "2026-12-16T20:34:34+04:00",
+      "decisions": {
+        "dev": {
+          "result": "matched",
+          "job_id": "1581d32816d1ae88d367391c00d97ebae616c98d"
+        }
+      }
+    },
+    "1850763b0681f78f42c8fbd59482d42d7982a3fc": {
+      "url": "https://larajobs.com/jobs/bairesdev-backend-engineer-php-remote-work-ref294181-4198",
+      "fingerprint": "daa23fcfc823016bc899b3df094504435133617d",
+      "first_seen": "2026-12-16T20:34:34+04:00",
+      "last_seen": "2026-12-16T20:34:34+04:00",
+      "decisions": {
+        "dev": {
+          "result": "rejected",
+          "requirements_hash": "2dd86e397316856944b3e645e7ee38ffd8fde48c"
+        }
+      }
+    },
+    "3a5ff695be098b57b5920b23a092d6848e74ca73": {
+      "url": "https://euremotejobs.com/job/senior-lead-test-automation-engineer",
+      "fingerprint": "a734dba44ab3d6343e791475a504cc696569de14",
+      "first_seen": "2026-12-16T20:34:34+04:00",
+      "last_seen": "2026-12-16T20:34:34+04:00",
+      "decisions": {
+        "qa": {
+          "result": "rejected",
+          "requirements_hash": "359b954218497a012e0812654aa1b36ee72d177a"
+        }
+      }
+    },
+    "13d41d7a96716adc87c0b388122f47cd151002c6": {
+      "url": "https://euremotejobs.com/job/senior-qa-automation-engineer-consumer",
+      "fingerprint": "dbb978e7e5a86d601a97d922cfa5c8878790e33b",
+      "first_seen": "2026-12-16T20:34:34+04:00",
+      "last_seen": "2026-12-16T20:34:34+04:00",
+      "decisions": {
+        "qa": {
+          "result": "matched",
+          "job_id": "13d41d7a96716adc87c0b388122f47cd151002c6"
+        }
+      }
+    },
+    "aa43a266bd527bac4c7c3258f450e934fff01a98": {
+      "url": "https://youtube.com/watch?v=1Lka-hNXP74",
+      "fingerprint": "20f0bcfcf61940d8e7b699cbad45fc540f41d346",
+      "first_seen": "2026-12-16T20:34:34+04:00",
+      "last_seen": "2026-12-16T20:34:34+04:00",
+      "decisions": {
+        "qa": {
+          "result": "rejected",
+          "requirements_hash": "359b954218497a012e0812654aa1b36ee72d177a"
+        }
+      }
+    },
+    "8bc3c7c768942abf953f683ac0a5f165437d1a51": {
+      "url": "https://covesight.com/remote-jobs/platacard-test-bde0fe8b",
+      "fingerprint": "085b066afdcefb2d3bd79df3e205dda37854b363",
+      "first_seen": "2026-12-16T20:34:34+04:00",
+      "last_seen": "2026-12-16T20:34:34+04:00",
+      "decisions": {
+        "qa": {
+          "result": "rejected",
+          "requirements_hash": "359b954218497a012e0812654aa1b36ee72d177a"
+        }
+      }
+    },
+    "0fbf7acfa0bb0e9dd3b3e1d2ee85c744b44d6b0e": {
+      "url": "https://covesight.com/remote-jobs/alpaca-senior-software-engineer-quality-engineering-2fb44368",
+      "fingerprint": "e3c7c00a1528891f8bceefcb963dec168db95f7d",
+      "first_seen": "2026-12-16T20:34:34+04:00",
+      "last_seen": "2026-12-16T20:34:34+04:00",
+      "decisions": {
+        "qa": {
+          "result": "rejected",
+          "requirements_hash": "359b954218497a012e0812654aa1b36ee72d177a"
+        }
+      }
+    },
+    "58a826351b57473ba14eefecd503ae4403dacf4b": {
+      "url": "https://jobicy.com/jobs/152401-qa-tester-future-roles",
+      "fingerprint": "b360a7ac96906d1c4c68bbf6922a3460349661f9",
+      "first_seen": "2026-12-16T20:34:34+04:00",
+      "last_seen": "2026-12-16T20:34:34+04:00",
+      "decisions": {
+        "qa": {
+          "result": "rejected",
+          "requirements_hash": "359b954218497a012e0812654aa1b36ee72d177a"
+        }
+      }
+    },
+    "c89fe67e9b727b8b7c64d85e6e08839b793e3b4a": {
+      "url": "https://jobicy.com/jobs/146757-finnish-tech-linguistic-tester",
+      "fingerprint": "846dba186b2849ce0f75940a7301d62844041787",
+      "first_seen": "2026-12-16T20:34:34+04:00",
+      "last_seen": "2026-12-16T20:34:34+04:00",
+      "decisions": {
+        "qa": {
+          "result": "rejected",
+          "requirements_hash": "359b954218497a012e0812654aa1b36ee72d177a"
+        }
+      }
+    },
+    "3abd74e7db23c2622c45f5eac4c93b9c1042d8cc": {
+      "url": "https://jobicy.com/jobs/151013-distributed-systems-testing-software-engineer-python-go",
+      "fingerprint": "d77187ae8667f914ee8e29a5f7add637bd0895b2",
+      "first_seen": "2026-12-16T20:34:34+04:00",
+      "last_seen": "2026-12-16T20:34:34+04:00",
+      "decisions": {
+        "qa": {
+          "result": "rejected",
+          "requirements_hash": "359b954218497a012e0812654aa1b36ee72d177a"
+        }
+      }
+    },
+    "f904e46cbd5d1a3dcad521d751a8511d1de6969c": {
+      "url": "https://arc.dev/remote-jobs/details/senior-backend-engineer-laravel-php-full-time-overlap-with-pst-q79b2dye3j",
+      "fingerprint": "ba7d20d16786a6de3d264edaf888f78940a8d711",
+      "first_seen": "2026-12-16T20:34:34+04:00",
+      "last_seen": "2026-12-16T20:34:34+04:00",
+      "decisions": {
+        "dev": {
+          "result": "rejected",
+          "requirements_hash": "2dd86e397316856944b3e645e7ee38ffd8fde48c"
+        }
+      }
+    },
+    "84347db625f051f9d4d5f08180d691a6f2041359": {
+      "url": "https://symfony.com/what-is-symfony",
+      "fingerprint": "62372d20be8546d73191c50fa93438e1b9c475b0",
+      "first_seen": "2026-12-16T20:34:34+04:00",
+      "last_seen": "2026-12-16T20:34:34+04:00",
+      "decisions": {
+        "dev": {
+          "result": "rejected",
+          "requirements_hash": "2dd86e397316856944b3e645e7ee38ffd8fde48c"
+        }
+      }
+    },
+    "1ce4bc4dcb0b6dbef52e8a643cbe924007a3fc37": {
+      "url": "https://symfony.com/doc",
+      "fingerprint": "a06dcbf24afda5ea89ef11c566aeb05f4735aa71",
+      "first_seen": "2026-12-16T20:34:34+04:00",
+      "last_seen": "2026-12-16T20:34:34+04:00",
+      "decisions": {
+        "dev": {
+          "result": "rejected",
+          "requirements_hash": "2dd86e397316856944b3e645e7ee38ffd8fde48c"
+        }
+      }
+    },
+    "545099ebfaaf0583de40ec3ba260acf953405174": {
+      "url": "https://symfony.com/book",
+      "fingerprint": "b2feb1140da3cca7fffe576b75bda2bf7a8c4fb6",
+      "first_seen": "2026-12-16T20:34:34+04:00",
+      "last_seen": "2026-12-16T20:34:34+04:00",
+      "decisions": {
+        "dev": {
+          "result": "rejected",
+          "requirements_hash": "2dd86e397316856944b3e645e7ee38ffd8fde48c"
+        }
+      }
+    },
+    "8057393814375e654f91fe100ca25ce239bde7b9": {
+      "url": "https://symfony.com/bundles",
+      "fingerprint": "cc14e64e84448dc4a60f4c3d2f415c945cc618ea",
+      "first_seen": "2026-12-16T20:34:34+04:00",
+      "last_seen": "2026-12-16T20:34:34+04:00",
+      "decisions": {
+        "dev": {
+          "result": "rejected",
+          "requirements_hash": "2dd86e397316856944b3e645e7ee38ffd8fde48c"
+        }
+      }
+    },
+    "43780924f9b53eebac9051077fdad0e3bb285206": {
+      "url": "https://docs.upsun.com/get-started/stacks/symfony.html",
+      "fingerprint": "46b7aa7e613c8908f04dd0835f60b231e77b239d",
+      "first_seen": "2026-12-16T20:34:34+04:00",
+      "last_seen": "2026-12-16T20:34:34+04:00",
+      "decisions": {
+        "dev": {
+          "result": "rejected",
+          "requirements_hash": "2dd86e397316856944b3e645e7ee38ffd8fde48c"
+        }
+      }
+    },
+    "87ed6e2e068d69b689402268b0326ba00bb1f8a7": {
+      "url": "https://symfony.com/cloud",
+      "fingerprint": "4dbd561bee2204b06a9a75be5517821a1ddcfa6d",
+      "first_seen": "2026-12-16T20:34:34+04:00",
+      "last_seen": "2026-12-16T20:34:34+04:00",
+      "decisions": {
+        "dev": {
+          "result": "rejected",
+          "requirements_hash": "2dd86e397316856944b3e645e7ee38ffd8fde48c"
+        }
+      }
+    },
+    "94da2763f7bb92adc5bef72a038f979957af4195": {
+      "url": "https://certification.symfony.com/",
+      "fingerprint": "051b93671d0b83513b0d035c206017211a992831",
+      "first_seen": "2026-12-16T20:34:34+04:00",
+      "last_seen": "2026-12-16T20:34:34+04:00",
+      "decisions": {
+        "dev": {
+          "result": "rejected",
+          "requirements_hash": "2dd86e397316856944b3e645e7ee38ffd8fde48c"
+        }
+      }
+    },
+    "23a84d448fbaa0b1d5c6018cd50429d099740dd9": {
+      "url": "https://symfony.com/jobs/5fc8056",
+      "fingerprint": "319ba4aaaf4cb35019206ac5121a68598a27af38",
+      "first_seen": "2026-12-16T20:34:34+04:00",
+      "last_seen": "2026-12-16T20:34:34+04:00",
+      "decisions": {
+        "dev": {
+          "result": "rejected",
+          "requirements_hash": "2dd86e397316856944b3e645e7ee38ffd8fde48c"
+        }
+      }
+    },
+    "0bdfba527c0b7143fb3cd6d3563505353c6bfc56": {
+      "url": "https://symfony.com/jobs/8375cc8",
+      "fingerprint": "80bf9e0c288c02a0a8bce02d92ea17a26e23f846",
+      "first_seen": "2026-12-16T20:34:34+04:00",
+      "last_seen": "2026-12-16T20:34:34+04:00",
+      "decisions": {
+        "dev": {
+          "result": "rejected",
+          "requirements_hash": "2dd86e397316856944b3e645e7ee38ffd8fde48c"
+        }
+      }
+    },
+    "7a9afa7bc2ae704f7810b0c6d4c194d520279c5a": {
+      "url": "https://symfony.com/jobs/2edc45f",
+      "fingerprint": "80bf9e0c288c02a0a8bce02d92ea17a26e23f846",
+      "first_seen": "2026-12-16T20:34:34+04:00",
+      "last_seen": "2026-12-16T20:34:34+04:00",
+      "decisions": {
+        "dev": {
+          "result": "rejected",
+          "requirements_hash": "2dd86e397316856944b3e645e7ee38ffd8fde48c"
+        }
+      }
+    },
+    "72cd7f48c5a9aa72e302757e7e5a624a68efeaad": {
+      "url": "https://symfony.com/jobs/e3f8724",
+      "fingerprint": "319ba4aaaf4cb35019206ac5121a68598a27af38",
+      "first_seen": "2026-12-16T20:34:34+04:00",
+      "last_seen": "2026-12-16T20:34:34+04:00",
+      "decisions": {
+        "dev": {
+          "result": "rejected",
+          "requirements_hash": "2dd86e397316856944b3e645e7ee38ffd8fde48c"
+        }
+      }
+    },
+    "1e8e944405530dff46f649caa09708a104edf51e": {
+      "url": "https://symfony.com/jobs/876e812",
+      "fingerprint": "319ba4aaaf4cb35019206ac5121a68598a27af38",
+      "first_seen": "2026-12-16T20:34:34+04:00",
+      "last_seen": "2026-12-16T20:34:34+04:00",
+      "decisions": {
+        "dev": {
+          "result": "rejected",
+          "requirements_hash": "2dd86e397316856944b3e645e7ee38ffd8fde48c"
+        }
+      }
+    },
+    "9ba6497939e31c7ae78a5a25e48223e4569a33cb": {
+      "url": "https://symfony.com/jobs/bd57a53",
+      "fingerprint": "80bf9e0c288c02a0a8bce02d92ea17a26e23f846",
+      "first_seen": "2026-12-16T20:34:34+04:00",
+      "last_seen": "2026-12-16T20:34:34+04:00",
+      "decisions": {
+        "dev": {
+          "result": "rejected",
+          "requirements_hash": "2dd86e397316856944b3e645e7ee38ffd8fde48c"
+        }
+      }
+    },
+    "d0e4ddb46743219915f1d98ad6749c6ebb7dc733": {
+      "url": "https://symfony.com/jobs/0ef5f84",
+      "fingerprint": "1ebb2b43d1a725d766d6d5aa9ed71afd89860724",
+      "first_seen": "2026-12-16T20:34:34+04:00",
+      "last_seen": "2026-12-16T20:34:34+04:00",
+      "decisions": {
+        "dev": {
+          "result": "matched",
+          "job_id": "d0e4ddb46743219915f1d98ad6749c6ebb7dc733"
+        }
+      }
+    },
+    "160e1bc257902ff52d999ec8895adaa70c42407b": {
+      "url": "https://symfony.com/jobs/3a51e6d",
+      "fingerprint": "319ba4aaaf4cb35019206ac5121a68598a27af38",
+      "first_seen": "2026-12-16T20:34:34+04:00",
+      "last_seen": "2026-12-16T20:34:34+04:00",
+      "decisions": {
+        "dev": {
+          "result": "rejected",
+          "requirements_hash": "2dd86e397316856944b3e645e7ee38ffd8fde48c"
+        }
+      }
+    },
+    "00c63c506e5a57790b9d5e2c54b478a320f18632": {
+      "url": "https://symfony.com/jobs/50bf4e6",
+      "fingerprint": "4fbc840a6249c99dd413e7c3abfe27887e276f38",
+      "first_seen": "2026-12-16T20:34:34+04:00",
+      "last_seen": "2026-12-16T20:34:34+04:00",
+      "decisions": {
+        "dev": {
+          "result": "rejected",
+          "requirements_hash": "2dd86e397316856944b3e645e7ee38ffd8fde48c"
+        }
+      }
+    },
+    "37dc0880a5bef7e14f552d6cb13d5a3644fd8d42": {
+      "url": "https://symfony.com/jobs/529de5d",
+      "fingerprint": "80bf9e0c288c02a0a8bce02d92ea17a26e23f846",
+      "first_seen": "2026-12-16T20:34:34+04:00",
+      "last_seen": "2026-12-16T20:34:34+04:00",
+      "decisions": {
+        "dev": {
+          "result": "rejected",
+          "requirements_hash": "2dd86e397316856944b3e645e7ee38ffd8fde48c"
+        }
+      }
+    },
+    "c76165022ca42c7e09a19521a5a43cbebd8f55e5": {
+      "url": "https://symfony.com/jobs/725ce46",
+      "fingerprint": "319ba4aaaf4cb35019206ac5121a68598a27af38",
+      "first_seen": "2026-12-16T20:34:34+04:00",
+      "last_seen": "2026-12-16T20:34:34+04:00",
+      "decisions": {
+        "dev": {
+          "result": "rejected",
+          "requirements_hash": "2dd86e397316856944b3e645e7ee38ffd8fde48c"
+        }
+      }
+    },
+    "9fe57de34152f95aa4edde06975efcc46b66edb4": {
+      "url": "https://symfony.com/jobs/63be2a2",
+      "fingerprint": "319ba4aaaf4cb35019206ac5121a68598a27af38",
+      "first_seen": "2026-12-16T20:34:34+04:00",
+      "last_seen": "2026-12-16T20:34:34+04:00",
+      "decisions": {
+        "dev": {
+          "result": "rejected",
+          "requirements_hash": "2dd86e397316856944b3e645e7ee38ffd8fde48c"
+        }
+      }
+    },
+    "7085d4133af708264557ed4bcb6cc65db4806bd8": {
+      "url": "https://symfony.com/jobs/b552236",
+      "fingerprint": "4538745fee6405ce8cec26522460783987d94cd2",
+      "first_seen": "2026-12-16T20:34:34+04:00",
+      "last_seen": "2026-12-16T20:34:34+04:00",
+      "decisions": {
+        "dev": {
+          "result": "rejected",
+          "requirements_hash": "2dd86e397316856944b3e645e7ee38ffd8fde48c"
+        }
+      }
+    },
+    "c9d11489ebef46a50d0c730ece63ecbf2a2e76a1": {
+      "url": "https://symfony.com/jobs/9739e7c",
+      "fingerprint": "396ca6dd8625d75c30d1bb8f0e59884a88207988",
+      "first_seen": "2026-12-16T20:34:34+04:00",
+      "last_seen": "2026-12-16T20:34:34+04:00",
+      "decisions": {
+        "dev": {
+          "result": "rejected",
+          "requirements_hash": "2dd86e397316856944b3e645e7ee38ffd8fde48c"
+        }
+      }
+    },
+    "c6d53dd76526a72af2bf3487dea28a58c1eb30c8": {
+      "url": "https://symfony.com/jobs/1091a79",
+      "fingerprint": "9893bd7b54d0941c75e0f79f427d10757ea724b2",
+      "first_seen": "2026-12-16T20:34:34+04:00",
+      "last_seen": "2026-12-16T20:34:34+04:00",
+      "decisions": {
+        "dev": {
+          "result": "rejected",
+          "requirements_hash": "2dd86e397316856944b3e645e7ee38ffd8fde48c"
+        }
+      }
+    },
+    "fbed12972333731d91880daafe4808885da0ea11": {
+      "url": "https://symfony.com/jobs/bc8e729",
+      "fingerprint": "319ba4aaaf4cb35019206ac5121a68598a27af38",
+      "first_seen": "2026-12-16T20:34:34+04:00",
+      "last_seen": "2026-12-16T20:34:34+04:00",
+      "decisions": {
+        "dev": {
+          "result": "rejected",
+          "requirements_hash": "2dd86e397316856944b3e645e7ee38ffd8fde48c"
+        }
+      }
+    },
+    "7bd795f65463696ff172e97b3afd56a97490ee36": {
+      "url": "https://symfony.com/jobs/d934ae7",
+      "fingerprint": "9893bd7b54d0941c75e0f79f427d10757ea724b2",
+      "first_seen": "2026-12-16T20:34:34+04:00",
+      "last_seen": "2026-12-16T20:34:34+04:00",
+      "decisions": {
+        "dev": {
+          "result": "rejected",
+          "requirements_hash": "2dd86e397316856944b3e645e7ee38ffd8fde48c"
+        }
+      }
+    },
+    "894e2ebdb9915973b8120ee01c139eaab7bbb46b": {
+      "url": "https://symfony.com/jobs/9359b58",
+      "fingerprint": "319ba4aaaf4cb35019206ac5121a68598a27af38",
+      "first_seen": "2026-12-16T20:34:34+04:00",
+      "last_seen": "2026-12-16T20:34:34+04:00",
+      "decisions": {
+        "dev": {
+          "result": "rejected",
+          "requirements_hash": "2dd86e397316856944b3e645e7ee38ffd8fde48c"
+        }
+      }
+    },
+    "4e71e68bf66b54a3e076b9f5c30b50b17bab4da9": {
+      "url": "https://symfony.com/jobs/11ccc70",
+      "fingerprint": "9893bd7b54d0941c75e0f79f427d10757ea724b2",
+      "first_seen": "2026-12-16T20:34:34+04:00",
+      "last_seen": "2026-12-16T20:34:34+04:00",
+      "decisions": {
+        "dev": {
+          "result": "rejected",
+          "requirements_hash": "2dd86e397316856944b3e645e7ee38ffd8fde48c"
+        }
+      }
+    },
+    "2457d51dde5f7a725181d930aded721851b9b8b8": {
+      "url": "https://symfony.com/jobs/812ef6d",
+      "fingerprint": "80bf9e0c288c02a0a8bce02d92ea17a26e23f846",
+      "first_seen": "2026-12-16T20:34:34+04:00",
+      "last_seen": "2026-12-16T20:34:34+04:00",
+      "decisions": {
+        "dev": {
+          "result": "rejected",
+          "requirements_hash": "2dd86e397316856944b3e645e7ee38ffd8fde48c"
+        }
+      }
+    },
+    "d506e8248e48727b12e28c2c1ff6555c55567c03": {
+      "url": "https://symfony.com/jobs/b2efd84",
+      "fingerprint": "319ba4aaaf4cb35019206ac5121a68598a27af38",
+      "first_seen": "2026-12-16T20:34:34+04:00",
+      "last_seen": "2026-12-16T20:34:34+04:00",
+      "decisions": {
+        "dev": {
+          "result": "rejected",
+          "requirements_hash": "2dd86e397316856944b3e645e7ee38ffd8fde48c"
+        }
+      }
+    },
+    "52501438141fec177245a0337e362b1c406300fb": {
+      "url": "https://symfony.com/jobs/fbf7e81",
+      "fingerprint": "319ba4aaaf4cb35019206ac5121a68598a27af38",
+      "first_seen": "2026-12-16T20:34:34+04:00",
+      "last_seen": "2026-12-16T20:34:34+04:00",
+      "decisions": {
+        "dev": {
+          "result": "rejected",
+          "requirements_hash": "2dd86e397316856944b3e645e7ee38ffd8fde48c"
+        }
+      }
+    },
+    "ce6cddfab2334129485b22f67dce64258373c976": {
+      "url": "https://symfony.com/jobs/f7d190b",
+      "fingerprint": "319ba4aaaf4cb35019206ac5121a68598a27af38",
+      "first_seen": "2026-12-16T20:34:34+04:00",
+      "last_seen": "2026-12-16T20:34:34+04:00",
+      "decisions": {
+        "dev": {
+          "result": "rejected",
+          "requirements_hash": "2dd86e397316856944b3e645e7ee38ffd8fde48c"
+        }
+      }
+    },
+    "61a6c427762dcde288babd6f8b7f7630e3f3edbc": {
+      "url": "https://symfony.com/jobs/5e9af23",
+      "fingerprint": "319ba4aaaf4cb35019206ac5121a68598a27af38",
+      "first_seen": "2026-12-16T20:34:34+04:00",
+      "last_seen": "2026-12-16T20:34:34+04:00",
+      "decisions": {
+        "dev": {
+          "result": "rejected",
+          "requirements_hash": "2dd86e397316856944b3e645e7ee38ffd8fde48c"
+        }
+      }
+    },
+    "3bd01e287211627003f7f2cb619d58413114f527": {
+      "url": "https://symfony.com/jobs/9d565a0",
+      "fingerprint": "319ba4aaaf4cb35019206ac5121a68598a27af38",
+      "first_seen": "2026-12-16T20:34:34+04:00",
+      "last_seen": "2026-12-16T20:34:34+04:00",
+      "decisions": {
+        "dev": {
+          "result": "rejected",
+          "requirements_hash": "2dd86e397316856944b3e645e7ee38ffd8fde48c"
+        }
+      }
+    },
+    "803c5958ab7dad16f407b78910d0db1d7cf17dab": {
+      "url": "https://symfony.com/jobs/68813b7",
+      "fingerprint": "319ba4aaaf4cb35019206ac5121a68598a27af38",
+      "first_seen": "2026-12-16T20:34:34+04:00",
+      "last_seen": "2026-12-16T20:34:34+04:00",
+      "decisions": {
+        "dev": {
+          "result": "rejected",
+          "requirements_hash": "2dd86e397316856944b3e645e7ee38ffd8fde48c"
+        }
+      }
+    },
+    "7e13607d08ce9acbaea4ca377f716c2258700414": {
+      "url": "https://symfony.com/jobs/c7ea3c9",
+      "fingerprint": "80bf9e0c288c02a0a8bce02d92ea17a26e23f846",
+      "first_seen": "2026-12-16T20:34:34+04:00",
+      "last_seen": "2026-12-16T20:34:34+04:00",
+      "decisions": {
+        "dev": {
+          "result": "rejected",
+          "requirements_hash": "2dd86e397316856944b3e645e7ee38ffd8fde48c"
+        }
+      }
+    },
+    "3cef25637462cb5449c85476e40c2d91d1c26339": {
+      "url": "https://symfony.com/jobs/e6e7f39",
+      "fingerprint": "319ba4aaaf4cb35019206ac5121a68598a27af38",
+      "first_seen": "2026-12-16T20:34:34+04:00",
+      "last_seen": "2026-12-16T20:34:34+04:00",
+      "decisions": {
+        "dev": {
+          "result": "rejected",
+          "requirements_hash": "2dd86e397316856944b3e645e7ee38ffd8fde48c"
+        }
+      }
+    },
+    "ea5aff04d83def625a5df6a4bddcd3e660330912": {
+      "url": "https://symfony.com/jobs/074e183",
+      "fingerprint": "9893bd7b54d0941c75e0f79f427d10757ea724b2",
+      "first_seen": "2026-12-16T20:34:34+04:00",
+      "last_seen": "2026-12-16T20:34:34+04:00",
+      "decisions": {
+        "dev": {
+          "result": "rejected",
+          "requirements_hash": "2dd86e397316856944b3e645e7ee38ffd8fde48c"
+        }
+      }
+    },
+    "098b238fada6defc5a41ec38fed13e8fd12c679a": {
+      "url": "https://symfony.com/jobs/089ee7f",
+      "fingerprint": "9893bd7b54d0941c75e0f79f427d10757ea724b2",
+      "first_seen": "2026-12-16T20:34:34+04:00",
+      "last_seen": "2026-12-16T20:34:34+04:00",
+      "decisions": {
+        "dev": {
+          "result": "rejected",
+          "requirements_hash": "2dd86e397316856944b3e645e7ee38ffd8fde48c"
+        }
+      }
+    },
+    "0919f06d996b1956e24f05ee5b1691a696a5ca31": {
+      "url": "https://ijob.am/jobs/backend-engineer-2",
+      "fingerprint": "73910833624d46dcec88453e926f1f31f0a74b3c",
+      "first_seen": "2026-12-16T20:34:34+04:00",
+      "last_seen": "2026-12-16T20:34:34+04:00",
+      "decisions": {
+        "dev": {
+          "result": "rejected",
+          "requirements_hash": "2dd86e397316856944b3e645e7ee38ffd8fde48c"
+        }
+      }
+    },
+    "960717040f2273b75d8f74c2c4469a3fc18e563d": {
+      "url": "https://ijob.am/jobs/backend-developer",
+      "fingerprint": "f2cf1d594d0b95f0b21af9daa1f6dd35b7a6aca7",
+      "first_seen": "2026-12-16T20:34:34+04:00",
+      "last_seen": "2026-12-16T20:34:34+04:00",
+      "decisions": {
+        "dev": {
+          "result": "rejected",
+          "requirements_hash": "2dd86e397316856944b3e645e7ee38ffd8fde48c"
         }
       }
     }
