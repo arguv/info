@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T20:34:34+04:00",
+  "updated_at": "2026-12-17T18:35:58+04:00",
   "requirements_hash": {
     "dev": "2dd86e397316856944b3e645e7ee38ffd8fde48c",
     "qa": "359b954218497a012e0812654aa1b36ee72d177a"
@@ -3059,6 +3059,414 @@
         "dev": {
           "result": "rejected",
           "requirements_hash": "2dd86e397316856944b3e645e7ee38ffd8fde48c"
+        }
+      }
+    },
+    "d834dfccc66c46fbd15f1a15cf4d5aa56ac8ee25": {
+      "url": "https://hirehi.ru/development/php-symfony-developer-for-ehealth-394432",
+      "fingerprint": "48dee1e3b04d1337b499cb0bad79f2c9ce264777",
+      "first_seen": "2026-12-17T18:35:58+04:00",
+      "last_seen": "2026-12-17T18:35:58+04:00",
+      "decisions": {
+        "dev": {
+          "result": "matched",
+          "job_id": "c9d0531fe79566f04de225b7520094689f5540c8"
+        }
+      }
+    },
+    "8aa33386ba1922f81ba16d6e724ecfef7fef1293": {
+      "url": "https://hirehi.ru/development/php-engineer-393892",
+      "fingerprint": "d303942a6f57a92e5a004110f3a7cea2af91e397",
+      "first_seen": "2026-12-17T18:35:58+04:00",
+      "last_seen": "2026-12-17T18:35:58+04:00",
+      "decisions": {
+        "dev": {
+          "result": "rejected",
+          "requirements_hash": "2dd86e397316856944b3e645e7ee38ffd8fde48c"
+        }
+      }
+    },
+    "857be8c4ab4cec85cc7568be078ed03d9e48fa60": {
+      "url": "https://hirehi.ru/development/civicrm-php-engineer-392828",
+      "fingerprint": "8ff0210aed76e27bc3cf0427aba828b6e535d6d4",
+      "first_seen": "2026-12-17T18:35:58+04:00",
+      "last_seen": "2026-12-17T18:35:58+04:00",
+      "decisions": {
+        "dev": {
+          "result": "matched",
+          "job_id": "857be8c4ab4cec85cc7568be078ed03d9e48fa60"
+        }
+      }
+    },
+    "19fc2d906d6372dd94f32cd1fd45bb890348ae38": {
+      "url": "https://staff.am/jobs/quality-assurance/manual-and-automation-qa",
+      "fingerprint": "65d18785fe4dc404fad0335aebece5e000a5661e",
+      "first_seen": "2026-12-17T18:35:58+04:00",
+      "last_seen": "2026-12-17T18:35:58+04:00",
+      "decisions": {
+        "qa": {
+          "result": "rejected",
+          "requirements_hash": "359b954218497a012e0812654aa1b36ee72d177a"
+        }
+      }
+    },
+    "dd49f15ff636b4a0c9953c79661a3b927cfd91ef": {
+      "url": "https://jobs.ita.am/jobs/9b8f518d-0e0f-501e-a4fb-9db695783a81",
+      "fingerprint": "1a04fb072b1d1009f2515f2cabc59175288d33c2",
+      "first_seen": "2026-12-17T18:35:58+04:00",
+      "last_seen": "2026-12-17T18:35:58+04:00",
+      "decisions": {
+        "dev": {
+          "result": "rejected",
+          "requirements_hash": "2dd86e397316856944b3e645e7ee38ffd8fde48c"
+        }
+      }
+    },
+    "e81dc79098839deb2256df6b34e039a61c16ee20": {
+      "url": "https://jobs.ita.am/jobs/e746a326-94a4-5c1c-ac5f-2760de39b826",
+      "fingerprint": "c818255d9b826156318819fa9f83a161550adfd9",
+      "first_seen": "2026-12-17T18:35:58+04:00",
+      "last_seen": "2026-12-17T18:35:58+04:00",
+      "decisions": {
+        "dev": {
+          "result": "matched",
+          "job_id": "506188beec946ce1be92c7ca1d2bce26c71c0792"
+        }
+      }
+    },
+    "11ca44837cbf9d727aadaf4133b662b0261f6a7b": {
+      "url": "https://jobs.ita.am/jobs/7886f6c0-14ae-53fe-af31-774d8edc9ada",
+      "fingerprint": "ae8dc694bb3038417bf8ce69bd118b2df0b7a3f0",
+      "first_seen": "2026-12-17T18:35:58+04:00",
+      "last_seen": "2026-12-17T18:35:58+04:00",
+      "decisions": {
+        "qa": {
+          "result": "matched",
+          "job_id": "7380161a3c169b36107fa6d2d573b1d50db51d8d"
+        }
+      }
+    },
+    "b33d9c7b67a85b6c45c08d8be62457546de59e7c": {
+      "url": "https://jobs.ita.am/jobs/caebb2aa-535e-54f1-a90e-f7ac969223de",
+      "fingerprint": "78ecaeffe4bc3fe9478595eda26665a1d3cbc9b5",
+      "first_seen": "2026-12-17T18:35:58+04:00",
+      "last_seen": "2026-12-17T18:35:58+04:00",
+      "decisions": {
+        "qa": {
+          "result": "rejected",
+          "requirements_hash": "359b954218497a012e0812654aa1b36ee72d177a"
+        }
+      }
+    },
+    "4bb0110eec8042660abc79f391c48364a2a17c4f": {
+      "url": "https://euremotejobs.com/job/qa-engineer-5",
+      "fingerprint": "ca76589f75e7b27c8de3175f33a7c8b3d9be5ff0",
+      "first_seen": "2026-12-17T18:35:58+04:00",
+      "last_seen": "2026-12-17T18:35:58+04:00",
+      "decisions": {
+        "qa": {
+          "result": "matched",
+          "job_id": "4bb0110eec8042660abc79f391c48364a2a17c4f"
+        }
+      }
+    },
+    "08e18a005cd970f4c33461866cdbad7f42eddf16": {
+      "url": "https://euremotejobs.com/job/casualty-claims-qa-internal-auditor",
+      "fingerprint": "8bde4340bba83357c8a3335bdcd4bdf66312993c",
+      "first_seen": "2026-12-17T18:35:58+04:00",
+      "last_seen": "2026-12-17T18:35:58+04:00",
+      "decisions": {
+        "qa": {
+          "result": "rejected",
+          "requirements_hash": "359b954218497a012e0812654aa1b36ee72d177a"
+        }
+      }
+    },
+    "867f4f31e36a85c67c64563df247adb1e3ee12d1": {
+      "url": "https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp",
+      "fingerprint": "d67339696e1a0fc03868f879cd37ccea471bbb1c",
+      "first_seen": "2026-12-17T18:35:58+04:00",
+      "last_seen": "2026-12-17T18:35:58+04:00",
+      "decisions": {
+        "dev": {
+          "result": "rejected",
+          "requirements_hash": "2dd86e397316856944b3e645e7ee38ffd8fde48c"
+        }
+      }
+    },
+    "8eec4d068fc2e7fd3da9d4d306393175e2cccad7": {
+      "url": "https://news.ycombinator.com/from?site=github.com%2Fphp",
+      "fingerprint": "670618c44615504b32f4ba89ad29b1ae75b122d7",
+      "first_seen": "2026-12-17T18:35:58+04:00",
+      "last_seen": "2026-12-17T18:35:58+04:00",
+      "decisions": {
+        "dev": {
+          "result": "rejected",
+          "requirements_hash": "2dd86e397316856944b3e645e7ee38ffd8fde48c"
+        }
+      }
+    },
+    "007f5c92bfea618e5769fb80131d5deba5306609": {
+      "url": "https://php.net/archive/2026.php",
+      "fingerprint": "e6d1c3f7c6019b5dbd618a42a71f781ef2e09f02",
+      "first_seen": "2026-12-17T18:35:58+04:00",
+      "last_seen": "2026-12-17T18:35:58+04:00",
+      "decisions": {
+        "dev": {
+          "result": "rejected",
+          "requirements_hash": "2dd86e397316856944b3e645e7ee38ffd8fde48c"
+        }
+      }
+    },
+    "d07382a78d374dd8617e98458164482ef023a324": {
+      "url": "https://news.ycombinator.com/from?site=php.net",
+      "fingerprint": "c01d198170efae737950a9b7a6c79aaf7e2b664f",
+      "first_seen": "2026-12-17T18:35:58+04:00",
+      "last_seen": "2026-12-17T18:35:58+04:00",
+      "decisions": {
+        "dev": {
+          "result": "rejected",
+          "requirements_hash": "2dd86e397316856944b3e645e7ee38ffd8fde48c"
+        }
+      }
+    },
+    "323953da408542118cf37a1957bc2f98a3d08846": {
+      "url": "https://news.ycombinator.com/item?id=50936068",
+      "fingerprint": "cd171757d8767e2b94d8f5f60709b3ea427a9d49",
+      "first_seen": "2026-12-17T18:35:58+04:00",
+      "last_seen": "2026-12-17T18:35:58+04:00",
+      "decisions": {
+        "dev": {
+          "result": "rejected",
+          "requirements_hash": "2dd86e397316856944b3e645e7ee38ffd8fde48c"
+        }
+      }
+    },
+    "d5b472f3afc3f13355a72745adf22449adbf7b21": {
+      "url": "https://symfony.com/jobs/1d9fb1b",
+      "fingerprint": "40717fd7a6b9aea4f18b6d7866ad2c4a09f12922",
+      "first_seen": "2026-12-17T18:35:58+04:00",
+      "last_seen": "2026-12-17T18:35:58+04:00",
+      "decisions": {
+        "dev": {
+          "result": "rejected",
+          "requirements_hash": "2dd86e397316856944b3e645e7ee38ffd8fde48c"
+        }
+      }
+    },
+    "8feb9b6e4b902012b4ebf4d1ac6a318e85d0c2d5": {
+      "url": "https://blackfire.io/profiler",
+      "fingerprint": "6c8042b9c1127ccb1e39d3e2db878b3f3353d84e",
+      "first_seen": "2026-12-17T18:35:58+04:00",
+      "last_seen": "2026-12-17T18:35:58+04:00",
+      "decisions": {
+        "dev": {
+          "result": "rejected",
+          "requirements_hash": "2dd86e397316856944b3e645e7ee38ffd8fde48c"
+        }
+      }
+    },
+    "45e7889702ffc40db18406e84af7cdb3e5fb3d72": {
+      "url": "https://symfony.com/at-a-glance",
+      "fingerprint": "c2b59c29ce2717fecb231ba11df5965a1edbe181",
+      "first_seen": "2026-12-17T18:35:58+04:00",
+      "last_seen": "2026-12-17T18:35:58+04:00",
+      "decisions": {
+        "dev": {
+          "result": "rejected",
+          "requirements_hash": "2dd86e397316856944b3e645e7ee38ffd8fde48c"
+        }
+      }
+    },
+    "a29fa8a1fbc7227595e2ccf43a305215c4dc8905": {
+      "url": "https://symfony.com/packages",
+      "fingerprint": "cc97628bc14045696ecaabe8ec630ba5bbdfbe1e",
+      "first_seen": "2026-12-17T18:35:58+04:00",
+      "last_seen": "2026-12-17T18:35:58+04:00",
+      "decisions": {
+        "dev": {
+          "result": "rejected",
+          "requirements_hash": "2dd86e397316856944b3e645e7ee38ffd8fde48c"
+        }
+      }
+    },
+    "e6de699c1fc6901fdabcdd1fa5f50b30cd0ff40d": {
+      "url": "https://symfony.com/releases",
+      "fingerprint": "2034a41b70082a07ca85ca0e2ae491397febdcab",
+      "first_seen": "2026-12-17T18:35:58+04:00",
+      "last_seen": "2026-12-17T18:35:58+04:00",
+      "decisions": {
+        "dev": {
+          "result": "rejected",
+          "requirements_hash": "2dd86e397316856944b3e645e7ee38ffd8fde48c"
+        }
+      }
+    },
+    "367313e299013718acb68d47103d34854cc2a514": {
+      "url": "https://symfony.com/tour",
+      "fingerprint": "bc2070b4d1251fe89d1cfa86260a6fd06cbec695",
+      "first_seen": "2026-12-17T18:35:58+04:00",
+      "last_seen": "2026-12-17T18:35:58+04:00",
+      "decisions": {
+        "dev": {
+          "result": "rejected",
+          "requirements_hash": "2dd86e397316856944b3e645e7ee38ffd8fde48c"
+        }
+      }
+    },
+    "44225da45b7b57682d041d39de7480729694b777": {
+      "url": "https://symfonycasts.com/tracks/symfony",
+      "fingerprint": "e625f534ab268406039b04408351505b011e2b4d",
+      "first_seen": "2026-12-17T18:35:58+04:00",
+      "last_seen": "2026-12-17T18:35:58+04:00",
+      "decisions": {
+        "dev": {
+          "result": "rejected",
+          "requirements_hash": "2dd86e397316856944b3e645e7ee38ffd8fde48c"
+        }
+      }
+    },
+    "fa593d0e022849dbe4438484e2d948e44eaa430a": {
+      "url": "https://symfonycasts.com/tracks/php",
+      "fingerprint": "32e57158a90bc3bc85aa9116af69553dc8b0f9a2",
+      "first_seen": "2026-12-17T18:35:58+04:00",
+      "last_seen": "2026-12-17T18:35:58+04:00",
+      "decisions": {
+        "dev": {
+          "result": "rejected",
+          "requirements_hash": "2dd86e397316856944b3e645e7ee38ffd8fde48c"
+        }
+      }
+    },
+    "e98822336296adea4769020fae03640b7194f08e": {
+      "url": "https://symfonycasts.com/tracks/drupal",
+      "fingerprint": "c7f9d85f3fa8ee5b520feb092524f081e6e64113",
+      "first_seen": "2026-12-17T18:35:58+04:00",
+      "last_seen": "2026-12-17T18:35:58+04:00",
+      "decisions": {
+        "dev": {
+          "result": "rejected",
+          "requirements_hash": "2dd86e397316856944b3e645e7ee38ffd8fde48c"
+        }
+      }
+    },
+    "5c68012de3db1896334784ea010f43f750d6e938": {
+      "url": "https://symfony.com/community",
+      "fingerprint": "ae3e200ccb3d7b4cf28a2eb7ab143fb8bc802954",
+      "first_seen": "2026-12-17T18:35:58+04:00",
+      "last_seen": "2026-12-17T18:35:58+04:00",
+      "decisions": {
+        "dev": {
+          "result": "rejected",
+          "requirements_hash": "2dd86e397316856944b3e645e7ee38ffd8fde48c"
+        }
+      }
+    },
+    "001084ccc902f87ee06a26edd28c42a9826d4d75": {
+      "url": "https://symfony.com/projects",
+      "fingerprint": "1d1eecd1eb35d2c5babef6d67cb3c1e68603edb6",
+      "first_seen": "2026-12-17T18:35:58+04:00",
+      "last_seen": "2026-12-17T18:35:58+04:00",
+      "decisions": {
+        "dev": {
+          "result": "rejected",
+          "requirements_hash": "2dd86e397316856944b3e645e7ee38ffd8fde48c"
+        }
+      }
+    },
+    "09d163e066a71e618ff1ac954f5f67619b4c1587": {
+      "url": "https://symfony.com/blog/category/a-week-of-symfony",
+      "fingerprint": "fffe45068c17014359c950472383a3237a3242ca",
+      "first_seen": "2026-12-17T18:35:58+04:00",
+      "last_seen": "2026-12-17T18:35:58+04:00",
+      "decisions": {
+        "dev": {
+          "result": "rejected",
+          "requirements_hash": "2dd86e397316856944b3e645e7ee38ffd8fde48c"
+        }
+      }
+    },
+    "3ab752d821d21d5dc75d7a1b196315057a65e56d": {
+      "url": "https://symfony.com/blog/category/symfony-insight",
+      "fingerprint": "b1527fe8fb49f466f02462bce101f06217b5c8e5",
+      "first_seen": "2026-12-17T18:35:58+04:00",
+      "last_seen": "2026-12-17T18:35:58+04:00",
+      "decisions": {
+        "dev": {
+          "result": "rejected",
+          "requirements_hash": "2dd86e397316856944b3e645e7ee38ffd8fde48c"
+        }
+      }
+    },
+    "f9e44df968ab15be01b3c36843c8c84d42a6d8b3": {
+      "url": "https://insight.symfony.com/",
+      "fingerprint": "3ffa3249cac0f8311d865d2769a972297bced55f",
+      "first_seen": "2026-12-17T18:35:58+04:00",
+      "last_seen": "2026-12-17T18:35:58+04:00",
+      "decisions": {
+        "qa": {
+          "result": "rejected",
+          "requirements_hash": "359b954218497a012e0812654aa1b36ee72d177a"
+        }
+      }
+    },
+    "d8f5d05410a6ed1a0abbfa35c48d0fbd5a6f8252": {
+      "url": "https://talent.sage.hr/jobs/6f15eabf-5634-48a2-9162-2b201a741e3d",
+      "fingerprint": "57de6893301c6ea1ad5cf1b83fb4531482fec543",
+      "first_seen": "2026-12-17T18:35:58+04:00",
+      "last_seen": "2026-12-17T18:35:58+04:00",
+      "decisions": {
+        "qa": {
+          "result": "rejected",
+          "requirements_hash": "359b954218497a012e0812654aa1b36ee72d177a"
+        }
+      }
+    },
+    "14fbe3a10bfbc0585b9c63a832c6d76f6d259547": {
+      "url": "https://talent.sage.hr/jobs/9f12700d-3e10-44a3-bda4-233a515db7eb",
+      "fingerprint": "37a3db57c84f7a8b2075ebcb5b5ede98f980fd4e",
+      "first_seen": "2026-12-17T18:35:58+04:00",
+      "last_seen": "2026-12-17T18:35:58+04:00",
+      "decisions": {
+        "dev": {
+          "result": "matched",
+          "job_id": "14fbe3a10bfbc0585b9c63a832c6d76f6d259547"
+        }
+      }
+    },
+    "ccd446db65f523dac842e21a399ab83bf1125463": {
+      "url": "https://jobs.eu.lever.co/coinspaid/a478fcaf-b57b-4790-b8d2-4b733fecb5f2",
+      "fingerprint": "51ff884d3de6962b194f9312500c0b7fecb531f4",
+      "first_seen": "2026-12-17T18:35:58+04:00",
+      "last_seen": "2026-12-17T18:35:58+04:00",
+      "decisions": {
+        "qa": {
+          "result": "matched",
+          "job_id": "ccd446db65f523dac842e21a399ab83bf1125463"
+        }
+      }
+    },
+    "89deaa13734b92fb6d3620f51499b5fc12b6d154": {
+      "url": "https://freehire.me/jobs/java-qa-automation-engineer-sdet-madiff-hgkrfa63",
+      "fingerprint": "fd9f4b4f91cea447b0cbeada02c49a184bf4c1c8",
+      "first_seen": "2026-12-17T18:35:58+04:00",
+      "last_seen": "2026-12-17T18:35:58+04:00",
+      "decisions": {
+        "qa": {
+          "result": "matched",
+          "job_id": "89deaa13734b92fb6d3620f51499b5fc12b6d154"
+        }
+      }
+    },
+    "a3737477b4ca01a7bac7a9016c67df5a81613642": {
+      "url": "https://euremotejobs.com/job/senior-qa-automation-engineer-sdet-2",
+      "fingerprint": "b6cbb223ee0327bdd4cb798f5a546fecc17b0c1f",
+      "first_seen": "2026-12-17T18:35:58+04:00",
+      "last_seen": "2026-12-17T18:35:58+04:00",
+      "decisions": {
+        "qa": {
+          "result": "matched",
+          "job_id": "a3737477b4ca01a7bac7a9016c67df5a81613642"
         }
       }
     }
