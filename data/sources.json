@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-17T18:35:58+04:00",
+  "checked_at": "2026-12-18T19:49:07+04:00",
   "sources": [
     {
       "name": "Armtechblog",
@@ -105,7 +105,7 @@
       "final_url": null,
       "skipped": null,
       "method": "page links",
-      "posts_found": 8,
+      "posts_found": 1,
       "last_browsed_at": null,
       "matched_jobs": 0
     },
@@ -141,7 +141,7 @@
       "final_url": null,
       "skipped": null,
       "method": "page links",
-      "posts_found": 9,
+      "posts_found": 3,
       "last_browsed_at": null,
       "matched_jobs": 0
     },
@@ -189,7 +189,7 @@
       "final_url": null,
       "skipped": null,
       "method": "page links",
-      "posts_found": 49,
+      "posts_found": 51,
       "last_browsed_at": null,
       "matched_jobs": 0
     },
@@ -237,7 +237,7 @@
       "final_url": null,
       "skipped": null,
       "method": "page links",
-      "posts_found": 5,
+      "posts_found": 6,
       "last_browsed_at": null,
       "matched_jobs": 0
     },
@@ -356,8 +356,8 @@
       "http_status": 200,
       "final_url": null,
       "skipped": null,
-      "method": "greenhouse:nscaleoperationsukltd",
-      "posts_found": 186,
+      "method": "greenhouse:valtech",
+      "posts_found": 132,
       "last_browsed_at": null,
       "matched_jobs": 0
     },
@@ -465,7 +465,7 @@
       "final_url": null,
       "skipped": null,
       "method": "ashby:vultr",
-      "posts_found": 66,
+      "posts_found": 67,
       "last_browsed_at": null,
       "matched_jobs": 0
     },
@@ -513,7 +513,7 @@
       "final_url": null,
       "skipped": null,
       "method": "page links",
-      "posts_found": 0,
+      "posts_found": 2,
       "last_browsed_at": null,
       "matched_jobs": 0
     },
@@ -526,7 +526,7 @@
       "skipped": null,
       "method": "page links",
       "posts_found": 0,
-      "last_browsed_at": null,
+      "last_browsed_at": "2026-12-18T19:49:07+04:00",
       "matched_jobs": 0
     },
     {
@@ -537,7 +537,7 @@
       "final_url": null,
       "skipped": null,
       "method": "ashby:apollo-graphql",
-      "posts_found": 8,
+      "posts_found": 9,
       "last_browsed_at": null,
       "matched_jobs": 0
     },
@@ -562,7 +562,7 @@
       "skipped": null,
       "method": null,
       "posts_found": 0,
-      "last_browsed_at": null,
+      "last_browsed_at": "2026-12-18T19:49:07+04:00",
       "matched_jobs": 0
     },
     {
@@ -574,7 +574,7 @@
       "skipped": null,
       "method": "page links",
       "posts_found": 0,
-      "last_browsed_at": null,
+      "last_browsed_at": "2026-12-18T19:49:07+04:00",
       "matched_jobs": 0
     },
     {
@@ -610,7 +610,7 @@
       "skipped": null,
       "method": "page links",
       "posts_found": 0,
-      "last_browsed_at": null,
+      "last_browsed_at": "2026-12-18T19:49:07+04:00",
       "matched_jobs": 0
     },
     {
@@ -633,7 +633,7 @@
       "final_url": null,
       "skipped": null,
       "method": "page links",
-      "posts_found": 3,
+      "posts_found": 2,
       "last_browsed_at": null,
       "matched_jobs": 0
     },
@@ -705,7 +705,7 @@
       "final_url": null,
       "skipped": null,
       "method": "greenhouse:purestorage",
-      "posts_found": 470,
+      "posts_found": 472,
       "last_browsed_at": null,
       "matched_jobs": 0
     },
@@ -741,7 +741,7 @@
       "final_url": null,
       "skipped": null,
       "method": "greenhouse:censys",
-      "posts_found": 18,
+      "posts_found": 19,
       "last_browsed_at": null,
       "matched_jobs": 0
     },
@@ -789,7 +789,7 @@
       "final_url": null,
       "skipped": null,
       "method": "greenhouse:sidecarhealth",
-      "posts_found": 9,
+      "posts_found": 10,
       "last_browsed_at": null,
       "matched_jobs": 0
     },
@@ -861,7 +861,7 @@
       "final_url": null,
       "skipped": null,
       "method": "ashby:tensorwave",
-      "posts_found": 44,
+      "posts_found": 48,
       "last_browsed_at": null,
       "matched_jobs": 0
     },
@@ -909,7 +909,7 @@
       "final_url": null,
       "skipped": null,
       "method": "greenhouse:sambanovasystems",
-      "posts_found": 96,
+      "posts_found": 97,
       "last_browsed_at": null,
       "matched_jobs": 0
     },
@@ -1017,7 +1017,7 @@
       "final_url": null,
       "skipped": null,
       "method": "lever:xsolla",
-      "posts_found": 182,
+      "posts_found": 183,
       "last_browsed_at": null,
       "matched_jobs": 0
     },
@@ -1053,7 +1053,7 @@
       "final_url": null,
       "skipped": null,
       "method": "page links",
-      "posts_found": 25,
+      "posts_found": 26,
       "last_browsed_at": null,
       "matched_jobs": 1
     },
@@ -1089,9 +1089,9 @@
       "final_url": null,
       "skipped": null,
       "method": "page links",
-      "posts_found": 47,
+      "posts_found": 46,
       "last_browsed_at": null,
-      "matched_jobs": 5
+      "matched_jobs": 7
     },
     {
       "name": "Remote Backend Jobs",
@@ -1100,8 +1100,8 @@
       "http_status": 200,
       "final_url": null,
       "skipped": null,
-      "method": "greenhouse:codeorg",
-      "posts_found": 3,
+      "method": "greenhouse:nice",
+      "posts_found": 160,
       "last_browsed_at": null,
       "matched_jobs": 1
     },
@@ -1353,7 +1353,7 @@
       "final_url": null,
       "skipped": null,
       "method": "workable:intetics-2",
-      "posts_found": 152,
+      "posts_found": 252,
       "last_browsed_at": null,
       "matched_jobs": 0
     },
@@ -1413,7 +1413,7 @@
       "final_url": null,
       "skipped": null,
       "method": "page links",
-      "posts_found": 5,
+      "posts_found": 3,
       "last_browsed_at": null,
       "matched_jobs": 0
     },
@@ -1617,9 +1617,9 @@
       "final_url": null,
       "skipped": null,
       "method": "page links",
-      "posts_found": 4,
+      "posts_found": 2,
       "last_browsed_at": null,
-      "matched_jobs": 0
+      "matched_jobs": 3
     },
     {
       "name": "ABL Jobs",
@@ -1636,12 +1636,12 @@
     {
       "name": "RemJobs",
       "url": "https://www.remjobs.works/jobs/armenia/software-engineering",
-      "status": "error",
-      "http_status": null,
+      "status": "ok",
+      "http_status": 200,
       "final_url": null,
       "skipped": null,
-      "method": null,
-      "posts_found": 0,
+      "method": "page links",
+      "posts_found": 34,
       "last_browsed_at": null,
       "matched_jobs": 0
     },
@@ -1660,24 +1660,24 @@
     {
       "name": "RemJobs",
       "url": "https://www.remjobs.works/jobs/remote/armenia/php-developer",
-      "status": "error",
-      "http_status": null,
+      "status": "ok",
+      "http_status": 200,
       "final_url": null,
       "skipped": null,
-      "method": null,
-      "posts_found": 0,
+      "method": "page links",
+      "posts_found": 26,
       "last_browsed_at": null,
       "matched_jobs": 0
     },
     {
       "name": "RemJobs",
       "url": "https://www.remjobs.works/jobs/remote/worldwide/php-developer",
-      "status": "error",
-      "http_status": null,
+      "status": "ok",
+      "http_status": 200,
       "final_url": null,
       "skipped": null,
-      "method": null,
-      "posts_found": 0,
+      "method": "page links",
+      "posts_found": 25,
       "last_browsed_at": null,
       "matched_jobs": 0
     },
@@ -1989,7 +1989,7 @@
       "final_url": null,
       "skipped": null,
       "method": "workday",
-      "posts_found": 45,
+      "posts_found": 46,
       "last_browsed_at": null,
       "matched_jobs": 0
     },
@@ -2001,7 +2001,7 @@
       "final_url": null,
       "skipped": null,
       "method": "page links",
-      "posts_found": 8,
+      "posts_found": 9,
       "last_browsed_at": null,
       "matched_jobs": 2
     },
@@ -2025,7 +2025,7 @@
       "final_url": null,
       "skipped": null,
       "method": "page links",
-      "posts_found": 5,
+      "posts_found": 4,
       "last_browsed_at": null,
       "matched_jobs": 3
     },
@@ -2121,7 +2121,7 @@
       "final_url": null,
       "skipped": null,
       "method": "greenhouse:wikimedia",
-      "posts_found": 15,
+      "posts_found": 14,
       "last_browsed_at": null,
       "matched_jobs": 0
     },
@@ -2157,7 +2157,7 @@
       "final_url": null,
       "skipped": null,
       "method": "page links",
-      "posts_found": 5,
+      "posts_found": 0,
       "last_browsed_at": null,
       "matched_jobs": 0
     },
@@ -2253,7 +2253,7 @@
       "final_url": null,
       "skipped": null,
       "method": "page links",
-      "posts_found": 2,
+      "posts_found": 17,
       "last_browsed_at": null,
       "matched_jobs": 0
     },
@@ -2313,7 +2313,7 @@
       "final_url": null,
       "skipped": null,
       "method": "greenhouse:feverup",
-      "posts_found": 594,
+      "posts_found": 590,
       "last_browsed_at": null,
       "matched_jobs": 0
     },
@@ -2324,8 +2324,8 @@
       "http_status": 200,
       "final_url": null,
       "skipped": null,
-      "method": "greenhouse:gitlab",
-      "posts_found": 240,
+      "method": "greenhouse:capco",
+      "posts_found": 661,
       "last_browsed_at": null,
       "matched_jobs": 0
     },
@@ -2337,7 +2337,7 @@
       "final_url": null,
       "skipped": null,
       "method": "page links",
-      "posts_found": 2,
+      "posts_found": 1,
       "last_browsed_at": null,
       "matched_jobs": 1
     },
@@ -2349,7 +2349,7 @@
       "final_url": null,
       "skipped": null,
       "method": "page links",
-      "posts_found": 2,
+      "posts_found": 1,
       "last_browsed_at": null,
       "matched_jobs": 1
     }

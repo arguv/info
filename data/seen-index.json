@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T18:35:58+04:00",
+  "updated_at": "2026-12-18T19:49:07+04:00",
   "requirements_hash": {
     "dev": "2dd86e397316856944b3e645e7ee38ffd8fde48c",
     "qa": "359b954218497a012e0812654aa1b36ee72d177a"
@@ -3467,6 +3467,198 @@
         "qa": {
           "result": "matched",
           "job_id": "a3737477b4ca01a7bac7a9016c67df5a81613642"
+        }
+      }
+    },
+    "671dbbc79f5fb9a767c521dc3fa9645286fe2fbc": {
+      "url": "https://boards.greenhouse.io/capco/jobs/8498413",
+      "fingerprint": "607edd8a83c9213701178a146f80e658dbf52ea1",
+      "first_seen": "2026-12-18T19:49:07+04:00",
+      "last_seen": "2026-12-18T19:49:07+04:00",
+      "decisions": {
+        "qa": {
+          "result": "rejected",
+          "requirements_hash": "359b954218497a012e0812654aa1b36ee72d177a"
+        }
+      }
+    },
+    "358d00586ea7fe9520984e3afb450f39d9ce8753": {
+      "url": "https://jobspresso.co/job/senior-ai-automation-engineer-talent-trm-labs",
+      "fingerprint": "20380b5f6a4dbf3ba00171f3a7c7a05c01619043",
+      "first_seen": "2026-12-18T19:49:07+04:00",
+      "last_seen": "2026-12-18T19:49:07+04:00",
+      "decisions": {
+        "qa": {
+          "result": "rejected",
+          "requirements_hash": "359b954218497a012e0812654aa1b36ee72d177a"
+        }
+      }
+    },
+    "07946e34f7c1fb4f650fa7f7428f0cc9d0b57004": {
+      "url": "https://metabase.com/blog/from-human-to-agent-verification",
+      "fingerprint": "e3ae4ba635e87aef6d5e95bbe9cc6be34d3043e7",
+      "first_seen": "2026-12-18T19:49:07+04:00",
+      "last_seen": "2026-12-18T19:49:07+04:00",
+      "decisions": {
+        "qa": {
+          "result": "rejected",
+          "requirements_hash": "359b954218497a012e0812654aa1b36ee72d177a"
+        }
+      }
+    },
+    "a9fec0de51cd900338782b6d9593694a1c5df020": {
+      "url": "https://metabase.com/blog/metabase-doesnt-use-php",
+      "fingerprint": "7756c067179d2d8ab2ae5f2488720460353b24ce",
+      "first_seen": "2026-12-18T19:49:07+04:00",
+      "last_seen": "2026-12-18T19:49:07+04:00",
+      "decisions": {
+        "dev": {
+          "result": "rejected",
+          "requirements_hash": "2dd86e397316856944b3e645e7ee38ffd8fde48c"
+        }
+      }
+    },
+    "77112161fe29a82a1251f01d4813231ef2826531": {
+      "url": "https://remjobs.works/job/talpro-india-private-limited/php-with-shopify-374799f8d09e1e79",
+      "fingerprint": "6f77aba4e3aee498fd74583dd4b3dbb1bd9558dc",
+      "first_seen": "2026-12-18T19:49:07+04:00",
+      "last_seen": "2026-12-18T19:49:07+04:00",
+      "decisions": {
+        "dev": {
+          "result": "rejected",
+          "requirements_hash": "2dd86e397316856944b3e645e7ee38ffd8fde48c"
+        }
+      }
+    },
+    "c66cd91df25bfa917fe48a1dfc4654c54c6c47ec": {
+      "url": "https://remjobs.works/job/meridial/php-coding-specialist-freelance-ai-trainer-project-ae47332f2b2b7058",
+      "fingerprint": "837d77c4219e082a80b3a079ded5e177759a5d26",
+      "first_seen": "2026-12-18T19:49:07+04:00",
+      "last_seen": "2026-12-18T19:49:07+04:00",
+      "decisions": {
+        "dev": {
+          "result": "rejected",
+          "requirements_hash": "2dd86e397316856944b3e645e7ee38ffd8fde48c"
+        }
+      }
+    },
+    "8ee3feeaebd92ce3cb27d3cb5846cac80d0b4f3f": {
+      "url": "https://remjobs.works/salaries/php-developer",
+      "fingerprint": "98e48b38b2906aa8b32acdcff024438720e86dbb",
+      "first_seen": "2026-12-18T19:49:07+04:00",
+      "last_seen": "2026-12-18T19:49:07+04:00",
+      "decisions": {
+        "dev": {
+          "result": "rejected",
+          "requirements_hash": "2dd86e397316856944b3e645e7ee38ffd8fde48c"
+        }
+      }
+    },
+    "14bf569bc40485e1991221cd797075a78e325095": {
+      "url": "https://dynamitejobs.com/company/apryse/remote-job/staff-backend-engineer-php",
+      "fingerprint": "226ae568dbe105510e89a5da4046f19efe54650d",
+      "first_seen": "2026-12-18T19:49:07+04:00",
+      "last_seen": "2026-12-18T19:49:07+04:00",
+      "decisions": {
+        "dev": {
+          "result": "rejected",
+          "requirements_hash": "2dd86e397316856944b3e645e7ee38ffd8fde48c"
+        }
+      }
+    },
+    "42da04acb0f85084e634a0c7728f933c7a7b9e8e": {
+      "url": "https://hirehi.ru/development/php-developer-403614",
+      "fingerprint": "b5bbac1a2e0aa0ce19116a134161854de4f9a167",
+      "first_seen": "2026-12-18T19:49:07+04:00",
+      "last_seen": "2026-12-18T19:49:07+04:00",
+      "decisions": {
+        "dev": {
+          "result": "matched",
+          "job_id": "42da04acb0f85084e634a0c7728f933c7a7b9e8e"
+        }
+      }
+    },
+    "11acdf2a4a4cfc01974a19c213ee8628cc3a638c": {
+      "url": "https://hirehi.ru/development/php-developer-in-high-load-systems-400447",
+      "fingerprint": "e70e784183cdb6d405750e8962da0982d6a76ff9",
+      "first_seen": "2026-12-18T19:49:07+04:00",
+      "last_seen": "2026-12-18T19:49:07+04:00",
+      "decisions": {
+        "dev": {
+          "result": "matched",
+          "job_id": "11acdf2a4a4cfc01974a19c213ee8628cc3a638c"
+        }
+      }
+    },
+    "46c8935f61f3a64f38302e741936d2694119d087": {
+      "url": "https://djinni.co/jobs/862685-senior-php-developer-yii2-devops",
+      "fingerprint": "58bdd5174fc19394ba11f4fa624b9fbf381e05a0",
+      "first_seen": "2026-12-18T19:49:07+04:00",
+      "last_seen": "2026-12-18T19:49:07+04:00",
+      "decisions": {
+        "dev": {
+          "result": "matched",
+          "job_id": "46c8935f61f3a64f38302e741936d2694119d087"
+        }
+      }
+    },
+    "86313625544fc303908a1adda86555b3aa8fb255": {
+      "url": "https://igamingbusiness.com/jobs/php-developer-igaming-remote-canada-or-europe-75k-85k-cad",
+      "fingerprint": "75833df4ea5e9616c1893acd3d1c0ba3484e5b0b",
+      "first_seen": "2026-12-18T19:49:07+04:00",
+      "last_seen": "2026-12-18T19:49:07+04:00",
+      "decisions": {
+        "dev": {
+          "result": "matched",
+          "job_id": "86313625544fc303908a1adda86555b3aa8fb255"
+        }
+      }
+    },
+    "ba57fd25aaba0de8e7b22571c13e5000c6f7c205": {
+      "url": "https://jobs.ita.am/jobs/5aeece79-9134-50f7-a50e-70c95ddb7024",
+      "fingerprint": "65d18785fe4dc404fad0335aebece5e000a5661e",
+      "first_seen": "2026-12-18T19:49:07+04:00",
+      "last_seen": "2026-12-18T19:49:07+04:00",
+      "decisions": {
+        "qa": {
+          "result": "matched",
+          "job_id": "ba57fd25aaba0de8e7b22571c13e5000c6f7c205"
+        }
+      }
+    },
+    "c4a1e7fdb722a5b742b741ef082dbfd5c173963e": {
+      "url": "https://jobs.ita.am/jobs/685af956-e04a-5487-a3a6-88c9800e5035",
+      "fingerprint": "e7b059c09a34e3b6c42b59458e03d097a331ccb3",
+      "first_seen": "2026-12-18T19:49:07+04:00",
+      "last_seen": "2026-12-18T19:49:07+04:00",
+      "decisions": {
+        "qa": {
+          "result": "matched",
+          "job_id": "c4a1e7fdb722a5b742b741ef082dbfd5c173963e"
+        }
+      }
+    },
+    "2a498a0a6b354d93f4eedf3d6cfb328fd4afd3d9": {
+      "url": "https://careers.epam.com/en/vacancy/test-automation-architect-javascript-python-bltt26kmmlot6k98g66_en",
+      "fingerprint": "b160f0322e9ebedc8653b24c2827c1e15baf36d8",
+      "first_seen": "2026-12-18T19:49:07+04:00",
+      "last_seen": "2026-12-18T19:49:07+04:00",
+      "decisions": {
+        "qa": {
+          "result": "matched",
+          "job_id": "2a498a0a6b354d93f4eedf3d6cfb328fd4afd3d9"
+        }
+      }
+    },
+    "180a5bf325629c82d3871385ca637a534562b38f": {
+      "url": "https://djinni.co/jobs/852548-qa-engineer-manual-automation-mobile-web-fint",
+      "fingerprint": "04983d8844637e34e1908e9dbca8d0b56289cac3",
+      "first_seen": "2026-12-18T19:49:07+04:00",
+      "last_seen": "2026-12-18T19:49:07+04:00",
+      "decisions": {
+        "qa": {
+          "result": "matched",
+          "job_id": "180a5bf325629c82d3871385ca637a534562b38f"
         }
       }
     }
