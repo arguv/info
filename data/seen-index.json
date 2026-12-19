@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T19:49:07+04:00",
+  "updated_at": "2026-12-19T18:36:32+04:00",
   "requirements_hash": {
     "dev": "2dd86e397316856944b3e645e7ee38ffd8fde48c",
     "qa": "359b954218497a012e0812654aa1b36ee72d177a"
@@ -2178,7 +2178,7 @@
       "url": "https://staff.am/jobs/software-development/middle-backend-developer-python-php-javascript",
       "fingerprint": "d997d45738317d4861c5f99e300950b945f432a1",
       "first_seen": "2026-12-16T20:34:34+04:00",
-      "last_seen": "2026-12-16T20:34:34+04:00",
+      "last_seen": "2026-12-19T18:36:32+04:00",
       "decisions": {
         "dev": {
           "result": "rejected",
@@ -3659,6 +3659,210 @@
         "qa": {
           "result": "matched",
           "job_id": "180a5bf325629c82d3871385ca637a534562b38f"
+        }
+      }
+    },
+    "40c9fb097d26e072172f56412ce3b384c0d7e82f": {
+      "url": "https://himalayas.app/companies/dedalus-com/jobs/senior-software-quality-engineer-opus-l-m-w-d",
+      "fingerprint": "7a64ff0e2efa6e665430d3dcbf21e713a76d5906",
+      "first_seen": "2026-12-19T18:36:32+04:00",
+      "last_seen": "2026-12-19T18:36:32+04:00",
+      "decisions": {
+        "qa": {
+          "result": "rejected",
+          "requirements_hash": "359b954218497a012e0812654aa1b36ee72d177a"
+        }
+      }
+    },
+    "40498ea33274cc8c234fcc112df9509f3c3dcf0a": {
+      "url": "https://himalayas.app/companies/convatec/jobs/senior-distribution-quality-engineer",
+      "fingerprint": "136227805d3fb37f8ea4470988a88d61a41ff80a",
+      "first_seen": "2026-12-19T18:36:32+04:00",
+      "last_seen": "2026-12-19T18:36:32+04:00",
+      "decisions": {
+        "qa": {
+          "result": "rejected",
+          "requirements_hash": "359b954218497a012e0812654aa1b36ee72d177a"
+        }
+      }
+    },
+    "83f8ff02ea6f36cbeb16a4b835619304d0556158": {
+      "url": "https://himalayas.app/companies/velocix-solutions-usa-inc/jobs/qa-automation-engineer",
+      "fingerprint": "0bf782f6b768074d6dab4ec703d22e4b06347e4c",
+      "first_seen": "2026-12-19T18:36:32+04:00",
+      "last_seen": "2026-12-19T18:36:32+04:00",
+      "decisions": {
+        "qa": {
+          "result": "rejected",
+          "requirements_hash": "359b954218497a012e0812654aa1b36ee72d177a"
+        }
+      }
+    },
+    "c0e5cf20d287247fd9351e920ab939d40e44197d": {
+      "url": "https://weworkremotely.com/remote-jobs/clickhouse-cloud-qa-engineer",
+      "fingerprint": "c91a1eaec3f11cc81b94e6c7356518d245c1935a",
+      "first_seen": "2026-12-19T18:36:32+04:00",
+      "last_seen": "2026-12-19T18:36:32+04:00",
+      "decisions": {
+        "qa": {
+          "result": "matched",
+          "job_id": "c0e5cf20d287247fd9351e920ab939d40e44197d"
+        }
+      }
+    },
+    "82edc86351b2dd1dc1e7a4e7cf99e67a99d54fe5": {
+      "url": "https://wellfound.com/role/r/automation-engineer",
+      "fingerprint": "9b3a0b92a398d544933c664b76aa3bdcaeae9476",
+      "first_seen": "2026-12-19T18:36:32+04:00",
+      "last_seen": "2026-12-19T18:36:32+04:00",
+      "decisions": {
+        "qa": {
+          "result": "rejected",
+          "requirements_hash": "359b954218497a012e0812654aa1b36ee72d177a"
+        }
+      }
+    },
+    "ba1d03616d598ab54c015b09086f7d76ac5d170a": {
+      "url": "https://hirehi.ru/development/php-developer-408208",
+      "fingerprint": "6bf5b1414084b5b96b1170d87b60276aa1888f06",
+      "first_seen": "2026-12-19T18:36:32+04:00",
+      "last_seen": "2026-12-19T18:36:32+04:00",
+      "decisions": {
+        "dev": {
+          "result": "matched",
+          "job_id": "ba1d03616d598ab54c015b09086f7d76ac5d170a"
+        }
+      }
+    },
+    "294e65d61665ea20cd2e1ec1e41b8b7166ecb5cf": {
+      "url": "https://hirehi.ru/development/php-developer-payment-solutions-405891",
+      "fingerprint": "b83cd460fbc7cf88239e2e8bd48f75fa41581750",
+      "first_seen": "2026-12-19T18:36:32+04:00",
+      "last_seen": "2026-12-19T18:36:32+04:00",
+      "decisions": {
+        "dev": {
+          "result": "rejected",
+          "requirements_hash": "2dd86e397316856944b3e645e7ee38ffd8fde48c"
+        }
+      }
+    },
+    "18b4bb17c2af3d887a473179f04cd73bb48f53fa": {
+      "url": "https://hirehi.ru/development/php-symfony-developer-404219",
+      "fingerprint": "5d9e3c84bf68e625cf32c806242bfe8672e59250",
+      "first_seen": "2026-12-19T18:36:32+04:00",
+      "last_seen": "2026-12-19T18:36:32+04:00",
+      "decisions": {
+        "dev": {
+          "result": "matched",
+          "job_id": "18b4bb17c2af3d887a473179f04cd73bb48f53fa"
+        }
+      }
+    },
+    "5e764fcc472d1e0e0a9c59fc15f7fd520cabe24b": {
+      "url": "https://hirehi.ru/development/php-razrabotchik-dlia-elektronnoi-kommertsii-402441",
+      "fingerprint": "48b04591ab585a26950601161c6f8fabf5c0c25a",
+      "first_seen": "2026-12-19T18:36:32+04:00",
+      "last_seen": "2026-12-19T18:36:32+04:00",
+      "decisions": {
+        "dev": {
+          "result": "matched",
+          "job_id": "5e764fcc472d1e0e0a9c59fc15f7fd520cabe24b"
+        }
+      }
+    },
+    "1dc59beb4b8f9d24a7f4d42d3e0f6f6d3de77b65": {
+      "url": "https://hirehi.ru/development/php-razrabotchik-veb-servisov-399339",
+      "fingerprint": "b5f8717345d13c04720ea4792306260ec5910d98",
+      "first_seen": "2026-12-19T18:36:32+04:00",
+      "last_seen": "2026-12-19T18:36:32+04:00",
+      "decisions": {
+        "dev": {
+          "result": "matched",
+          "job_id": "1dc59beb4b8f9d24a7f4d42d3e0f6f6d3de77b65"
+        }
+      }
+    },
+    "da53952e4d8f3df691b07c9590957ac1363f5bc2": {
+      "url": "https://djinni.co/jobs/861868-senior-php-developer-gambling-platform",
+      "fingerprint": "db1937e950a6e3758deb4d7e5487fc5e2ebd4b94",
+      "first_seen": "2026-12-19T18:36:32+04:00",
+      "last_seen": "2026-12-19T18:36:32+04:00",
+      "decisions": {
+        "dev": {
+          "result": "matched",
+          "job_id": "da53952e4d8f3df691b07c9590957ac1363f5bc2"
+        }
+      }
+    },
+    "470231d2e7e2538337f0aaa218ea94e3dc25478f": {
+      "url": "https://ijob.am/jobs/full-stack-engineer-6",
+      "fingerprint": "0eccb02e1534cd19492aeac922fce866e70be599",
+      "first_seen": "2026-12-19T18:36:32+04:00",
+      "last_seen": "2026-12-19T18:36:32+04:00",
+      "decisions": {
+        "dev": {
+          "result": "rejected",
+          "requirements_hash": "2dd86e397316856944b3e645e7ee38ffd8fde48c"
+        }
+      }
+    },
+    "c2805b903fc29740c02b656221f20d5212f9656e": {
+      "url": "https://ijob.am/jobs/qa-engineer-9",
+      "fingerprint": "11703a5b5fbe1ec48b5413a6f79b12ff37752212",
+      "first_seen": "2026-12-19T18:36:32+04:00",
+      "last_seen": "2026-12-19T18:36:32+04:00",
+      "decisions": {
+        "qa": {
+          "result": "matched",
+          "job_id": "21bd8924c275c7b4b9c60cc243a52407d13d26bb"
+        }
+      }
+    },
+    "46d6ef367bb99d870dbc3dfc69712fc67042d256": {
+      "url": "https://ijob.am/jobs/qa-engineer-10",
+      "fingerprint": "9a95b09e2ef14619f37ebdf815efea00103d5228",
+      "first_seen": "2026-12-19T18:36:32+04:00",
+      "last_seen": "2026-12-19T18:36:32+04:00",
+      "decisions": {
+        "qa": {
+          "result": "rejected",
+          "requirements_hash": "359b954218497a012e0812654aa1b36ee72d177a"
+        }
+      }
+    },
+    "2930e9c32977eee89aa51be261c25c3833a9d22a": {
+      "url": "https://hirehi.ru/qa/qa-engineer-auto-for-imaging-software-407881",
+      "fingerprint": "7f7d0f12615d0759d752ea70f534d623a7b5332f",
+      "first_seen": "2026-12-19T18:36:32+04:00",
+      "last_seen": "2026-12-19T18:36:32+04:00",
+      "decisions": {
+        "qa": {
+          "result": "rejected",
+          "requirements_hash": "359b954218497a012e0812654aa1b36ee72d177a"
+        }
+      }
+    },
+    "2f2b06f34ae5690da7c69bae3164596a2171d910": {
+      "url": "https://djinni.co/jobs/861214-senior-qa-engineer-mobile-api-trading-app",
+      "fingerprint": "c9211e4dde05b1efd3acd49cd78b7ce2d9996358",
+      "first_seen": "2026-12-19T18:36:32+04:00",
+      "last_seen": "2026-12-19T18:36:32+04:00",
+      "decisions": {
+        "qa": {
+          "result": "matched",
+          "job_id": "2f2b06f34ae5690da7c69bae3164596a2171d910"
+        }
+      }
+    },
+    "86bbe4ad08826f40572659d6488208a614ca036c": {
+      "url": "https://djinni.co/jobs/862116-qa-lead-manual-and-automation-platform",
+      "fingerprint": "b4a08f3957e5968b0378b8a349aebbd2ea972ba7",
+      "first_seen": "2026-12-19T18:36:32+04:00",
+      "last_seen": "2026-12-19T18:36:32+04:00",
+      "decisions": {
+        "qa": {
+          "result": "rejected",
+          "requirements_hash": "359b954218497a012e0812654aa1b36ee72d177a"
         }
       }
     }
