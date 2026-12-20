@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T18:36:32+04:00",
+  "updated_at": "2026-12-20T18:04:50+04:00",
   "requirements_hash": {
     "dev": "2dd86e397316856944b3e645e7ee38ffd8fde48c",
     "qa": "359b954218497a012e0812654aa1b36ee72d177a"
@@ -3863,6 +3863,210 @@
         "qa": {
           "result": "rejected",
           "requirements_hash": "359b954218497a012e0812654aa1b36ee72d177a"
+        }
+      }
+    },
+    "ec0b00a32fef103d210ee0616fb9666a9b4d5bea": {
+      "url": "https://hirify.me/jobs/1646919-senior-php-developer",
+      "fingerprint": "a9f4f2214e968363719c032fa20bca3371098ee7",
+      "first_seen": "2026-12-20T18:04:50+04:00",
+      "last_seen": "2026-12-20T18:04:50+04:00",
+      "decisions": {
+        "dev": {
+          "result": "matched",
+          "job_id": "ec0b00a32fef103d210ee0616fb9666a9b4d5bea"
+        }
+      }
+    },
+    "8ba6d19dc9ecc83728853cba451f7e62792d38d4": {
+      "url": "https://hirehi.ru/development/php-developer-in-igaming-409713",
+      "fingerprint": "327a2dab6b1e77dd59d9055286de3c2ed1dfc63d",
+      "first_seen": "2026-12-20T18:04:50+04:00",
+      "last_seen": "2026-12-20T18:04:50+04:00",
+      "decisions": {
+        "dev": {
+          "result": "rejected",
+          "requirements_hash": "2dd86e397316856944b3e645e7ee38ffd8fde48c"
+        }
+      }
+    },
+    "da6bf540a35da62573d1231a96f075d37acf5d12": {
+      "url": "https://remotive.com/remote-jobs/software-development/senior-react-full-stack-developer-2091138",
+      "fingerprint": "e7b56079bb36303f27e951b1dab48cf4fbc6126f",
+      "first_seen": "2026-12-20T18:04:50+04:00",
+      "last_seen": "2026-12-20T18:04:50+04:00",
+      "decisions": {
+        "dev": {
+          "result": "rejected",
+          "requirements_hash": "2dd86e397316856944b3e645e7ee38ffd8fde48c"
+        }
+      }
+    },
+    "0f920d079dfb6dd3c3454b717ff23621dc270e9c": {
+      "url": "https://hirify.me/jobs/1643686-test-engineer-playwright-automation",
+      "fingerprint": "979b0b29c9680c86c5e8f8e467b0888adfddd880",
+      "first_seen": "2026-12-20T18:04:50+04:00",
+      "last_seen": "2026-12-20T18:04:50+04:00",
+      "decisions": {
+        "qa": {
+          "result": "matched",
+          "job_id": "0f920d079dfb6dd3c3454b717ff23621dc270e9c"
+        }
+      }
+    },
+    "2b445e1ec79342bd8fee082de034909a1015fdd4": {
+      "url": "https://hirify.me/jobs/1629383-senior-qa-engineer-typescript",
+      "fingerprint": "540c19abedd94afffbd2d0432e9c08bc6e1109ec",
+      "first_seen": "2026-12-20T18:04:50+04:00",
+      "last_seen": "2026-12-20T18:04:50+04:00",
+      "decisions": {
+        "qa": {
+          "result": "matched",
+          "job_id": "2b445e1ec79342bd8fee082de034909a1015fdd4"
+        }
+      }
+    },
+    "2f0b432bc91f60fc44b191b76a7e8347b911d5d3": {
+      "url": "https://djinni.co/jobs/862812-senior-qa-engineer-id105571",
+      "fingerprint": "67ec919226b485e65c4ea89fa20ba0237497296e",
+      "first_seen": "2026-12-20T18:04:50+04:00",
+      "last_seen": "2026-12-20T18:04:50+04:00",
+      "decisions": {
+        "qa": {
+          "result": "matched",
+          "job_id": "2f0b432bc91f60fc44b191b76a7e8347b911d5d3"
+        }
+      }
+    },
+    "e1939f797cfeed2e09723d50edaf46ee7ad1b98b": {
+      "url": "https://djinni.co/jobs/862775-senior-qa-automation-engineer",
+      "fingerprint": "e15c81c628c5c64bb1e448074709555da7f4f50c",
+      "first_seen": "2026-12-20T18:04:50+04:00",
+      "last_seen": "2026-12-20T18:04:50+04:00",
+      "decisions": {
+        "qa": {
+          "result": "matched",
+          "job_id": "e1939f797cfeed2e09723d50edaf46ee7ad1b98b"
+        }
+      }
+    },
+    "1d2925913e3c66839098861381d928fc3cdc08e6": {
+      "url": "https://djinni.co/jobs/862624-senior-automation-qa-java-irc309968",
+      "fingerprint": "5d4f8f800ec66a0d815897d4470c2acd2b6e3d0e",
+      "first_seen": "2026-12-20T18:04:50+04:00",
+      "last_seen": "2026-12-20T18:04:50+04:00",
+      "decisions": {
+        "qa": {
+          "result": "rejected",
+          "requirements_hash": "359b954218497a012e0812654aa1b36ee72d177a"
+        }
+      }
+    },
+    "b14029983a62b4432030c2d07958c7edc6d3374c": {
+      "url": "https://djinni.co/jobs/862837-qa-automation-engineer-ai-assisted-testing",
+      "fingerprint": "32c787b2b1ac6c79c81afe2e0a2818d5c4120a10",
+      "first_seen": "2026-12-20T18:04:50+04:00",
+      "last_seen": "2026-12-20T18:04:50+04:00",
+      "decisions": {
+        "qa": {
+          "result": "rejected",
+          "requirements_hash": "359b954218497a012e0812654aa1b36ee72d177a"
+        }
+      }
+    },
+    "263f07023df2af87343a6464f9bef8a5b8402f59": {
+      "url": "https://djinni.co/jobs/862427-ai-native-qa-engineer-fintech-infrustructure",
+      "fingerprint": "0639adcfaea83465f94ff2e2638217a5d22a50db",
+      "first_seen": "2026-12-20T18:04:50+04:00",
+      "last_seen": "2026-12-20T18:04:50+04:00",
+      "decisions": {
+        "qa": {
+          "result": "rejected",
+          "requirements_hash": "359b954218497a012e0812654aa1b36ee72d177a"
+        }
+      }
+    },
+    "b965fba87a45610fc3f7fc3aedca860c9530d2a7": {
+      "url": "https://djinni.co/jobs/862304-middle-qa-engineer",
+      "fingerprint": "20f46dc9f00c7cb68211f5235d188a5d4e2302f9",
+      "first_seen": "2026-12-20T18:04:50+04:00",
+      "last_seen": "2026-12-20T18:04:50+04:00",
+      "decisions": {
+        "qa": {
+          "result": "rejected",
+          "requirements_hash": "359b954218497a012e0812654aa1b36ee72d177a"
+        }
+      }
+    },
+    "9f48fafd928d682d5504d622f167d12bfbfe2b4c": {
+      "url": "https://hirify.me/jobs/1639293-middle-qa-engineer-fintech",
+      "fingerprint": "54631c6bddf64f9bf28cc122ecd1d0b3cfaf316b",
+      "first_seen": "2026-12-20T18:04:50+04:00",
+      "last_seen": "2026-12-20T18:04:50+04:00",
+      "decisions": {
+        "qa": {
+          "result": "rejected",
+          "requirements_hash": "359b954218497a012e0812654aa1b36ee72d177a"
+        }
+      }
+    },
+    "fac99d12d1467074746a58643c6760441df616cb": {
+      "url": "https://hirify.me/jobs/1633655-middle-qa-auto-manual-ai",
+      "fingerprint": "dbb47da6c7ebeb4c5f1240de5646612458b41a26",
+      "first_seen": "2026-12-20T18:04:50+04:00",
+      "last_seen": "2026-12-20T18:04:50+04:00",
+      "decisions": {
+        "qa": {
+          "result": "rejected",
+          "requirements_hash": "359b954218497a012e0812654aa1b36ee72d177a"
+        }
+      }
+    },
+    "bc71850748d452b3be6396e7cca22e2a648bd520": {
+      "url": "https://djinni.co/jobs/862308-senior-php-developer",
+      "fingerprint": "9cbf88e2012bfc826594ad088b032bcdb51dd0e2",
+      "first_seen": "2026-12-20T18:04:50+04:00",
+      "last_seen": "2026-12-20T18:04:50+04:00",
+      "decisions": {
+        "dev": {
+          "result": "rejected",
+          "requirements_hash": "2dd86e397316856944b3e645e7ee38ffd8fde48c"
+        }
+      }
+    },
+    "08aa6a37dc81d3e5ac63a259655936ac7691d543": {
+      "url": "https://djinni.co/jobs/858874-senior-fullstack-engineer-ai-native-php-symfo",
+      "fingerprint": "f79381e26ed5ea1cd328338d9953e05fdf44eadf",
+      "first_seen": "2026-12-20T18:04:50+04:00",
+      "last_seen": "2026-12-20T18:04:50+04:00",
+      "decisions": {
+        "dev": {
+          "result": "rejected",
+          "requirements_hash": "2dd86e397316856944b3e645e7ee38ffd8fde48c"
+        }
+      }
+    },
+    "33bfdd0ca72a375730ed65c3041324dbae680704": {
+      "url": "https://djinni.co/jobs/861294-senior-full-stack-developer-php-vue-js",
+      "fingerprint": "1a0071d0891122a7fab5e67dc1529dfcc5436ecd",
+      "first_seen": "2026-12-20T18:04:50+04:00",
+      "last_seen": "2026-12-20T18:04:50+04:00",
+      "decisions": {
+        "dev": {
+          "result": "rejected",
+          "requirements_hash": "2dd86e397316856944b3e645e7ee38ffd8fde48c"
+        }
+      }
+    },
+    "3738099347dfcb46d28f4da4f7f0b04ba6d112cf": {
+      "url": "https://linkedin.com/jobs/view/4503992977",
+      "fingerprint": "36b67fba9ccc9e2aad151f1a38d984e897e1aeba",
+      "first_seen": "2026-12-20T18:04:50+04:00",
+      "last_seen": "2026-12-20T18:04:50+04:00",
+      "decisions": {
+        "dev": {
+          "result": "rejected",
+          "requirements_hash": "2dd86e397316856944b3e645e7ee38ffd8fde48c"
         }
       }
     }

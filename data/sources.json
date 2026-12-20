@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-19T18:36:32+04:00",
+  "checked_at": "2026-12-20T18:04:50+04:00",
   "sources": [
     {
       "name": "Armtechblog",
@@ -57,8 +57,8 @@
       "final_url": null,
       "skipped": null,
       "method": "page links",
-      "posts_found": 1,
-      "last_browsed_at": null,
+      "posts_found": 0,
+      "last_browsed_at": "2026-12-20T18:04:50+04:00",
       "matched_jobs": 0
     },
     {
@@ -105,7 +105,7 @@
       "final_url": null,
       "skipped": null,
       "method": "page links",
-      "posts_found": 2,
+      "posts_found": 1,
       "last_browsed_at": null,
       "matched_jobs": 0
     },
@@ -141,7 +141,7 @@
       "final_url": null,
       "skipped": null,
       "method": "page links",
-      "posts_found": 2,
+      "posts_found": 1,
       "last_browsed_at": null,
       "matched_jobs": 0
     },
@@ -189,7 +189,7 @@
       "final_url": null,
       "skipped": null,
       "method": "page links",
-      "posts_found": 50,
+      "posts_found": 48,
       "last_browsed_at": null,
       "matched_jobs": 0
     },
@@ -237,7 +237,7 @@
       "final_url": null,
       "skipped": null,
       "method": "page links",
-      "posts_found": 5,
+      "posts_found": 8,
       "last_browsed_at": null,
       "matched_jobs": 0
     },
@@ -345,7 +345,7 @@
       "final_url": null,
       "skipped": null,
       "method": "page links",
-      "posts_found": 0,
+      "posts_found": 1,
       "last_browsed_at": "2026-12-16T20:34:34+04:00",
       "matched_jobs": 0
     },
@@ -356,8 +356,8 @@
       "http_status": 200,
       "final_url": null,
       "skipped": null,
-      "method": "greenhouse:hsogroupbv",
-      "posts_found": 158,
+      "method": "greenhouse:cloudbedsthirdpartyboard",
+      "posts_found": 117,
       "last_browsed_at": null,
       "matched_jobs": 0
     },
@@ -658,7 +658,7 @@
       "skipped": null,
       "method": null,
       "posts_found": 0,
-      "last_browsed_at": null,
+      "last_browsed_at": "2026-12-20T18:04:50+04:00",
       "matched_jobs": 0
     },
     {
@@ -705,7 +705,7 @@
       "final_url": null,
       "skipped": null,
       "method": "greenhouse:purestorage",
-      "posts_found": 469,
+      "posts_found": 468,
       "last_browsed_at": null,
       "matched_jobs": 0
     },
@@ -802,7 +802,7 @@
       "skipped": null,
       "method": "page links",
       "posts_found": 0,
-      "last_browsed_at": null,
+      "last_browsed_at": "2026-12-20T18:04:50+04:00",
       "matched_jobs": 0
     },
     {
@@ -814,7 +814,7 @@
       "skipped": null,
       "method": "page links",
       "posts_found": 0,
-      "last_browsed_at": null,
+      "last_browsed_at": "2026-12-20T18:04:50+04:00",
       "matched_jobs": 0
     },
     {
@@ -825,7 +825,7 @@
       "final_url": null,
       "skipped": null,
       "method": "ashby:Crusoe",
-      "posts_found": 246,
+      "posts_found": 245,
       "last_browsed_at": null,
       "matched_jobs": 0
     },
@@ -897,7 +897,7 @@
       "final_url": null,
       "skipped": null,
       "method": "ashby:cerebras",
-      "posts_found": 107,
+      "posts_found": 109,
       "last_browsed_at": null,
       "matched_jobs": 0
     },
@@ -1089,7 +1089,7 @@
       "final_url": null,
       "skipped": null,
       "method": "page links",
-      "posts_found": 47,
+      "posts_found": 46,
       "last_browsed_at": null,
       "matched_jobs": 11
     },
@@ -1100,8 +1100,8 @@
       "http_status": 200,
       "final_url": null,
       "skipped": null,
-      "method": "lever:protective",
-      "posts_found": 46,
+      "method": "page links",
+      "posts_found": 37,
       "last_browsed_at": null,
       "matched_jobs": 1
     },
@@ -1192,12 +1192,12 @@
     {
       "name": "Remote Backend Jobs PHP",
       "url": "https://www.remotebackendjobs.com/remote-php-jobs/worldwide",
-      "status": "error",
-      "http_status": null,
+      "status": "ok",
+      "http_status": 200,
       "final_url": null,
       "skipped": null,
-      "method": null,
-      "posts_found": 0,
+      "method": "page links",
+      "posts_found": 40,
       "last_browsed_at": null,
       "matched_jobs": 0
     },
@@ -1281,7 +1281,7 @@
       "final_url": null,
       "skipped": null,
       "method": "page links",
-      "posts_found": 39,
+      "posts_found": 38,
       "last_browsed_at": null,
       "matched_jobs": 0
     },
@@ -1773,7 +1773,7 @@
       "final_url": null,
       "skipped": null,
       "method": "page links",
-      "posts_found": 1,
+      "posts_found": 0,
       "last_browsed_at": null,
       "matched_jobs": 0
     },
@@ -1941,9 +1941,9 @@
       "final_url": null,
       "skipped": null,
       "method": "page links",
-      "posts_found": 5,
+      "posts_found": 6,
       "last_browsed_at": null,
-      "matched_jobs": 2
+      "matched_jobs": 3
     },
     {
       "name": "SiGMA World",
@@ -2025,7 +2025,7 @@
       "final_url": null,
       "skipped": null,
       "method": "page links",
-      "posts_found": 4,
+      "posts_found": 6,
       "last_browsed_at": null,
       "matched_jobs": 3
     },
@@ -2301,7 +2301,7 @@
       "final_url": null,
       "skipped": null,
       "method": "page links",
-      "posts_found": 52,
+      "posts_found": 51,
       "last_browsed_at": null,
       "matched_jobs": 1
     },
@@ -2324,8 +2324,8 @@
       "http_status": 200,
       "final_url": null,
       "skipped": null,
-      "method": "greenhouse:deepintent",
-      "posts_found": 36,
+      "method": "greenhouse:bybit",
+      "posts_found": 170,
       "last_browsed_at": null,
       "matched_jobs": 0
     },
@@ -2352,6 +2352,18 @@
       "posts_found": 1,
       "last_browsed_at": null,
       "matched_jobs": 1
+    },
+    {
+      "name": "GeekJob PHP",
+      "url": "https://geekjob.ru/vacancies?qs=php",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": null,
+      "skipped": null,
+      "method": "page links",
+      "posts_found": 0,
+      "last_browsed_at": null,
+      "matched_jobs": 0
     }
   ]
 }
