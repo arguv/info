@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T18:04:50+04:00",
+  "updated_at": "2026-12-22T18:04:54+04:00",
   "requirements_hash": {
     "dev": "2dd86e397316856944b3e645e7ee38ffd8fde48c",
     "qa": "359b954218497a012e0812654aa1b36ee72d177a"
@@ -4067,6 +4067,594 @@
         "dev": {
           "result": "rejected",
           "requirements_hash": "2dd86e397316856944b3e645e7ee38ffd8fde48c"
+        }
+      }
+    },
+    "30a1b9e461d8bac12d0918054f1bfd2edb678401": {
+      "url": "https://boards.greenhouse.io/thequalitygroupgmbh2/jobs/5036921101",
+      "fingerprint": "a313a2f31675f9a130ce0801b915d61c9bc80359",
+      "first_seen": "2026-12-22T18:04:54+04:00",
+      "last_seen": "2026-12-22T18:04:54+04:00",
+      "decisions": {
+        "dev": {
+          "result": "rejected",
+          "requirements_hash": "2dd86e397316856944b3e645e7ee38ffd8fde48c"
+        }
+      }
+    },
+    "0e401595acafaf04e58e3f9d1723ba2b2b932257": {
+      "url": "https://jobs.lever.co/jobgether/42f2b6bd-bc26-4038-8e13-a1e9d797ebd2",
+      "fingerprint": "8efc5dc508f5a5169e263cdb60acefc12a692359",
+      "first_seen": "2026-12-22T18:04:54+04:00",
+      "last_seen": "2026-12-22T18:04:54+04:00",
+      "decisions": {
+        "qa": {
+          "result": "rejected",
+          "requirements_hash": "359b954218497a012e0812654aa1b36ee72d177a"
+        }
+      }
+    },
+    "41f4dc87a4d0e9983f39814afe46c380c555c1e4": {
+      "url": "https://jobs.lever.co/jobgether/609096b6-cebe-4729-ab36-06f85c47fa23",
+      "fingerprint": "aecc6a22cd4b677c04cf73227adafc7eed616762",
+      "first_seen": "2026-12-22T18:04:54+04:00",
+      "last_seen": "2026-12-22T18:04:54+04:00",
+      "decisions": {
+        "dev": {
+          "result": "rejected",
+          "requirements_hash": "2dd86e397316856944b3e645e7ee38ffd8fde48c"
+        }
+      }
+    },
+    "941c103bac79d8bace0f5eb226a17f40883b6f88": {
+      "url": "https://jobs.lever.co/jobgether/9c2be2d6-0abf-44d2-aad2-eee9eca072c1",
+      "fingerprint": "8898e4f4c5cb44ca318421b146eeff0b85967914",
+      "first_seen": "2026-12-22T18:04:54+04:00",
+      "last_seen": "2026-12-22T18:04:54+04:00",
+      "decisions": {
+        "dev": {
+          "result": "rejected",
+          "requirements_hash": "2dd86e397316856944b3e645e7ee38ffd8fde48c"
+        }
+      }
+    },
+    "4fad8e33b9d7f2c7dc38307c3a0796d78afff977": {
+      "url": "https://apply.workable.com/j/D989B04E83",
+      "fingerprint": "7ae630b4d2c6daaaa8d1d012df92c29d9f3f9802",
+      "first_seen": "2026-12-22T18:04:54+04:00",
+      "last_seen": "2026-12-22T18:04:54+04:00",
+      "decisions": {
+        "qa": {
+          "result": "rejected",
+          "requirements_hash": "359b954218497a012e0812654aa1b36ee72d177a"
+        }
+      }
+    },
+    "8b2d30c5c8881dc81f309cd09e62576c20e387ba": {
+      "url": "https://apply.workable.com/j/08536B6CE6",
+      "fingerprint": "aee9fb948697a168a63d45f1186367a02bbad213",
+      "first_seen": "2026-12-22T18:04:54+04:00",
+      "last_seen": "2026-12-22T18:04:54+04:00",
+      "decisions": {
+        "qa": {
+          "result": "rejected",
+          "requirements_hash": "359b954218497a012e0812654aa1b36ee72d177a"
+        }
+      }
+    },
+    "cc7c7cf8975f996b2fcd8f252d7225d4209e5bc5": {
+      "url": "https://apply.workable.com/j/A2C246DA26",
+      "fingerprint": "aee9fb948697a168a63d45f1186367a02bbad213",
+      "first_seen": "2026-12-22T18:04:54+04:00",
+      "last_seen": "2026-12-22T18:04:54+04:00",
+      "decisions": {
+        "qa": {
+          "result": "rejected",
+          "requirements_hash": "359b954218497a012e0812654aa1b36ee72d177a"
+        }
+      }
+    },
+    "51c2d4608b002000cf81a9df1bc6e5737fbef8e2": {
+      "url": "https://apply.workable.com/j/177F594538",
+      "fingerprint": "aee9fb948697a168a63d45f1186367a02bbad213",
+      "first_seen": "2026-12-22T18:04:54+04:00",
+      "last_seen": "2026-12-22T18:04:54+04:00",
+      "decisions": {
+        "qa": {
+          "result": "rejected",
+          "requirements_hash": "359b954218497a012e0812654aa1b36ee72d177a"
+        }
+      }
+    },
+    "d6e4f3bbeb80893ba0ba34919782ea911466e83d": {
+      "url": "https://apply.workable.com/j/B9B2168D78",
+      "fingerprint": "aee9fb948697a168a63d45f1186367a02bbad213",
+      "first_seen": "2026-12-22T18:04:54+04:00",
+      "last_seen": "2026-12-22T18:04:54+04:00",
+      "decisions": {
+        "qa": {
+          "result": "rejected",
+          "requirements_hash": "359b954218497a012e0812654aa1b36ee72d177a"
+        }
+      }
+    },
+    "72a248f907d1f38b0908f31aa0f94a1523ac3f2b": {
+      "url": "https://apply.workable.com/j/EA1CAC08C8",
+      "fingerprint": "aee9fb948697a168a63d45f1186367a02bbad213",
+      "first_seen": "2026-12-22T18:04:54+04:00",
+      "last_seen": "2026-12-22T18:04:54+04:00",
+      "decisions": {
+        "qa": {
+          "result": "rejected",
+          "requirements_hash": "359b954218497a012e0812654aa1b36ee72d177a"
+        }
+      }
+    },
+    "6fdcc1ab8ab142cf3bb18a13964d0888512f2837": {
+      "url": "https://apply.workable.com/j/FAB5148213",
+      "fingerprint": "aee9fb948697a168a63d45f1186367a02bbad213",
+      "first_seen": "2026-12-22T18:04:54+04:00",
+      "last_seen": "2026-12-22T18:04:54+04:00",
+      "decisions": {
+        "qa": {
+          "result": "rejected",
+          "requirements_hash": "359b954218497a012e0812654aa1b36ee72d177a"
+        }
+      }
+    },
+    "ad8a47e69718d82a29c268e023680b5854655a6c": {
+      "url": "https://apply.workable.com/j/5D97CFB276",
+      "fingerprint": "aee9fb948697a168a63d45f1186367a02bbad213",
+      "first_seen": "2026-12-22T18:04:54+04:00",
+      "last_seen": "2026-12-22T18:04:54+04:00",
+      "decisions": {
+        "qa": {
+          "result": "rejected",
+          "requirements_hash": "359b954218497a012e0812654aa1b36ee72d177a"
+        }
+      }
+    },
+    "4722c943240eadd0ff3fee3e0c5c9dc9a38911c1": {
+      "url": "https://apply.workable.com/j/B606B3A632",
+      "fingerprint": "aee9fb948697a168a63d45f1186367a02bbad213",
+      "first_seen": "2026-12-22T18:04:54+04:00",
+      "last_seen": "2026-12-22T18:04:54+04:00",
+      "decisions": {
+        "qa": {
+          "result": "rejected",
+          "requirements_hash": "359b954218497a012e0812654aa1b36ee72d177a"
+        }
+      }
+    },
+    "5ae6d03d3453cd31869ffcfc2ca1c502e1c20cfb": {
+      "url": "https://apply.workable.com/j/CC7BF1C3B2",
+      "fingerprint": "aee9fb948697a168a63d45f1186367a02bbad213",
+      "first_seen": "2026-12-22T18:04:54+04:00",
+      "last_seen": "2026-12-22T18:04:54+04:00",
+      "decisions": {
+        "qa": {
+          "result": "rejected",
+          "requirements_hash": "359b954218497a012e0812654aa1b36ee72d177a"
+        }
+      }
+    },
+    "c448449df45293e3a299ad96ae9fefd7521f0214": {
+      "url": "https://apply.workable.com/j/BE378F4F62",
+      "fingerprint": "aee9fb948697a168a63d45f1186367a02bbad213",
+      "first_seen": "2026-12-22T18:04:54+04:00",
+      "last_seen": "2026-12-22T18:04:54+04:00",
+      "decisions": {
+        "qa": {
+          "result": "rejected",
+          "requirements_hash": "359b954218497a012e0812654aa1b36ee72d177a"
+        }
+      }
+    },
+    "68017d287a0422f979d2ceedafe1afa77daa9cde": {
+      "url": "https://apply.workable.com/j/FECA0D7CA0",
+      "fingerprint": "aee9fb948697a168a63d45f1186367a02bbad213",
+      "first_seen": "2026-12-22T18:04:54+04:00",
+      "last_seen": "2026-12-22T18:04:54+04:00",
+      "decisions": {
+        "qa": {
+          "result": "rejected",
+          "requirements_hash": "359b954218497a012e0812654aa1b36ee72d177a"
+        }
+      }
+    },
+    "9d5c13813ae2d0478c390e88325510e8bad7ddb4": {
+      "url": "https://apply.workable.com/j/EE6AF0C990",
+      "fingerprint": "aee9fb948697a168a63d45f1186367a02bbad213",
+      "first_seen": "2026-12-22T18:04:54+04:00",
+      "last_seen": "2026-12-22T18:04:54+04:00",
+      "decisions": {
+        "qa": {
+          "result": "rejected",
+          "requirements_hash": "359b954218497a012e0812654aa1b36ee72d177a"
+        }
+      }
+    },
+    "00ae5e45ca1483c2b5f68d6a21a48f5cd1ef1429": {
+      "url": "https://apply.workable.com/j/249FB87874",
+      "fingerprint": "aee9fb948697a168a63d45f1186367a02bbad213",
+      "first_seen": "2026-12-22T18:04:54+04:00",
+      "last_seen": "2026-12-22T18:04:54+04:00",
+      "decisions": {
+        "qa": {
+          "result": "rejected",
+          "requirements_hash": "359b954218497a012e0812654aa1b36ee72d177a"
+        }
+      }
+    },
+    "cc75b94d451833a54df65af902087619b4df4bf9": {
+      "url": "https://apply.workable.com/j/C511956F89",
+      "fingerprint": "aee9fb948697a168a63d45f1186367a02bbad213",
+      "first_seen": "2026-12-22T18:04:54+04:00",
+      "last_seen": "2026-12-22T18:04:54+04:00",
+      "decisions": {
+        "qa": {
+          "result": "rejected",
+          "requirements_hash": "359b954218497a012e0812654aa1b36ee72d177a"
+        }
+      }
+    },
+    "6873778f6c57d1debbe0783ca99746e1b6227df4": {
+      "url": "https://apply.workable.com/j/58ECA79025",
+      "fingerprint": "aee9fb948697a168a63d45f1186367a02bbad213",
+      "first_seen": "2026-12-22T18:04:54+04:00",
+      "last_seen": "2026-12-22T18:04:54+04:00",
+      "decisions": {
+        "qa": {
+          "result": "rejected",
+          "requirements_hash": "359b954218497a012e0812654aa1b36ee72d177a"
+        }
+      }
+    },
+    "9ffe0f74bcdb4fdde70f030667e06ad2d160060e": {
+      "url": "https://apply.workable.com/j/FC92723263",
+      "fingerprint": "aee9fb948697a168a63d45f1186367a02bbad213",
+      "first_seen": "2026-12-22T18:04:54+04:00",
+      "last_seen": "2026-12-22T18:04:54+04:00",
+      "decisions": {
+        "qa": {
+          "result": "rejected",
+          "requirements_hash": "359b954218497a012e0812654aa1b36ee72d177a"
+        }
+      }
+    },
+    "721645e2ad93368107196c496ce32d55b4ce77cb": {
+      "url": "https://apply.workable.com/j/754565E443",
+      "fingerprint": "aee9fb948697a168a63d45f1186367a02bbad213",
+      "first_seen": "2026-12-22T18:04:54+04:00",
+      "last_seen": "2026-12-22T18:04:54+04:00",
+      "decisions": {
+        "qa": {
+          "result": "rejected",
+          "requirements_hash": "359b954218497a012e0812654aa1b36ee72d177a"
+        }
+      }
+    },
+    "df1daacea6b5c3415202e4915e827aa23bbf7860": {
+      "url": "https://apply.workable.com/j/7D6CA1329E",
+      "fingerprint": "aee9fb948697a168a63d45f1186367a02bbad213",
+      "first_seen": "2026-12-22T18:04:54+04:00",
+      "last_seen": "2026-12-22T18:04:54+04:00",
+      "decisions": {
+        "qa": {
+          "result": "rejected",
+          "requirements_hash": "359b954218497a012e0812654aa1b36ee72d177a"
+        }
+      }
+    },
+    "ed4c26aca642c791cbad973136621fd176b0fdd9": {
+      "url": "https://workfromanywhere.co/jobs/senior-software-engineer-quality-engineering-alpaca-16631",
+      "fingerprint": "1d4ddc0c3a2b2f283b2e932bc41be0f3ede1f0e4",
+      "first_seen": "2026-12-22T18:04:54+04:00",
+      "last_seen": "2026-12-22T18:04:54+04:00",
+      "decisions": {
+        "qa": {
+          "result": "rejected",
+          "requirements_hash": "359b954218497a012e0812654aa1b36ee72d177a"
+        }
+      }
+    },
+    "dc7dcdc0f5b08b4ef0e070b2d705aae1fce5aecd": {
+      "url": "https://hirehi.ru/development/60419-drupal-user-support-normal-419945",
+      "fingerprint": "eaf5acf7209c6c8f547ed2963be8b35b24697094",
+      "first_seen": "2026-12-22T18:04:54+04:00",
+      "last_seen": "2026-12-22T18:04:54+04:00",
+      "decisions": {
+        "dev": {
+          "result": "rejected",
+          "requirements_hash": "2dd86e397316856944b3e645e7ee38ffd8fde48c"
+        }
+      }
+    },
+    "a37d4ad00c8ab6fb0c9dc14614fa396f19475865": {
+      "url": "https://hirehi.ru/development/spryker-php-developer-in-e-commerce-414535",
+      "fingerprint": "c6b766d2a5ee72260b51512c4ba0bd1b5c19bb78",
+      "first_seen": "2026-12-22T18:04:54+04:00",
+      "last_seen": "2026-12-22T18:04:54+04:00",
+      "decisions": {
+        "dev": {
+          "result": "rejected",
+          "requirements_hash": "2dd86e397316856944b3e645e7ee38ffd8fde48c"
+        }
+      }
+    },
+    "0488c785f2aa107148a3855bf292fdad99b17a06": {
+      "url": "https://hirehi.ru/development/php-developer-fintech-413928",
+      "fingerprint": "21b6a9202bbceb7a44d06ff5b3e5b92d3bbb0a5d",
+      "first_seen": "2026-12-22T18:04:54+04:00",
+      "last_seen": "2026-12-22T18:04:54+04:00",
+      "decisions": {
+        "dev": {
+          "result": "rejected",
+          "requirements_hash": "2dd86e397316856944b3e645e7ee38ffd8fde48c"
+        }
+      }
+    },
+    "bc13be801d69a985138de1fa3b4d3246b0213f70": {
+      "url": "https://wellfound.com/role/r/quality-assurance",
+      "fingerprint": "1217b853a7ac0a20fafe33f885f7132be83618b9",
+      "first_seen": "2026-12-22T18:04:54+04:00",
+      "last_seen": "2026-12-22T18:04:54+04:00",
+      "decisions": {
+        "qa": {
+          "result": "rejected",
+          "requirements_hash": "359b954218497a012e0812654aa1b36ee72d177a"
+        }
+      }
+    },
+    "cef69fd909350235480f2be04f2324f98234ad4b": {
+      "url": "https://arc.dev/remote-jobs/test-driven-development",
+      "fingerprint": "8ae9c33f60cc0ebd12ef0f1c160bea70f8f28f6a",
+      "first_seen": "2026-12-22T18:04:54+04:00",
+      "last_seen": "2026-12-22T18:04:54+04:00",
+      "decisions": {
+        "qa": {
+          "result": "rejected",
+          "requirements_hash": "359b954218497a012e0812654aa1b36ee72d177a"
+        }
+      }
+    },
+    "a9e523dcfd3f7a9e3784454164101b5c83058459": {
+      "url": "https://arc.dev/remote-jobs/j/novara-qa-automation-engineer-q8dqkgbf3n",
+      "fingerprint": "18ddf7479251862b41b02bf370e34d1169e4ee0d",
+      "first_seen": "2026-12-22T18:04:54+04:00",
+      "last_seen": "2026-12-22T18:04:54+04:00",
+      "decisions": {
+        "qa": {
+          "result": "rejected",
+          "requirements_hash": "359b954218497a012e0812654aa1b36ee72d177a"
+        }
+      }
+    },
+    "e4f3bff527f01671d5d257074b40c32004853e19": {
+      "url": "https://arc.dev/remote-jobs/test-automation",
+      "fingerprint": "9c126389101f6e2e118a3668cea0bcd9c159ef1a",
+      "first_seen": "2026-12-22T18:04:54+04:00",
+      "last_seen": "2026-12-22T18:04:54+04:00",
+      "decisions": {
+        "qa": {
+          "result": "rejected",
+          "requirements_hash": "359b954218497a012e0812654aa1b36ee72d177a"
+        }
+      }
+    },
+    "fe6034f36c1092782f3a5a64dec1c2d0a5006fe1": {
+      "url": "https://dailyremote.com/remote-job/qa-automation-tester-6095988",
+      "fingerprint": "9eb36efb55ce7b38a9c580812f940ee4fdffdf23",
+      "first_seen": "2026-12-22T18:04:54+04:00",
+      "last_seen": "2026-12-22T18:04:54+04:00",
+      "decisions": {
+        "qa": {
+          "result": "rejected",
+          "requirements_hash": "359b954218497a012e0812654aa1b36ee72d177a"
+        }
+      }
+    },
+    "9e2359f954ab9a6487ecb3dba95c14432331f62e": {
+      "url": "https://remote.co/job-details/senior-software-engineer-test-bd54b2b9-4251-438c-bfb7-c573707fee09",
+      "fingerprint": "b0fb4f9d7a1f51374a512850a4e9ccfa6aac87ee",
+      "first_seen": "2026-12-22T18:04:54+04:00",
+      "last_seen": "2026-12-22T18:04:54+04:00",
+      "decisions": {
+        "qa": {
+          "result": "rejected",
+          "requirements_hash": "359b954218497a012e0812654aa1b36ee72d177a"
+        }
+      }
+    },
+    "f909546bb8d336d25d1997d91301f9160194bbcb": {
+      "url": "https://remote.co/job-details/senior-salesforce-quality-engineer-e9149ade-15ae-43c7-b5bd-fea305d3bbff",
+      "fingerprint": "b8771a18d3ef7ba554c0268e86d2caf3c708303d",
+      "first_seen": "2026-12-22T18:04:54+04:00",
+      "last_seen": "2026-12-22T18:04:54+04:00",
+      "decisions": {
+        "qa": {
+          "result": "rejected",
+          "requirements_hash": "359b954218497a012e0812654aa1b36ee72d177a"
+        }
+      }
+    },
+    "a57ae3ebe4799d32e17301542917c8b5873b40c6": {
+      "url": "https://remote.co/job-details/senior-ai-automation-engineer-ef4a1017-3f23-4281-b0a6-70aae296dd4b",
+      "fingerprint": "ce02fddc853aba66bb6b50e285191ef8e16cba85",
+      "first_seen": "2026-12-22T18:04:54+04:00",
+      "last_seen": "2026-12-22T18:04:54+04:00",
+      "decisions": {
+        "qa": {
+          "result": "rejected",
+          "requirements_hash": "359b954218497a012e0812654aa1b36ee72d177a"
+        }
+      }
+    },
+    "7e89ed3909f7afcd06c2787bb5c7fa542403cc47": {
+      "url": "https://jobspresso.co/job/qa-automation-engineer-oracle-erp-discord",
+      "fingerprint": "5877293b1ce709640272fb50a579fcab51f27240",
+      "first_seen": "2026-12-22T18:04:54+04:00",
+      "last_seen": "2026-12-22T18:04:54+04:00",
+      "decisions": {
+        "qa": {
+          "result": "rejected",
+          "requirements_hash": "359b954218497a012e0812654aa1b36ee72d177a"
+        }
+      }
+    },
+    "3b1c890b3f2bb94b38635788817ac96f062f76db": {
+      "url": "https://euremotejobs.com/job/msr-project-spanish-spain-quality-control",
+      "fingerprint": "2abc3df16e13f20ad257fcee61f9e7467310fc4e",
+      "first_seen": "2026-12-22T18:04:54+04:00",
+      "last_seen": "2026-12-22T18:04:54+04:00",
+      "decisions": {
+        "qa": {
+          "result": "rejected",
+          "requirements_hash": "359b954218497a012e0812654aa1b36ee72d177a"
+        }
+      }
+    },
+    "1f14c52b9813d6568182537fce0b51826235a883": {
+      "url": "https://euremotejobs.com/job/msr-project-french-france-quality-control",
+      "fingerprint": "b2151e23093efa1e8ff4c6c6835499554085c2f7",
+      "first_seen": "2026-12-22T18:04:54+04:00",
+      "last_seen": "2026-12-22T18:04:54+04:00",
+      "decisions": {
+        "qa": {
+          "result": "rejected",
+          "requirements_hash": "359b954218497a012e0812654aa1b36ee72d177a"
+        }
+      }
+    },
+    "6a5e5dd7cb4362c3d4c1e8cfd493d7cf2db7a02b": {
+      "url": "https://weworkremotely.com/remote-jobs/networktigers-inc-senior-php-developer-ai-assisted-part-time-contract",
+      "fingerprint": "8bf8f6194a01d94cf09d777fcf5dc8614078165a",
+      "first_seen": "2026-12-22T18:04:54+04:00",
+      "last_seen": "2026-12-22T18:04:54+04:00",
+      "decisions": {
+        "dev": {
+          "result": "matched",
+          "job_id": "6a5e5dd7cb4362c3d4c1e8cfd493d7cf2db7a02b"
+        }
+      }
+    },
+    "de16445b360f4480f5547e55bae07cc2aed9cfa5": {
+      "url": "https://jobs.ita.am/jobs/c65e8dae-3a67-518c-a464-f479918eb46a",
+      "fingerprint": "16dcf16f1b0216269bed05742f4463df25c1a6a5",
+      "first_seen": "2026-12-22T18:04:54+04:00",
+      "last_seen": "2026-12-22T18:04:54+04:00",
+      "decisions": {
+        "qa": {
+          "result": "matched",
+          "job_id": "b1da342e32fc442ab5d3483b9faca3be4e687b82"
+        }
+      }
+    },
+    "de5adf31011eb0a88091a06cbce8f78dc48c192d": {
+      "url": "https://workfromanywhere.co/jobs/qa-automation-engineer-planner-5d-172717",
+      "fingerprint": "d436b189e0feb237303338fd2fc0c7c0532a3602",
+      "first_seen": "2026-12-22T18:04:54+04:00",
+      "last_seen": "2026-12-22T18:04:54+04:00",
+      "decisions": {
+        "qa": {
+          "result": "matched",
+          "job_id": "de5adf31011eb0a88091a06cbce8f78dc48c192d"
+        }
+      }
+    },
+    "0e0b3db71ae658114c399ace1596e28f66b69f67": {
+      "url": "https://hirehi.ru/development/php-developer-for-mobile-banking-412311",
+      "fingerprint": "f6bf1b9e2f2b4f9e1761085d6c140ef59c4aa10d",
+      "first_seen": "2026-12-22T18:04:54+04:00",
+      "last_seen": "2026-12-22T18:04:54+04:00",
+      "decisions": {
+        "dev": {
+          "result": "matched",
+          "job_id": "0e0b3db71ae658114c399ace1596e28f66b69f67"
+        }
+      }
+    },
+    "d8bdfb5b3347e7b5c3e2f86bf0df0bbd74ac7253": {
+      "url": "https://linkedin.com/jobs/view/4504826393",
+      "fingerprint": "0b7d8d0a8ce7875176fe4c21159fffd03c847ac5",
+      "first_seen": "2026-12-22T18:04:54+04:00",
+      "last_seen": "2026-12-22T18:04:54+04:00",
+      "decisions": {
+        "dev": {
+          "result": "rejected",
+          "requirements_hash": "2dd86e397316856944b3e645e7ee38ffd8fde48c"
+        }
+      }
+    },
+    "362d451a2f112c2450573c5bc3aea63fd969ab38": {
+      "url": "https://linkedin.com/jobs/view/4502865685",
+      "fingerprint": "011717e0d51a78d03f0357b3131f817db0e62aa8",
+      "first_seen": "2026-12-22T18:04:54+04:00",
+      "last_seen": "2026-12-22T18:04:54+04:00",
+      "decisions": {
+        "dev": {
+          "result": "rejected",
+          "requirements_hash": "2dd86e397316856944b3e645e7ee38ffd8fde48c"
+        }
+      }
+    },
+    "b66a331872f8c5e8ab30b84929ba2e8b57925e77": {
+      "url": "https://linkedin.com/jobs/view/4497226634",
+      "fingerprint": "457d876ea14af057115a62fa7fbd3876d190f4e4",
+      "first_seen": "2026-12-22T18:04:54+04:00",
+      "last_seen": "2026-12-22T18:04:54+04:00",
+      "decisions": {
+        "dev": {
+          "result": "rejected",
+          "requirements_hash": "2dd86e397316856944b3e645e7ee38ffd8fde48c"
+        }
+      }
+    },
+    "8be2393acaa351a6d78b4667c4e592789ea860b4": {
+      "url": "https://linkedin.com/jobs/view/4505139721",
+      "fingerprint": "4eb74908f44238f28e581c6141cbcabe650d5dcd",
+      "first_seen": "2026-12-22T18:04:54+04:00",
+      "last_seen": "2026-12-22T18:04:54+04:00",
+      "decisions": {
+        "dev": {
+          "result": "rejected",
+          "requirements_hash": "2dd86e397316856944b3e645e7ee38ffd8fde48c"
+        }
+      }
+    },
+    "774f0bc63b09bf0ccdd8ef6b6dbfbff84b81add6": {
+      "url": "https://linkedin.com/jobs/view/4504576014",
+      "fingerprint": "6de49c6bf09971edf25196f2dc38817b14987058",
+      "first_seen": "2026-12-22T18:04:54+04:00",
+      "last_seen": "2026-12-22T18:04:54+04:00",
+      "decisions": {
+        "dev": {
+          "result": "rejected",
+          "requirements_hash": "2dd86e397316856944b3e645e7ee38ffd8fde48c"
+        }
+      }
+    },
+    "70067dd465774b10b6e06f858e4b1d46bcc05841": {
+      "url": "https://workfromanywhere.co/jobs/engineering-manager-amplemarket-19077",
+      "fingerprint": "ac28e086b14aa1bad6986f17cc551d8d8698bf67",
+      "first_seen": "2026-12-22T18:04:54+04:00",
+      "last_seen": "2026-12-22T18:04:54+04:00",
+      "decisions": {
+        "dev": {
+          "result": "rejected",
+          "requirements_hash": "2dd86e397316856944b3e645e7ee38ffd8fde48c"
+        }
+      }
+    },
+    "42be4c4c2a1adc8919c2ab14e10735d94147885c": {
+      "url": "https://himalayas.app/companies/commit/jobs/senior-aqa-engineer-api-automation-6117752201",
+      "fingerprint": "9f24337fe6645f95ea1dc0097c79a09f5f585c2a",
+      "first_seen": "2026-12-22T18:04:54+04:00",
+      "last_seen": "2026-12-22T18:04:54+04:00",
+      "decisions": {
+        "qa": {
+          "result": "rejected",
+          "requirements_hash": "359b954218497a012e0812654aa1b36ee72d177a"
         }
       }
     }
