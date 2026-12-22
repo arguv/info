@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-22T18:04:54+04:00",
+  "checked_at": "2026-12-22T23:53:31+04:00",
   "sources": [
     {
       "name": "Staff.am Categories",
@@ -20,8 +20,8 @@
       "http_status": 200,
       "final_url": null,
       "skipped": null,
-      "method": "page links",
-      "posts_found": 1,
+      "method": "ashby:toogeza",
+      "posts_found": 56,
       "last_browsed_at": null,
       "matched_jobs": 3
     },
@@ -220,11 +220,11 @@
     {
       "name": "RemoteHunter PHP",
       "url": "https://www.remotehunter.com/jobs?search=php&job_tag=remote",
-      "status": "ok",
-      "http_status": 200,
+      "status": "blocked",
+      "http_status": 403,
       "final_url": null,
       "skipped": null,
-      "method": "page links",
+      "method": null,
       "posts_found": 0,
       "last_browsed_at": "2026-12-22T18:04:54+04:00",
       "matched_jobs": 0
@@ -256,8 +256,8 @@
     {
       "name": "Remote Hunt DEV",
       "url": "https://weworkremotely.com/100-percent-remote-jobs?term=php",
-      "status": "ok",
-      "http_status": 200,
+      "status": "blocked",
+      "http_status": 403,
       "final_url": null,
       "skipped": null,
       "method": "feed:weworkremotely",
@@ -268,8 +268,8 @@
     {
       "name": "Remote Hunt QA",
       "url": "https://weworkremotely.com/100-percent-remote-jobs?term=qa",
-      "status": "ok",
-      "http_status": 200,
+      "status": "blocked",
+      "http_status": 403,
       "final_url": null,
       "skipped": null,
       "method": "feed:weworkremotely",
@@ -345,7 +345,7 @@
       "final_url": null,
       "skipped": null,
       "method": "page links",
-      "posts_found": 54,
+      "posts_found": 53,
       "last_browsed_at": null,
       "matched_jobs": 1
     },
@@ -356,8 +356,8 @@
       "http_status": 200,
       "final_url": null,
       "skipped": null,
-      "method": "greenhouse:thequalitygroupgmbh2",
-      "posts_found": 85,
+      "method": "greenhouse:thequalitygroupgmbh1",
+      "posts_found": 101,
       "last_browsed_at": null,
       "matched_jobs": 0
     },
@@ -383,13 +383,13 @@
       "method": "page links",
       "posts_found": 49,
       "last_browsed_at": null,
-      "matched_jobs": 11
+      "matched_jobs": 12
     },
     {
       "name": "We Work Remotely",
       "url": "https://weworkremotely.com/",
-      "status": "ok",
-      "http_status": 200,
+      "status": "blocked",
+      "http_status": 403,
       "final_url": null,
       "skipped": null,
       "method": "feed:weworkremotely",
@@ -429,7 +429,7 @@
       "final_url": null,
       "skipped": null,
       "method": "page links",
-      "posts_found": 12,
+      "posts_found": 13,
       "last_browsed_at": null,
       "matched_jobs": 0
     },
@@ -452,8 +452,8 @@
       "http_status": 200,
       "final_url": null,
       "skipped": null,
-      "method": "lever:jobgether",
-      "posts_found": 3527,
+      "method": "ashby:volta",
+      "posts_found": 62,
       "last_browsed_at": null,
       "matched_jobs": 1
     },
@@ -472,11 +472,11 @@
     {
       "name": "RemoteHunter Python",
       "url": "https://www.remotehunter.com/jobs?search=python&job_tag=remote",
-      "status": "ok",
-      "http_status": 200,
+      "status": "blocked",
+      "http_status": 403,
       "final_url": null,
       "skipped": null,
-      "method": "page links",
+      "method": null,
       "posts_found": 0,
       "last_browsed_at": "2026-12-22T18:04:54+04:00",
       "matched_jobs": 0
@@ -513,19 +513,19 @@
       "final_url": null,
       "skipped": null,
       "method": "page links",
-      "posts_found": 5,
+      "posts_found": 7,
       "last_browsed_at": null,
       "matched_jobs": 0
     },
     {
       "name": "Remote.co",
       "url": "https://remote.co/remote-jobs/search?joblocations=worldwide",
-      "status": "ok",
-      "http_status": 200,
+      "status": "blocked",
+      "http_status": 403,
       "final_url": null,
       "skipped": null,
-      "method": "page links",
-      "posts_found": 9,
+      "method": null,
+      "posts_found": 0,
       "last_browsed_at": null,
       "matched_jobs": 0
     },
@@ -549,7 +549,7 @@
       "final_url": null,
       "skipped": null,
       "method": "page links",
-      "posts_found": 5,
+      "posts_found": 6,
       "last_browsed_at": null,
       "matched_jobs": 0
     },
@@ -644,8 +644,8 @@
       "http_status": 200,
       "final_url": null,
       "skipped": null,
-      "method": "workable:toloka-ai",
-      "posts_found": 3951,
+      "method": "greenhouse:personalizedbeautydiscoveryincdbaipsy",
+      "posts_found": 10,
       "last_browsed_at": null,
       "matched_jobs": 0
     },
@@ -705,7 +705,7 @@
       "final_url": null,
       "skipped": null,
       "method": "ashby:igaminghunt",
-      "posts_found": 10,
+      "posts_found": 11,
       "last_browsed_at": null,
       "matched_jobs": 0
     },
@@ -717,7 +717,7 @@
       "final_url": null,
       "skipped": null,
       "method": "ashby:alan",
-      "posts_found": 119,
+      "posts_found": 117,
       "last_browsed_at": null,
       "matched_jobs": 0
     },
@@ -764,8 +764,8 @@
       "http_status": 200,
       "final_url": null,
       "skipped": null,
-      "method": "greenhouse:boosta",
-      "posts_found": 36,
+      "method": "greenhouse:extrahopnetworks",
+      "posts_found": 28,
       "last_browsed_at": null,
       "matched_jobs": 0
     },
@@ -904,11 +904,11 @@
     {
       "name": "Digitain",
       "url": "https://www.digitain.com/open-vacancies/",
-      "status": "ok",
-      "http_status": 200,
+      "status": "blocked",
+      "http_status": 429,
       "final_url": null,
       "skipped": null,
-      "method": "page links",
+      "method": null,
       "posts_found": 0,
       "last_browsed_at": null,
       "matched_jobs": 0
@@ -988,11 +988,11 @@
     {
       "name": "Naghashyan",
       "url": "https://naghashyan.com/careers",
-      "status": "ok",
-      "http_status": 200,
+      "status": "error",
+      "http_status": 523,
       "final_url": null,
       "skipped": null,
-      "method": "page links",
+      "method": null,
       "posts_found": 0,
       "last_browsed_at": null,
       "matched_jobs": 0
@@ -1269,7 +1269,7 @@
       "final_url": null,
       "skipped": null,
       "method": "lever:xsolla",
-      "posts_found": 180,
+      "posts_found": 181,
       "last_browsed_at": null,
       "matched_jobs": 0
     },
@@ -1324,11 +1324,11 @@
     {
       "name": "Redcore",
       "url": "https://redcore.group/career/?_sfm_location_arr=%C2%A0Cyprus-%2B-%C2%A0Georgia-%2B-Armenia-%2B-RC%20Remote",
-      "status": "ok",
-      "http_status": 200,
+      "status": "blocked",
+      "http_status": 403,
       "final_url": null,
       "skipped": null,
-      "method": "page links",
+      "method": null,
       "posts_found": 0,
       "last_browsed_at": null,
       "matched_jobs": 0
@@ -1492,12 +1492,12 @@
     {
       "name": "YozmaTech",
       "url": "https://yozmatech.com/careers/",
-      "status": "ok",
-      "http_status": 200,
+      "status": "blocked",
+      "http_status": 403,
       "final_url": null,
       "skipped": null,
-      "method": "page links",
-      "posts_found": 4,
+      "method": null,
+      "posts_found": 0,
       "last_browsed_at": null,
       "matched_jobs": 0
     },
@@ -1521,7 +1521,7 @@
       "final_url": null,
       "skipped": null,
       "method": "ashby:eneba",
-      "posts_found": 25,
+      "posts_found": 24,
       "last_browsed_at": null,
       "matched_jobs": 0
     },
@@ -1564,12 +1564,12 @@
     {
       "name": "Coalition Technologies",
       "url": "https://coalitiontechnologies.com/jobs",
-      "status": "ok",
-      "http_status": 200,
+      "status": "blocked",
+      "http_status": 403,
       "final_url": null,
       "skipped": null,
-      "method": "page links",
-      "posts_found": 2,
+      "method": null,
+      "posts_found": 0,
       "last_browsed_at": null,
       "matched_jobs": 0
     },
@@ -1653,7 +1653,7 @@
       "final_url": null,
       "skipped": null,
       "method": "workday",
-      "posts_found": 50,
+      "posts_found": 49,
       "last_browsed_at": null,
       "matched_jobs": 0
     },
@@ -1689,7 +1689,7 @@
       "final_url": null,
       "skipped": null,
       "method": "ashby:supabase",
-      "posts_found": 83,
+      "posts_found": 81,
       "last_browsed_at": null,
       "matched_jobs": 0
     },
@@ -1701,7 +1701,7 @@
       "final_url": null,
       "skipped": null,
       "method": "ashby:vultr",
-      "posts_found": 67,
+      "posts_found": 72,
       "last_browsed_at": null,
       "matched_jobs": 0
     },
@@ -1804,11 +1804,11 @@
     {
       "name": "Whatnot",
       "url": "https://whatnot.com/careers",
-      "status": "ok",
-      "http_status": 200,
+      "status": "blocked",
+      "http_status": 403,
       "final_url": null,
       "skipped": null,
-      "method": "page links",
+      "method": null,
       "posts_found": 0,
       "last_browsed_at": "2026-12-18T19:49:07+04:00",
       "matched_jobs": 0
@@ -1821,7 +1821,7 @@
       "final_url": null,
       "skipped": null,
       "method": "ashby:thumbtack",
-      "posts_found": 37,
+      "posts_found": 32,
       "last_browsed_at": null,
       "matched_jobs": 0
     },
@@ -1840,11 +1840,11 @@
     {
       "name": "Coinbase",
       "url": "https://coinbase.com/careers",
-      "status": "ok",
-      "http_status": 200,
+      "status": "blocked",
+      "http_status": 403,
       "final_url": null,
       "skipped": null,
-      "method": "page links",
+      "method": null,
       "posts_found": 0,
       "last_browsed_at": "2026-12-18T19:49:07+04:00",
       "matched_jobs": 0
@@ -1864,12 +1864,12 @@
     {
       "name": "Root",
       "url": "https://ats.rippling.com/joinroot/jobs",
-      "status": "ok",
-      "http_status": 200,
+      "status": "blocked",
+      "http_status": 403,
       "final_url": null,
       "skipped": null,
-      "method": "page links",
-      "posts_found": 3,
+      "method": null,
+      "posts_found": 0,
       "last_browsed_at": null,
       "matched_jobs": 0
     },
@@ -1905,7 +1905,7 @@
       "final_url": null,
       "skipped": null,
       "method": "greenhouse:lightningai",
-      "posts_found": 50,
+      "posts_found": 51,
       "last_browsed_at": null,
       "matched_jobs": 0
     },
@@ -1917,7 +1917,7 @@
       "final_url": null,
       "skipped": null,
       "method": "greenhouse:beyondtrust",
-      "posts_found": 32,
+      "posts_found": 31,
       "last_browsed_at": null,
       "matched_jobs": 0
     },
@@ -1941,7 +1941,7 @@
       "final_url": null,
       "skipped": null,
       "method": "greenhouse:purestorage",
-      "posts_found": 466,
+      "posts_found": 464,
       "last_browsed_at": null,
       "matched_jobs": 0
     },
@@ -1977,7 +1977,7 @@
       "final_url": null,
       "skipped": null,
       "method": "greenhouse:censys",
-      "posts_found": 19,
+      "posts_found": 20,
       "last_browsed_at": null,
       "matched_jobs": 0
     },
@@ -2049,7 +2049,7 @@
       "final_url": null,
       "skipped": null,
       "method": "ashby:Crusoe",
-      "posts_found": 237,
+      "posts_found": 235,
       "last_browsed_at": null,
       "matched_jobs": 0
     },
@@ -2073,7 +2073,7 @@
       "final_url": null,
       "skipped": null,
       "method": "ashby:runpod",
-      "posts_found": 17,
+      "posts_found": 16,
       "last_browsed_at": null,
       "matched_jobs": 0
     },

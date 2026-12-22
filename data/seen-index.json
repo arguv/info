@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T18:04:54+04:00",
+  "updated_at": "2026-12-22T23:53:31+04:00",
   "requirements_hash": {
     "dev": "2dd86e397316856944b3e645e7ee38ffd8fde48c",
     "qa": "359b954218497a012e0812654aa1b36ee72d177a"
@@ -4651,6 +4651,258 @@
       "fingerprint": "9f24337fe6645f95ea1dc0097c79a09f5f585c2a",
       "first_seen": "2026-12-22T18:04:54+04:00",
       "last_seen": "2026-12-22T18:04:54+04:00",
+      "decisions": {
+        "qa": {
+          "result": "rejected",
+          "requirements_hash": "359b954218497a012e0812654aa1b36ee72d177a"
+        }
+      }
+    },
+    "ffdf6fdb112f041551bc5e83569aa4140e7b92db": {
+      "url": "https://staff.am/jobs/software-development/senior-backend-developer-php-5",
+      "fingerprint": "d5c755d30d32c0ceec84e57f6d9f5349e94b420b",
+      "first_seen": "2026-12-22T23:53:31+04:00",
+      "last_seen": "2026-12-22T23:53:31+04:00",
+      "decisions": {
+        "dev": {
+          "result": "matched",
+          "job_id": "61527009b85ee1a4c3866811ac78fec90167339c"
+        }
+      }
+    },
+    "8e81e75cb0d15df2376c06a048c73b29445a0d2f": {
+      "url": "https://jobs.summitpartners.com/companies/revizto-2/jobs/97269591-senior-backend-developer",
+      "fingerprint": "9dc117a21a1af7f3abbd1c973685dc0eb403a2aa",
+      "first_seen": "2026-12-22T23:53:31+04:00",
+      "last_seen": "2026-12-22T23:53:31+04:00",
+      "decisions": {
+        "dev": {
+          "result": "matched",
+          "job_id": "8e81e75cb0d15df2376c06a048c73b29445a0d2f"
+        }
+      }
+    },
+    "2845f65f25e527ce19761bb6f273670fd281f046": {
+      "url": "https://wellfound.com/jobs/5286274-engineering-manager",
+      "fingerprint": "8741521f98eacfeec4dd4d9a0b17fac07e2582cd",
+      "first_seen": "2026-12-22T23:53:31+04:00",
+      "last_seen": "2026-12-22T23:53:31+04:00",
+      "decisions": {
+        "dev": {
+          "result": "matched",
+          "job_id": "2845f65f25e527ce19761bb6f273670fd281f046"
+        }
+      }
+    },
+    "7f21892377d9ae69a3b0e2fc660a6986c07d015e": {
+      "url": "https://alteg.io/en/info/careers/senior-full-stack-engineer-ai-assisted-development-remote",
+      "fingerprint": "7f8dc5dc266fc406a3dc154caf2e7d4a4fdfe87e",
+      "first_seen": "2026-12-22T23:53:31+04:00",
+      "last_seen": "2026-12-22T23:53:31+04:00",
+      "decisions": {
+        "dev": {
+          "result": "matched",
+          "job_id": "7f21892377d9ae69a3b0e2fc660a6986c07d015e"
+        }
+      }
+    },
+    "1903526c4be6e23abb0d999cb587cf2ee25c8471": {
+      "url": "https://linkedin.com/jobs/view/4439129949",
+      "fingerprint": "5c1f021a8415e07c16619f4fddd76446d79887f0",
+      "first_seen": "2026-12-22T23:53:31+04:00",
+      "last_seen": "2026-12-22T23:53:31+04:00",
+      "decisions": {
+        "dev": {
+          "result": "matched",
+          "job_id": "1903526c4be6e23abb0d999cb587cf2ee25c8471"
+        }
+      }
+    },
+    "994434f911e1580a69f234c51ff13263b561b6b6": {
+      "url": "https://hirehi.ru/development/symfony-developer-in-payment-systems-389405",
+      "fingerprint": "bdb30325d5ff6786f1c5d19e74c8578752f05420",
+      "first_seen": "2026-12-22T23:53:31+04:00",
+      "last_seen": "2026-12-22T23:53:31+04:00",
+      "decisions": {
+        "dev": {
+          "result": "matched",
+          "job_id": "994434f911e1580a69f234c51ff13263b561b6b6"
+        }
+      }
+    },
+    "e19335aff65d29d33d1146e5e9545b44df089606": {
+      "url": "https://jobs.lever.co/smart-working-solutions/674e8c63-aba6-48ac-9f8d-42d4398e91c0",
+      "fingerprint": "f71729cc7a01011f23943c9ec221ca4980c0420d",
+      "first_seen": "2026-12-22T23:53:31+04:00",
+      "last_seen": "2026-12-22T23:53:31+04:00",
+      "decisions": {
+        "dev": {
+          "result": "matched",
+          "job_id": "e19335aff65d29d33d1146e5e9545b44df089606"
+        }
+      }
+    },
+    "0d96a1b99a89285cc4b4c2b1d3ccf959a1529d4c": {
+      "url": "https://staff.am/jobs/software-development/php-laravel-developer-165",
+      "fingerprint": "961b3dfaf5e49207abde1de87be4037f721d0023",
+      "first_seen": "2026-12-22T23:53:31+04:00",
+      "last_seen": "2026-12-22T23:53:31+04:00",
+      "decisions": {
+        "dev": {
+          "result": "matched",
+          "job_id": "0d96a1b99a89285cc4b4c2b1d3ccf959a1529d4c"
+        }
+      }
+    },
+    "4c947780d2081ad999981a1adf4d3dff363aee88": {
+      "url": "https://staff.am/jobs/software-development/full-stack-developer-405",
+      "fingerprint": "ca404f9afeebf2c7a38f7210c9483e25215b93c3",
+      "first_seen": "2026-12-22T23:53:31+04:00",
+      "last_seen": "2026-12-22T23:53:31+04:00",
+      "decisions": {
+        "dev": {
+          "result": "matched",
+          "job_id": "4c947780d2081ad999981a1adf4d3dff363aee88"
+        }
+      }
+    },
+    "533eb3077285c54d792717784c91202d5fdca2f8": {
+      "url": "https://jobs.almazcapital.com/companies/gridgain/jobs/98714606-senior-qa-automation-engineer-sdet",
+      "fingerprint": "acaa4391c2d2a5b5aafbcd2d495159b99cfccfba",
+      "first_seen": "2026-12-22T23:53:31+04:00",
+      "last_seen": "2026-12-22T23:53:31+04:00",
+      "decisions": {
+        "qa": {
+          "result": "matched",
+          "job_id": "533eb3077285c54d792717784c91202d5fdca2f8"
+        }
+      }
+    },
+    "f66b1b87c1440167a973ec871a0c31d308bafa3e": {
+      "url": "https://careers.n-ix.com/jobs/4659796101-automation-qc-leader",
+      "fingerprint": "4fd5ea7f9981e211da30eba86764fa6096ae7898",
+      "first_seen": "2026-12-22T23:53:31+04:00",
+      "last_seen": "2026-12-22T23:53:31+04:00",
+      "decisions": {
+        "qa": {
+          "result": "matched",
+          "job_id": "f66b1b87c1440167a973ec871a0c31d308bafa3e"
+        }
+      }
+    },
+    "d03ae4da7c59c704a049a4e7b8b97d2e376ac11a": {
+      "url": "https://staff.am/jobs/quality-assurance/automation-qa-engineer-imagine-live-18",
+      "fingerprint": "937e75921c4b0c3b23912c84a159dd5b4b454a94",
+      "first_seen": "2026-12-22T23:53:31+04:00",
+      "last_seen": "2026-12-22T23:53:31+04:00",
+      "decisions": {
+        "qa": {
+          "result": "matched",
+          "job_id": "d03ae4da7c59c704a049a4e7b8b97d2e376ac11a"
+        }
+      }
+    },
+    "47b649b30ffae028b6ce038cc04b4d0c00603c02": {
+      "url": "https://staff.am/jobs/software-development/senior-automation-qa-engineer-132",
+      "fingerprint": "7fc2cab43128fdeceaaf78002ca5038f1b9a2885",
+      "first_seen": "2026-12-22T23:53:31+04:00",
+      "last_seen": "2026-12-22T23:53:31+04:00",
+      "decisions": {
+        "qa": {
+          "result": "matched",
+          "job_id": "47b649b30ffae028b6ce038cc04b4d0c00603c02"
+        }
+      }
+    },
+    "2d7f97768ff1ff336f9d45e9ec26a511fdf50978": {
+      "url": "https://careers.epam.com/en/vacancy/senior-javascript-test-automation-engineer-ai-agentic-technologies-bltvtjfykx2ufu6acfh_en",
+      "fingerprint": "5c4358c1a2c14ead3e5d247ccae6005a2162c09b",
+      "first_seen": "2026-12-22T23:53:31+04:00",
+      "last_seen": "2026-12-22T23:53:31+04:00",
+      "decisions": {
+        "qa": {
+          "result": "matched",
+          "job_id": "2d7f97768ff1ff336f9d45e9ec26a511fdf50978"
+        }
+      }
+    },
+    "6220f890a04357105ce9100673adc0bc4d7f7965": {
+      "url": "https://globalwork.ai/en/remote-jobs/arm/mobile-qa-engineer-android_bebee8de-3cd3-4867-bb20-ef5dec6822be",
+      "fingerprint": "e4aab5458b1eed3cb4887cc8902bbba48a1ca033",
+      "first_seen": "2026-12-22T23:53:31+04:00",
+      "last_seen": "2026-12-22T23:53:31+04:00",
+      "decisions": {
+        "qa": {
+          "result": "matched",
+          "job_id": "6220f890a04357105ce9100673adc0bc4d7f7965"
+        }
+      }
+    },
+    "1d1e66463fea07dbb4de19dd59689815b23f5a1b": {
+      "url": "https://boards.greenhouse.io/thequalitygroupgmbh1/jobs/5036920101",
+      "fingerprint": "0ad9791014ba34ab4771c816dae22e04ccaf9f8d",
+      "first_seen": "2026-12-22T23:53:31+04:00",
+      "last_seen": "2026-12-22T23:53:31+04:00",
+      "decisions": {
+        "dev": {
+          "result": "rejected",
+          "requirements_hash": "2dd86e397316856944b3e645e7ee38ffd8fde48c"
+        }
+      }
+    },
+    "5aabccda155496bdae5bba96568368d5652e0f14": {
+      "url": "https://himalayas.app/companies/buckhill/jobs/senior-software-developer-ai-focused",
+      "fingerprint": "d173cd5d1692be89f9118bf35fb68f763c749a01",
+      "first_seen": "2026-12-22T23:53:31+04:00",
+      "last_seen": "2026-12-22T23:53:31+04:00",
+      "decisions": {
+        "dev": {
+          "result": "rejected",
+          "requirements_hash": "2dd86e397316856944b3e645e7ee38ffd8fde48c"
+        }
+      }
+    },
+    "14d7074d515a9310b8266b19a8eee2b681a067d7": {
+      "url": "https://weworkremotely.com/remote-jobs/lemon-io-senior-react-full-stack-developer-9",
+      "fingerprint": "e7b56079bb36303f27e951b1dab48cf4fbc6126f",
+      "first_seen": "2026-12-22T23:53:31+04:00",
+      "last_seen": "2026-12-22T23:53:31+04:00",
+      "decisions": {
+        "dev": {
+          "result": "rejected",
+          "requirements_hash": "2dd86e397316856944b3e645e7ee38ffd8fde48c"
+        }
+      }
+    },
+    "e9da798b99d98d0ea18922fa9573360c68764c31": {
+      "url": "https://hirehi.ru/development/spryker-php-developer-422678",
+      "fingerprint": "5ef9a329bd1503c14bb2bb8eeaf8612e2f989bd7",
+      "first_seen": "2026-12-22T23:53:31+04:00",
+      "last_seen": "2026-12-22T23:53:31+04:00",
+      "decisions": {
+        "dev": {
+          "result": "rejected",
+          "requirements_hash": "2dd86e397316856944b3e645e7ee38ffd8fde48c"
+        }
+      }
+    },
+    "9ccaca1b04f2a88290b63d96d04bee964510ac8c": {
+      "url": "https://dailyremote.com/remote-job/lead-quality-project-engineer-6098458",
+      "fingerprint": "5799e19984ed50ed797a0ead5f526786abc5b30a",
+      "first_seen": "2026-12-22T23:53:31+04:00",
+      "last_seen": "2026-12-22T23:53:31+04:00",
+      "decisions": {
+        "qa": {
+          "result": "rejected",
+          "requirements_hash": "359b954218497a012e0812654aa1b36ee72d177a"
+        }
+      }
+    },
+    "7671f3d0516495afac5eafba6cd10ef900c7b289": {
+      "url": "https://dailyremote.com/remote-job/principal-software-engineer-in-test-pro-audio-6098447",
+      "fingerprint": "07c1d6d92a7c304c9333c1ed49314737be0d1ed5",
+      "first_seen": "2026-12-22T23:53:31+04:00",
+      "last_seen": "2026-12-22T23:53:31+04:00",
       "decisions": {
         "qa": {
           "result": "rejected",
