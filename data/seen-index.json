@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T23:53:31+04:00",
+  "updated_at": "2026-12-23T18:00:28+04:00",
   "requirements_hash": {
     "dev": "2dd86e397316856944b3e645e7ee38ffd8fde48c",
     "qa": "359b954218497a012e0812654aa1b36ee72d177a"
@@ -4907,6 +4907,102 @@
         "qa": {
           "result": "rejected",
           "requirements_hash": "359b954218497a012e0812654aa1b36ee72d177a"
+        }
+      }
+    },
+    "0f125c6e6d62071749fdffb14a0c411871fffdc4": {
+      "url": "https://staff.am/jobs/software-development/senior-automation-qa-engineer-135",
+      "fingerprint": "a06f9638b6416b788f53ba4ebb0d4dea21ccb1da",
+      "first_seen": "2026-12-23T18:00:28+04:00",
+      "last_seen": "2026-12-23T18:00:28+04:00",
+      "decisions": {
+        "qa": {
+          "result": "matched",
+          "job_id": "0f125c6e6d62071749fdffb14a0c411871fffdc4"
+        }
+      }
+    },
+    "b62256047dc9a6b1649a9fad756362ff581298c8": {
+      "url": "https://remjobs.works/job/contingentpros/php-developer-d6a2c8135b3bee69",
+      "fingerprint": "e41881cfa1aab78fb735a2cda2021aa34805c94a",
+      "first_seen": "2026-12-23T18:00:28+04:00",
+      "last_seen": "2026-12-23T18:00:28+04:00",
+      "decisions": {
+        "dev": {
+          "result": "matched",
+          "job_id": "b62256047dc9a6b1649a9fad756362ff581298c8"
+        }
+      }
+    },
+    "686ec5b696132ab158d1f9b04674298d08df46ff": {
+      "url": "https://hirehi.ru/development/php-engineer-gn-425996",
+      "fingerprint": "0ad9791014ba34ab4771c816dae22e04ccaf9f8d",
+      "first_seen": "2026-12-23T18:00:28+04:00",
+      "last_seen": "2026-12-23T18:00:28+04:00",
+      "decisions": {
+        "dev": {
+          "result": "rejected",
+          "requirements_hash": "2dd86e397316856944b3e645e7ee38ffd8fde48c"
+        }
+      }
+    },
+    "209f823cf9e6045848bd70868af5488c35310491": {
+      "url": "https://hirehi.ru/development/php-developer-424718",
+      "fingerprint": "e05ee513fb63d6f0b366f40da150ce78859784e7",
+      "first_seen": "2026-12-23T18:00:28+04:00",
+      "last_seen": "2026-12-23T18:00:28+04:00",
+      "decisions": {
+        "dev": {
+          "result": "rejected",
+          "requirements_hash": "2dd86e397316856944b3e645e7ee38ffd8fde48c"
+        }
+      }
+    },
+    "06589d8fafa9432ba5f483a777792ef2790028ea": {
+      "url": "https://hirehi.ru/development/freelance-drupal-developer-decoupled-drupal-10-part-time-390542",
+      "fingerprint": "ebe52bc700476e1cbecc173c083d8d9d2cb6f69e",
+      "first_seen": "2026-12-23T18:00:28+04:00",
+      "last_seen": "2026-12-23T18:00:28+04:00",
+      "decisions": {
+        "dev": {
+          "result": "matched",
+          "job_id": "06589d8fafa9432ba5f483a777792ef2790028ea"
+        }
+      }
+    },
+    "ff438055d0127c74ac0b2c7e6f3787b8cd3cc68d": {
+      "url": "https://himalayas.app/companies/intetics/jobs/1089-senior-php-engineer-with-strong-db-experience-4583444472",
+      "fingerprint": "1c877b5f32951ff1b7b1a92626828d6efcf13826",
+      "first_seen": "2026-12-23T18:00:28+04:00",
+      "last_seen": "2026-12-23T18:00:28+04:00",
+      "decisions": {
+        "dev": {
+          "result": "matched",
+          "job_id": "ff438055d0127c74ac0b2c7e6f3787b8cd3cc68d"
+        }
+      }
+    },
+    "5f5492bba761e28a34a79af0601a1250c358460d": {
+      "url": "https://procteye.com/jobs/afnmzibd0r4w13zh6gyqfg1f",
+      "fingerprint": "fc1e9f3dc1cf59cacd984459773d1728875c9847",
+      "first_seen": "2026-12-23T18:00:28+04:00",
+      "last_seen": "2026-12-23T18:00:28+04:00",
+      "decisions": {
+        "dev": {
+          "result": "matched",
+          "job_id": "5f5492bba761e28a34a79af0601a1250c358460d"
+        }
+      }
+    },
+    "6f03d17d6513b1eee6fe721a746cd6c8eb7092df": {
+      "url": "https://apply.workable.com/intetics-2/j/E8014C9227",
+      "fingerprint": "8237b22bf36f948103e05f5a8c7b742050baee0e",
+      "first_seen": "2026-12-23T18:00:28+04:00",
+      "last_seen": "2026-12-23T18:00:28+04:00",
+      "decisions": {
+        "qa": {
+          "result": "matched",
+          "job_id": "6f03d17d6513b1eee6fe721a746cd6c8eb7092df"
         }
       }
     }
