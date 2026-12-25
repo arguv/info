@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T18:00:28+04:00",
+  "updated_at": "2026-12-25T20:29:49+04:00",
   "requirements_hash": {
     "dev": "2dd86e397316856944b3e645e7ee38ffd8fde48c",
     "qa": "359b954218497a012e0812654aa1b36ee72d177a"
@@ -5003,6 +5003,130 @@
         "qa": {
           "result": "matched",
           "job_id": "6f03d17d6513b1eee6fe721a746cd6c8eb7092df"
+        }
+      }
+    },
+    "5cbdeec1be6d1b904f1072605f76a5b313df86bd": {
+      "url": "https://himalayas.app/companies/time-doctor/jobs/qa-lead-ai-first",
+      "fingerprint": "31a61ee68ae8faacc52015d3343b42ca931df089",
+      "first_seen": "2026-12-25T20:29:49+04:00",
+      "last_seen": "2026-12-25T20:29:49+04:00",
+      "decisions": {
+        "qa": {
+          "result": "matched",
+          "job_id": "5cbdeec1be6d1b904f1072605f76a5b313df86bd"
+        }
+      }
+    },
+    "090fd2a8ff312a5b3aac5724ffac03a0bc9e276a": {
+      "url": "https://hirehi.ru/development/php-laravel-developer-436345",
+      "fingerprint": "914a5c29173cff92a40a9db7ef3b0cc0ca004662",
+      "first_seen": "2026-12-25T20:29:49+04:00",
+      "last_seen": "2026-12-25T20:29:49+04:00",
+      "decisions": {
+        "dev": {
+          "result": "rejected",
+          "requirements_hash": "2dd86e397316856944b3e645e7ee38ffd8fde48c"
+        }
+      }
+    },
+    "53dcae7308a7c957f2f2c48a52cc617b60ad5755": {
+      "url": "https://hirehi.ru/development/php-developer-for-mini-app-platforms-436342",
+      "fingerprint": "c141ac1b1bc81a67a228ded62c610da284fee1e4",
+      "first_seen": "2026-12-25T20:29:49+04:00",
+      "last_seen": "2026-12-25T20:29:49+04:00",
+      "decisions": {
+        "dev": {
+          "result": "rejected",
+          "requirements_hash": "2dd86e397316856944b3e645e7ee38ffd8fde48c"
+        }
+      }
+    },
+    "f8d4fd982d241d2684efa6ef66ed4aa3b3fe5dc9": {
+      "url": "https://hirehi.ru/development/php-symfony-developer-in-high-load-434177",
+      "fingerprint": "749d9f335a31da994f3a22c7a9c542a07a5251c4",
+      "first_seen": "2026-12-25T20:29:49+04:00",
+      "last_seen": "2026-12-25T20:29:49+04:00",
+      "decisions": {
+        "dev": {
+          "result": "rejected",
+          "requirements_hash": "2dd86e397316856944b3e645e7ee38ffd8fde48c"
+        }
+      }
+    },
+    "75423ea06feb12c0792b2c31ac95903f3281794e": {
+      "url": "https://hirehi.ru/development/php-engineer-431482",
+      "fingerprint": "c0c322f5d58339cafe4b11dc0f3d54cc25813479",
+      "first_seen": "2026-12-25T20:29:49+04:00",
+      "last_seen": "2026-12-25T20:29:49+04:00",
+      "decisions": {
+        "dev": {
+          "result": "rejected",
+          "requirements_hash": "2dd86e397316856944b3e645e7ee38ffd8fde48c"
+        },
+        "qa": {
+          "result": "rejected",
+          "requirements_hash": "359b954218497a012e0812654aa1b36ee72d177a"
+        }
+      }
+    },
+    "72d1952bcdd90f888c6e99e2221e1285b134eab5": {
+      "url": "https://wellfound.com/role/r/user-testing",
+      "fingerprint": "e06834f00cbb9cfd526c671e3a2499ff79367fd5",
+      "first_seen": "2026-12-25T20:29:49+04:00",
+      "last_seen": "2026-12-25T20:29:49+04:00",
+      "decisions": {
+        "qa": {
+          "result": "rejected",
+          "requirements_hash": "359b954218497a012e0812654aa1b36ee72d177a"
+        }
+      }
+    },
+    "026af3bed7902eb443bef2d8bd08a0ab0206c37a": {
+      "url": "https://dailyremote.com/remote-job/health-lab-test-results-freelance-document-data-contributor-6113973",
+      "fingerprint": "daed47226964d647a5c651a308f9917e3c3ad235",
+      "first_seen": "2026-12-25T20:29:49+04:00",
+      "last_seen": "2026-12-25T20:29:49+04:00",
+      "decisions": {
+        "qa": {
+          "result": "rejected",
+          "requirements_hash": "359b954218497a012e0812654aa1b36ee72d177a"
+        }
+      }
+    },
+    "9d44e77e942cdb09541b12ab17156b8fea284322": {
+      "url": "https://linkedin.com/jobs/view/4434085915",
+      "fingerprint": "8ed9126f89a6e5b372274f2f35d0a47aff882210",
+      "first_seen": "2026-12-25T20:29:49+04:00",
+      "last_seen": "2026-12-25T20:29:49+04:00",
+      "decisions": {
+        "dev": {
+          "result": "matched",
+          "job_id": "9d44e77e942cdb09541b12ab17156b8fea284322"
+        }
+      }
+    },
+    "1f95233f497947929cf563e855098314db32ab4f": {
+      "url": "https://himalayas.app/companies/fxpro/jobs/senior-php-developer",
+      "fingerprint": "5662d17c6cfeea3099e328bfe29ea4caa15c7794",
+      "first_seen": "2026-12-25T20:29:49+04:00",
+      "last_seen": "2026-12-25T20:29:49+04:00",
+      "decisions": {
+        "dev": {
+          "result": "matched",
+          "job_id": "1f95233f497947929cf563e855098314db32ab4f"
+        }
+      }
+    },
+    "fab777c4f111c34675b855e63fd0cdc9498960bc": {
+      "url": "https://app.rvc.global/vacancy/view/findev-senior-aqa-693273",
+      "fingerprint": "a13fa8c1eff42b4622099878000a4608dfaa2b14",
+      "first_seen": "2026-12-25T20:29:49+04:00",
+      "last_seen": "2026-12-25T20:29:49+04:00",
+      "decisions": {
+        "qa": {
+          "result": "matched",
+          "job_id": "fab777c4f111c34675b855e63fd0cdc9498960bc"
         }
       }
     }
