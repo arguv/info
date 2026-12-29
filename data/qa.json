@@ -1,7 +1,214 @@
 {
   "role": "qa",
-  "last_search_at": "2026-12-26T18:00:04+04:00",
+  "last_search_at": "2026-12-29T17:56:42+04:00",
   "searches": [
+    {
+      "searched_at": "2026-12-29T17:56:42+04:00",
+      "sources": [
+        "ABL Jobs",
+        "ACBA",
+        "AEB",
+        "Addevice",
+        "Alan",
+        "Align Technology",
+        "Ameriabank",
+        "Aparg",
+        "Apollo GraphQL",
+        "Arc",
+        "Armtechblog",
+        "Authentic Jobs",
+        "Backblaze",
+        "BeyondTrust",
+        "Bonapolia",
+        "Built In",
+        "Censys",
+        "Cerebras",
+        "Close",
+        "Coalition Technologies",
+        "Coinbase",
+        "CoinsPaid Lever",
+        "Commit",
+        "Commit (Comeet, Armenia)",
+        "CoreWeave",
+        "Cornelis Networks",
+        "Covesight Worldwide",
+        "Crossover",
+        "Crusoe",
+        "Cryptocurrency Jobs",
+        "Current",
+        "Customer.io",
+        "DailyRemote",
+        "Databento",
+        "Dev Studio 360",
+        "Dice",
+        "Digitain",
+        "Doximity",
+        "Dribbble Jobs",
+        "Dropzone AI",
+        "Dynamite Jobs Backend",
+        "E-Works",
+        "EPAM",
+        "EU Remote Jobs",
+        "Eneba",
+        "Ethixbase360",
+        "Eurodyn",
+        "Evoca",
+        "Evolve",
+        "FCC",
+        "Fingerprint",
+        "Firebird",
+        "Fireworks AI",
+        "Flatworld",
+        "Foorilla",
+        "Fortra",
+        "Freedom Finance Armenia",
+        "Freedom Finance EU",
+        "Freehire",
+        "Fundraise Up",
+        "Gamingtec",
+        "GeekJob PHP",
+        "GlobalDev",
+        "Globally Remote Jobs Armenia",
+        "HN Hiring",
+        "Hacker News",
+        "Hammerspace",
+        "HireHi",
+        "Hirify PHP",
+        "Honeycomb",
+        "Hud",
+        "Humain Dev Systems",
+        "Hyperbolic",
+        "ITA Jobs",
+        "Instacart",
+        "Intetics",
+        "Jobicy Engineering",
+        "Jobicy QA",
+        "Jobnewspost",
+        "Jobs Radar",
+        "Jobspresso",
+        "JustRemote",
+        "Kake",
+        "Kin",
+        "Krisp",
+        "Lambda US",
+        "LaraJobs",
+        "Lightning AI",
+        "Mac's List",
+        "Metabase",
+        "Microchip",
+        "Motu Novu",
+        "N-iX",
+        "NRGaming",
+        "NVIDIA (Yerevan, remote)",
+        "Naghashyan",
+        "Nextcloud",
+        "Nextstack",
+        "Oxide Computer",
+        "Paybis",
+        "Phantom",
+        "Pivotal Health",
+        "Playrix",
+        "Playsource",
+        "PowerToFly",
+        "Provectus",
+        "Pure Storage",
+        "RVC",
+        "RVC PHP",
+        "RVC QA",
+        "RaccoonSoft",
+        "Redcore",
+        "RemJobs",
+        "RemJobs worldwide",
+        "Remote 100k",
+        "Remote Backend Jobs",
+        "Remote Backend Jobs PHP",
+        "Remote Backend Jobs Python",
+        "Remote Hunt DEV",
+        "Remote Hunt QA",
+        "Remote Jobs Global DEV",
+        "Remote Jobs Global QA",
+        "Remote Nomad Jobs",
+        "Remote.co",
+        "RemoteHunter PHP",
+        "RemoteHunter Python",
+        "RemoteLeaf",
+        "RemoteOtter",
+        "RemoteWorkMate",
+        "Remoteok",
+        "Remotes",
+        "Remotive",
+        "Rocket Systems",
+        "Rockinrole",
+        "Root",
+        "RunPod",
+        "SCAYLE",
+        "SambaNova",
+        "Scopic Software",
+        "SensioLabs",
+        "Shopware",
+        "SiGMA World",
+        "Sidecar Health",
+        "SkipTheDrive",
+        "Smartcat",
+        "SoftConstruct",
+        "Softmedia",
+        "Spatie",
+        "Spryker",
+        "Staff.am",
+        "Staff.am Categories",
+        "Stedi",
+        "Supabase",
+        "Sylius",
+        "Symfony Jobs",
+        "TUMO",
+        "Talanto DEV",
+        "Talanto QA",
+        "TensorWave",
+        "Tether",
+        "Thumbtack",
+        "Tighten",
+        "Trivago",
+        "TrueUp",
+        "UltaHost",
+        "UpdateCV",
+        "Upsun",
+        "Vecto Digital",
+        "Virtual Vocations",
+        "Vultr",
+        "WEKA",
+        "We Work Remotely",
+        "WeConstruct AI",
+        "Webiz",
+        "Wellfound",
+        "Whatnot",
+        "Whitesnake",
+        "Wikimedia",
+        "Work From Anywhere Armenia",
+        "Workable",
+        "Workew",
+        "Working Nomads",
+        "Workx",
+        "Xsolla",
+        "Yerevan TMCYC",
+        "YozmaTech",
+        "himalayas",
+        "iFix Group",
+        "iGaming Hunt",
+        "remoteok",
+        "remotive",
+        "weworkremotely",
+        "web search"
+      ],
+      "found": 3502,
+      "matched": 5,
+      "new": 5,
+      "errors": [
+        {
+          "source": "RemJobs worldwide",
+          "message": "UnicodeEncodeError: 'ascii' codec can't encode character '\\xae' in position 54: ordinal not in range(128)"
+        }
+      ]
+    },
     {
       "searched_at": "2026-12-26T18:00:04+04:00",
       "sources": [
@@ -3433,6 +3640,182 @@
   ],
   "jobs": [
     {
+      "id": "f9eb24f689d3d29cee565bf41728e1b501975315",
+      "fingerprint": "9d4fde4f7f639a815c967561d4f244230ded042b",
+      "title": "QA Automation Engineer / SDET",
+      "company": "Scylla",
+      "links": {
+        "official": "https://scylla.peopleforce.io/careers/v/27988-qa-automation-engineer-sdet",
+        "secondary": "https://linkedin.com/jobs/view/4504256836"
+      },
+      "urls": [
+        "https://scylla.peopleforce.io/careers/v/27988-qa-automation-engineer-sdet",
+        "https://linkedin.com/jobs/view/4504256836"
+      ],
+      "posted_date": null,
+      "deadline_date": null,
+      "found_at": "2026-12-29T17:56:42+04:00",
+      "last_seen_at": "2026-12-29T17:56:42+04:00",
+      "source": "Scylla",
+      "location": "Yerevan, Armenia",
+      "work_mode": null,
+      "employment_type": "Full-time",
+      "salary": null,
+      "score": 82,
+      "reasons": [
+        "Playwright E2E and REST API automation",
+        "GitHub Actions and CI/CD",
+        "JMeter and SQL are useful bonuses",
+        "Full-time role in Yerevan"
+      ],
+      "missing": [
+        "TypeScript-focused automation rather than Java",
+        "Docker, Kubernetes and video-streaming test experience"
+      ],
+      "status": "new"
+    },
+    {
+      "id": "900d5918fad4154440c38d66ee994f07a0c5c319",
+      "fingerprint": "30250430599b0c6835377575cca620b9aff56c6b",
+      "title": "Python Test Automation Architect",
+      "company": "EPAM Systems",
+      "links": {
+        "official": "https://careers.epam.com/en/vacancy/python-test-automation-architect-blt5julh0dro9oa6e7t_en",
+        "secondary": null
+      },
+      "urls": [
+        "https://careers.epam.com/en/vacancy/python-test-automation-architect-blt5julh0dro9oa6e7t_en"
+      ],
+      "posted_date": null,
+      "deadline_date": null,
+      "found_at": "2026-12-29T17:56:42+04:00",
+      "last_seen_at": "2026-12-29T17:56:42+04:00",
+      "source": "EPAM",
+      "location": "Remote in Armenia",
+      "work_mode": "remote",
+      "employment_type": null,
+      "salary": null,
+      "score": 76,
+      "reasons": [
+        "Remote work explicitly open in Armenia",
+        "Selenium WebDriver and Cucumber/BDD",
+        "Test strategy, mentoring and CI/CD quality gates",
+        "UI, API, integration and performance testing scope"
+      ],
+      "missing": [
+        "Strong hands-on Python framework architecture",
+        "Kubernetes and Kafka",
+        "At least three years in a formal architect or similar leadership role"
+      ],
+      "status": "new"
+    },
+    {
+      "id": "92e4c687aee372a4dbd05c4cf37509097b6f7280",
+      "fingerprint": "89ee3467a914fee41b35c4d484613ff0bde9e970",
+      "title": "Senior QA Automation Engineer",
+      "company": "Munich Ventures",
+      "links": {
+        "official": "https://careers-page.com/munich-ventures-2/job/3W7V88R8",
+        "secondary": "https://workfromanywhere.co/jobs/senior-qa-automation-engineer-munich-ventures-181510"
+      },
+      "urls": [
+        "https://careers-page.com/munich-ventures-2/job/3W7V88R8",
+        "https://workfromanywhere.co/jobs/senior-qa-automation-engineer-munich-ventures-181510"
+      ],
+      "posted_date": "2026-12-27",
+      "deadline_date": "2027-02-25",
+      "found_at": "2026-12-29T17:56:42+04:00",
+      "last_seen_at": "2026-12-29T17:56:42+04:00",
+      "source": "Munich Ventures",
+      "location": "Armenia",
+      "work_mode": "remote",
+      "employment_type": "Full-time",
+      "salary": null,
+      "score": 92,
+      "reasons": [
+        "Senior ownership of UI, API and E2E automation",
+        "Java, Selenium and Playwright are accepted",
+        "CI/CD quality gates and test-framework architecture",
+        "Armenia location; enterprise SaaS and integrations"
+      ],
+      "missing": [
+        "Hospitality-platform integrations",
+        "Contract testing and Kubernetes are useful extras"
+      ],
+      "status": "new"
+    },
+    {
+      "id": "1c6ee3764aaf14da4aaf01ccc7b46a2d1d32d172",
+      "fingerprint": "8a6321261b72d93d932f00e322c953595e6a0159",
+      "title": "Manual QA Engineer (with Payments/Fintech Experience)",
+      "company": "GR8_TECH",
+      "links": {
+        "official": "https://jobs.ashbyhq.com/GR8-TECH/a8f84760-7cab-4d9f-8f86-66e3c5c79041",
+        "secondary": "https://postkilo.com/jobs/manual-qa-engineer-with-payments-fintech-experience-gr8-tech-babb02ceed"
+      },
+      "urls": [
+        "https://jobs.ashbyhq.com/GR8-TECH/a8f84760-7cab-4d9f-8f86-66e3c5c79041",
+        "https://postkilo.com/jobs/manual-qa-engineer-with-payments-fintech-experience-gr8-tech-babb02ceed"
+      ],
+      "posted_date": "2026-12-28",
+      "deadline_date": null,
+      "found_at": "2026-12-29T17:56:42+04:00",
+      "last_seen_at": "2026-12-29T17:56:42+04:00",
+      "source": "GR8_TECH",
+      "location": "Europe, Armenia, Georgia",
+      "work_mode": "remote",
+      "employment_type": "Full-time",
+      "salary": null,
+      "score": 68,
+      "reasons": [
+        "Remote explicitly includes Armenia",
+        "Fintech payments and API testing",
+        "SQL, regression and release-quality ownership",
+        "Russian and upper-intermediate English fit"
+      ],
+      "missing": [
+        "Primarily manual testing; automation is only a bonus",
+        "Java and Selenium are not required",
+        "Direct payments experience requested"
+      ],
+      "status": "new"
+    },
+    {
+      "id": "738fa836cd5bfb173be57c88a3ec223c3142ca0d",
+      "fingerprint": "22aaf934900bdc2a989df3dc328e32dd6591ee09",
+      "title": "QA Engineer",
+      "company": "WhiteTech",
+      "links": {
+        "official": "https://boards.greenhouse.io/whitetech/jobs/4344905101",
+        "secondary": "https://remotive.com/remote/jobs/qa/qa-engineer-6966228"
+      },
+      "urls": [
+        "https://boards.greenhouse.io/whitetech/jobs/4344905101",
+        "https://remotive.com/remote/jobs/qa/qa-engineer-6966228"
+      ],
+      "posted_date": null,
+      "deadline_date": null,
+      "found_at": "2026-12-29T17:56:42+04:00",
+      "last_seen_at": "2026-12-29T17:56:42+04:00",
+      "source": "WhiteTech",
+      "location": "Remote, including Armenia (CET working hours)",
+      "work_mode": "remote",
+      "employment_type": "Full-time",
+      "salary": null,
+      "score": 66,
+      "reasons": [
+        "Remote policy explicitly includes Armenia",
+        "Payment-platform API testing with Postman",
+        "SQL, test strategy and cross-browser regression",
+        "CET hours overlap Yerevan"
+      ],
+      "missing": [
+        "Manual and semi-automated role rather than Java automation",
+        "Direct payment systems experience requested"
+      ],
+      "status": "new"
+    },
+    {
       "id": "e1fc86ed8f396e3e184ee0c2a96672106e2fbe55",
       "fingerprint": "1ddbd8b528b1204154987e2d44f2b4fbda5b4993",
       "title": "QA Automation Engineer",
@@ -3461,7 +3844,7 @@
         "Yerevan (onsite)"
       ],
       "missing": [],
-      "status": "new"
+      "status": "active"
     },
     {
       "id": "acc490f39bcf79f09539a4540ba4a99c421c3c2b",
@@ -3492,7 +3875,7 @@
         "Yerevan"
       ],
       "missing": [],
-      "status": "new"
+      "status": "active"
     },
     {
       "id": "5cbdeec1be6d1b904f1072605f76a5b313df86bd",
@@ -3574,7 +3957,7 @@
       "posted_date": null,
       "deadline_date": "2027-01-22",
       "found_at": "2026-12-23T18:00:28+04:00",
-      "last_seen_at": "2026-12-26T18:00:04+04:00",
+      "last_seen_at": "2026-12-29T17:56:42+04:00",
       "source": "staff.am",
       "location": "Yerevan, Armenia",
       "work_mode": "onsite",
@@ -3994,7 +4377,7 @@
       "posted_date": "2026-12-19",
       "deadline_date": null,
       "found_at": "2026-12-19T18:36:32+04:00",
-      "last_seen_at": "2026-12-26T18:00:04+04:00",
+      "last_seen_at": "2026-12-29T17:56:42+04:00",
       "source": "weworkremotely",
       "location": "Remote (Europe only)",
       "work_mode": "remote",
@@ -4376,7 +4759,7 @@
       "missing": [
         "TypeScript instead of Java"
       ],
-      "status": "active"
+      "status": "expired"
     },
     {
       "id": "035549019910937a789214a9784114a9126bf667",
@@ -4409,7 +4792,7 @@
         "Java/Selenium not named",
         "Banking core systems experience"
       ],
-      "status": "active"
+      "status": "expired"
     },
     {
       "id": "13d41d7a96716adc87c0b388122f47cd151002c6",
@@ -4462,7 +4845,7 @@
       "posted_date": "2026-12-14",
       "deadline_date": "2027-01-14",
       "found_at": "2026-12-15T18:08:53+04:00",
-      "last_seen_at": "2026-12-26T18:00:04+04:00",
+      "last_seen_at": "2026-12-29T17:56:42+04:00",
       "source": "Staff.am Categories",
       "location": "Yerevan, Armenia",
       "work_mode": null,
@@ -4510,7 +4893,7 @@
         "Placement through Proxify talent network (client project)",
         "Appium/Maestro mobile automation is an advantage"
       ],
-      "status": "active"
+      "status": "expired"
     },
     {
       "id": "6ca383d044a5ec93b367a42d410630be7c6cbbb2",
@@ -4527,7 +4910,7 @@
       "posted_date": null,
       "deadline_date": null,
       "found_at": "2026-12-13T18:05:55+04:00",
-      "last_seen_at": "2026-12-26T18:00:04+04:00",
+      "last_seen_at": "2026-12-29T17:56:42+04:00",
       "source": "aparg.com",
       "location": "Yerevan, Armenia",
       "work_mode": null,
@@ -4561,7 +4944,7 @@
       "posted_date": null,
       "deadline_date": "2027-01-07",
       "found_at": "2026-12-13T18:05:55+04:00",
-      "last_seen_at": "2026-12-26T18:00:04+04:00",
+      "last_seen_at": "2026-12-29T17:56:42+04:00",
       "source": "staff.am",
       "location": "16 Halabyan St, Yerevan, Armenia",
       "work_mode": "onsite",
@@ -4611,7 +4994,7 @@
         "Public-sector employer",
         "Posted date not shown"
       ],
-      "status": "active"
+      "status": "expired"
     },
     {
       "id": "ec85d5d956a41f984847ffccec0cd0365e3056a6",
@@ -4644,7 +5027,7 @@
       "missing": [
         "Remote scope: RVC lists it as worldwide, but the country list does not name Armenia, so check eligibility"
       ],
-      "status": "active"
+      "status": "expired"
     },
     {
       "id": "5de44ee3345372bb00c34357adaae19e7f7b8bf5",
@@ -4678,7 +5061,7 @@
         "Little UI automation",
         "Remote scope: RVC lists it as worldwide, but the country list does not name Armenia, so check eligibility"
       ],
-      "status": "active"
+      "status": "expired"
     },
     {
       "id": "a3aee2d1409b4914f1811d9d210d73e376c75268",
@@ -4763,7 +5146,7 @@
       "posted_date": "2026-12-22",
       "deadline_date": "2027-01-08",
       "found_at": "2026-12-12T18:39:18+04:00",
-      "last_seen_at": "2026-12-26T18:00:04+04:00",
+      "last_seen_at": "2026-12-29T17:56:42+04:00",
       "source": "staff.am",
       "location": "Yerevan, Armenia",
       "work_mode": "onsite",
@@ -4795,7 +5178,7 @@
       "posted_date": null,
       "deadline_date": null,
       "found_at": "2026-12-11T13:34:17+04:00",
-      "last_seen_at": "2026-12-26T18:00:04+04:00",
+      "last_seen_at": "2026-12-29T17:56:42+04:00",
       "source": "Kake",
       "location": "Remote",
       "work_mode": "remote",
@@ -4859,7 +5242,7 @@
       "posted_date": "2026-11-10",
       "deadline_date": null,
       "found_at": "2026-12-11T13:34:17+04:00",
-      "last_seen_at": "2026-12-26T18:00:04+04:00",
+      "last_seen_at": "2026-12-29T17:56:42+04:00",
       "source": "Fortra",
       "location": "Armenia",
       "work_mode": "remote",
@@ -4892,7 +5275,7 @@
       "posted_date": "2026-11-10",
       "deadline_date": null,
       "found_at": "2026-12-11T13:34:17+04:00",
-      "last_seen_at": "2026-12-26T18:00:04+04:00",
+      "last_seen_at": "2026-12-29T17:56:42+04:00",
       "source": "Fortra",
       "location": "Armenia",
       "work_mode": "remote",
@@ -4926,7 +5309,7 @@
       "posted_date": "2026-11-15",
       "deadline_date": null,
       "found_at": "2026-12-11T13:34:17+04:00",
-      "last_seen_at": "2026-12-26T18:00:04+04:00",
+      "last_seen_at": "2026-12-29T17:56:42+04:00",
       "source": "web search",
       "location": "Yerevan, Armenia; Georgia office",
       "work_mode": null,
@@ -4957,7 +5340,7 @@
       "posted_date": "2026-11-18",
       "deadline_date": "2027-01-16",
       "found_at": "2026-12-11T13:34:17+04:00",
-      "last_seen_at": "2026-12-26T18:00:04+04:00",
+      "last_seen_at": "2026-12-29T17:56:42+04:00",
       "source": "web search",
       "location": "Yerevan, Armenia; Georgia office",
       "work_mode": null,

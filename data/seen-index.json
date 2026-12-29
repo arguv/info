@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T18:00:04+04:00",
+  "updated_at": "2026-12-29T17:56:42+04:00",
   "requirements_hash": {
     "dev": "2dd86e397316856944b3e645e7ee38ffd8fde48c",
     "qa": "359b954218497a012e0812654aa1b36ee72d177a"
@@ -5167,6 +5167,366 @@
         "qa": {
           "result": "matched",
           "job_id": "acc490f39bcf79f09539a4540ba4a99c421c3c2b"
+        }
+      }
+    },
+    "a7ca50b553be90c9314857f1964b5ae372873915": {
+      "url": "https://staff.am/jobs/other-it/php-developer-926",
+      "fingerprint": "d00563a52018f818acf8274052a5a62f65ac3f46",
+      "first_seen": "2026-12-29T17:56:42+04:00",
+      "last_seen": "2026-12-29T17:56:42+04:00",
+      "decisions": {
+        "dev": {
+          "result": "matched",
+          "job_id": "a7ca50b553be90c9314857f1964b5ae372873915"
+        }
+      }
+    },
+    "c0b495a354eda5b69c1d8bc21ef3fba9e8d75c90": {
+      "url": "https://jobs.ita.am/jobs/02889b61-a4ff-582f-a614-d27fbde65b13",
+      "fingerprint": "7c31d5d8c226125905483ecb93a16fe790d6695e",
+      "first_seen": "2026-12-29T17:56:42+04:00",
+      "last_seen": "2026-12-29T17:56:42+04:00",
+      "decisions": {
+        "qa": {
+          "result": "rejected",
+          "requirements_hash": "359b954218497a012e0812654aa1b36ee72d177a"
+        }
+      }
+    },
+    "7323f05b786104416922741f69369b03887e2005": {
+      "url": "https://lnkd.in/p/dkKrkpbV",
+      "fingerprint": "5a715f147b4f73e997b03cec0ede4da256281f23",
+      "first_seen": "2026-12-29T17:56:42+04:00",
+      "last_seen": "2026-12-29T17:56:42+04:00",
+      "decisions": {
+        "dev": {
+          "result": "rejected",
+          "requirements_hash": "2dd86e397316856944b3e645e7ee38ffd8fde48c"
+        }
+      }
+    },
+    "f9eb24f689d3d29cee565bf41728e1b501975315": {
+      "url": "https://scylla.peopleforce.io/careers/v/27988-qa-automation-engineer-sdet",
+      "fingerprint": "9d4fde4f7f639a815c967561d4f244230ded042b",
+      "first_seen": "2026-12-29T17:56:42+04:00",
+      "last_seen": "2026-12-29T17:56:42+04:00",
+      "decisions": {
+        "qa": {
+          "result": "matched",
+          "job_id": "f9eb24f689d3d29cee565bf41728e1b501975315"
+        }
+      }
+    },
+    "64000c8add85b178d0f432c75579fca129c0e407": {
+      "url": "https://lnkd.in/p/dNCyuCtd",
+      "fingerprint": "ec53f02701066382fcd5d359c3ba9bad7b8f8060",
+      "first_seen": "2026-12-29T17:56:42+04:00",
+      "last_seen": "2026-12-29T17:56:42+04:00",
+      "decisions": {
+        "qa": {
+          "result": "rejected",
+          "requirements_hash": "359b954218497a012e0812654aa1b36ee72d177a"
+        }
+      }
+    },
+    "900d5918fad4154440c38d66ee994f07a0c5c319": {
+      "url": "https://careers.epam.com/en/vacancy/python-test-automation-architect-blt5julh0dro9oa6e7t_en",
+      "fingerprint": "30250430599b0c6835377575cca620b9aff56c6b",
+      "first_seen": "2026-12-29T17:56:42+04:00",
+      "last_seen": "2026-12-29T17:56:42+04:00",
+      "decisions": {
+        "qa": {
+          "result": "matched",
+          "job_id": "900d5918fad4154440c38d66ee994f07a0c5c319"
+        }
+      }
+    },
+    "92e4c687aee372a4dbd05c4cf37509097b6f7280": {
+      "url": "https://workfromanywhere.co/jobs/senior-qa-automation-engineer-munich-ventures-181510",
+      "fingerprint": "89ee3467a914fee41b35c4d484613ff0bde9e970",
+      "first_seen": "2026-12-29T17:56:42+04:00",
+      "last_seen": "2026-12-29T17:56:42+04:00",
+      "decisions": {
+        "qa": {
+          "result": "matched",
+          "job_id": "92e4c687aee372a4dbd05c4cf37509097b6f7280"
+        }
+      }
+    },
+    "1eb183847b38b7588a4f07fdcef0350805ab9b77": {
+      "url": "https://workfromanywhere.co/jobs/security-automation-engineer-revizto-74040",
+      "fingerprint": "98ae1a6696bd53a6293720583ccabe346372ddaf",
+      "first_seen": "2026-12-29T17:56:42+04:00",
+      "last_seen": "2026-12-29T17:56:42+04:00",
+      "decisions": {
+        "qa": {
+          "result": "rejected",
+          "requirements_hash": "359b954218497a012e0812654aa1b36ee72d177a"
+        }
+      }
+    },
+    "e5f6c3303aaaf50a73c16d975ff5d1b44c8a425d": {
+      "url": "https://hirify.me/jobs/1676624-middle-php-developer",
+      "fingerprint": "2ef1e81d9fd10e94bd89ba08c9c071026267e2b6",
+      "first_seen": "2026-12-29T17:56:42+04:00",
+      "last_seen": "2026-12-29T17:56:42+04:00",
+      "decisions": {
+        "dev": {
+          "result": "matched",
+          "job_id": "e5f6c3303aaaf50a73c16d975ff5d1b44c8a425d"
+        }
+      }
+    },
+    "8e2ac9fad2d856f4a621bbbef2e62b5faa8924d4": {
+      "url": "https://hirehi.ru/development/php-developer-442717",
+      "fingerprint": "1e389e8f313dfc1d5ff2db75a61c06ea5cb11f76",
+      "first_seen": "2026-12-29T17:56:42+04:00",
+      "last_seen": "2026-12-29T17:56:42+04:00",
+      "decisions": {
+        "dev": {
+          "result": "rejected",
+          "requirements_hash": "2dd86e397316856944b3e645e7ee38ffd8fde48c"
+        }
+      }
+    },
+    "8fc331ba5252ace5b759799f9e7ad488a605b038": {
+      "url": "https://hirehi.ru/development/php-engineer-447415",
+      "fingerprint": "a430c343a93ade88c165ff64a405144908451c4f",
+      "first_seen": "2026-12-29T17:56:42+04:00",
+      "last_seen": "2026-12-29T17:56:42+04:00",
+      "decisions": {
+        "dev": {
+          "result": "rejected",
+          "requirements_hash": "2dd86e397316856944b3e645e7ee38ffd8fde48c"
+        },
+        "qa": {
+          "result": "rejected",
+          "requirements_hash": "359b954218497a012e0812654aa1b36ee72d177a"
+        }
+      }
+    },
+    "3042122f3b0657f0044c7d614476170ff9c18e10": {
+      "url": "https://hirehi.ru/development/php-engineer-gn-441828",
+      "fingerprint": "0ad9791014ba34ab4771c816dae22e04ccaf9f8d",
+      "first_seen": "2026-12-29T17:56:42+04:00",
+      "last_seen": "2026-12-29T17:56:42+04:00",
+      "decisions": {
+        "dev": {
+          "result": "rejected",
+          "requirements_hash": "2dd86e397316856944b3e645e7ee38ffd8fde48c"
+        },
+        "qa": {
+          "result": "rejected",
+          "requirements_hash": "359b954218497a012e0812654aa1b36ee72d177a"
+        }
+      }
+    },
+    "90496229348b8d658a0419123d75f4fd678ebd26": {
+      "url": "https://hirehi.ru/development/php-engineer-gn-443078",
+      "fingerprint": "0ad9791014ba34ab4771c816dae22e04ccaf9f8d",
+      "first_seen": "2026-12-29T17:56:42+04:00",
+      "last_seen": "2026-12-29T17:56:42+04:00",
+      "decisions": {
+        "dev": {
+          "result": "rejected",
+          "requirements_hash": "2dd86e397316856944b3e645e7ee38ffd8fde48c"
+        },
+        "qa": {
+          "result": "rejected",
+          "requirements_hash": "359b954218497a012e0812654aa1b36ee72d177a"
+        }
+      }
+    },
+    "6e0d9238d49f49bff2a2aa2beb13fc52318f9276": {
+      "url": "https://hirehi.ru/development/spryker-php-developer-443525",
+      "fingerprint": "de0815fc801cbc7b2bd4910c5570d544b6eedd19",
+      "first_seen": "2026-12-29T17:56:42+04:00",
+      "last_seen": "2026-12-29T17:56:42+04:00",
+      "decisions": {
+        "dev": {
+          "result": "rejected",
+          "requirements_hash": "2dd86e397316856944b3e645e7ee38ffd8fde48c"
+        }
+      }
+    },
+    "a140f4a67f4a5ea0888b39f52f29eb1753543566": {
+      "url": "https://hirehi.ru/development/php-developer-for-marketing-platforms-254060",
+      "fingerprint": "43aadd1a297342317c9504ed06bec147b108d8bc",
+      "first_seen": "2026-12-29T17:56:42+04:00",
+      "last_seen": "2026-12-29T17:56:42+04:00",
+      "decisions": {
+        "dev": {
+          "result": "rejected",
+          "requirements_hash": "2dd86e397316856944b3e645e7ee38ffd8fde48c"
+        }
+      }
+    },
+    "c79b5b39ec70b8f97b7f639945e23bf64debf034": {
+      "url": "https://hirehi.ru/development/product-engineer-laravel-242365",
+      "fingerprint": "0164fd3392117cbe8c5f4fc231b15289f7d91b8c",
+      "first_seen": "2026-12-29T17:56:42+04:00",
+      "last_seen": "2026-12-29T17:56:42+04:00",
+      "decisions": {
+        "dev": {
+          "result": "rejected",
+          "requirements_hash": "2dd86e397316856944b3e645e7ee38ffd8fde48c"
+        }
+      }
+    },
+    "d0d85e407896ad5e9804ccb6f5567e88d05ffc15": {
+      "url": "https://wellfound.com/role/r/qa-engineer",
+      "fingerprint": "a230d0f52c18038d71446d9507595f8a9b873acd",
+      "first_seen": "2026-12-29T17:56:42+04:00",
+      "last_seen": "2026-12-29T17:56:42+04:00",
+      "decisions": {
+        "qa": {
+          "result": "rejected",
+          "requirements_hash": "359b954218497a012e0812654aa1b36ee72d177a"
+        }
+      }
+    },
+    "17852bfe627863bc010fb76a8bb869fb62e4d3d9": {
+      "url": "https://wellfound.com/role/r/software-testing",
+      "fingerprint": "f441d4dbb0cdee069909715cf10c3e252b937688",
+      "first_seen": "2026-12-29T17:56:42+04:00",
+      "last_seen": "2026-12-29T17:56:42+04:00",
+      "decisions": {
+        "qa": {
+          "result": "rejected",
+          "requirements_hash": "359b954218497a012e0812654aa1b36ee72d177a"
+        }
+      }
+    },
+    "cf7fc050478daf8687bb35f1c73477643ff5e2c9": {
+      "url": "https://arc.dev/remote-jobs/j/grant-street-group-vp-software-quality-engineering-qa71w66wv9",
+      "fingerprint": "8d0bde2a5447686b2ae98c7f1be23c7a308593f2",
+      "first_seen": "2026-12-29T17:56:42+04:00",
+      "last_seen": "2026-12-29T17:56:42+04:00",
+      "decisions": {
+        "qa": {
+          "result": "rejected",
+          "requirements_hash": "359b954218497a012e0812654aa1b36ee72d177a"
+        }
+      }
+    },
+    "c18d611b98b22120eaa6605d879084b9ebe7ca1c": {
+      "url": "https://euremotejobs.com/job/senior-flutter-engineer-gn",
+      "fingerprint": "27facd09bbf0f23fa38c07389ba0e80bc304b11f",
+      "first_seen": "2026-12-29T17:56:42+04:00",
+      "last_seen": "2026-12-29T17:56:42+04:00",
+      "decisions": {
+        "qa": {
+          "result": "rejected",
+          "requirements_hash": "359b954218497a012e0812654aa1b36ee72d177a"
+        }
+      }
+    },
+    "8949e16bcfcc0f07498ada21ac02ab2f8bc2d9f2": {
+      "url": "https://peopleforce.softconstruct.com/careers/v/3201-php-developer",
+      "fingerprint": "d00563a52018f818acf8274052a5a62f65ac3f46",
+      "first_seen": "2026-12-29T17:56:42+04:00",
+      "last_seen": "2026-12-29T17:56:42+04:00",
+      "decisions": {
+        "dev": {
+          "result": "matched",
+          "job_id": "a7ca50b553be90c9314857f1964b5ae372873915"
+        }
+      }
+    },
+    "02098b1a61cb41f2b29553c0581190e7f8fdeb95": {
+      "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+      "fingerprint": "89334ca7fd4e781525ef45771bf90307b3836488",
+      "first_seen": "2026-12-29T17:56:42+04:00",
+      "last_seen": "2026-12-29T17:56:42+04:00",
+      "decisions": {
+        "qa": {
+          "result": "rejected",
+          "requirements_hash": "359b954218497a012e0812654aa1b36ee72d177a"
+        }
+      }
+    },
+    "2dd2e9dd15183d92f882a5f7cce517ea98eadb27": {
+      "url": "https://jagaad.com/careers/senior-php-backend-developer",
+      "fingerprint": "f03373a8f6953b64f67dc9eb4f46ac7d59e441fd",
+      "first_seen": "2026-12-29T17:56:42+04:00",
+      "last_seen": "2026-12-29T17:56:42+04:00",
+      "decisions": {
+        "dev": {
+          "result": "matched",
+          "job_id": "2dd2e9dd15183d92f882a5f7cce517ea98eadb27"
+        }
+      }
+    },
+    "1c6ee3764aaf14da4aaf01ccc7b46a2d1d32d172": {
+      "url": "https://jobs.ashbyhq.com/GR8-TECH/a8f84760-7cab-4d9f-8f86-66e3c5c79041",
+      "fingerprint": "8a6321261b72d93d932f00e322c953595e6a0159",
+      "first_seen": "2026-12-29T17:56:42+04:00",
+      "last_seen": "2026-12-29T17:56:42+04:00",
+      "decisions": {
+        "qa": {
+          "result": "matched",
+          "job_id": "1c6ee3764aaf14da4aaf01ccc7b46a2d1d32d172"
+        }
+      }
+    },
+    "738fa836cd5bfb173be57c88a3ec223c3142ca0d": {
+      "url": "https://boards.greenhouse.io/whitetech/jobs/4344905101",
+      "fingerprint": "22aaf934900bdc2a989df3dc328e32dd6591ee09",
+      "first_seen": "2026-12-29T17:56:42+04:00",
+      "last_seen": "2026-12-29T17:56:42+04:00",
+      "decisions": {
+        "qa": {
+          "result": "matched",
+          "job_id": "738fa836cd5bfb173be57c88a3ec223c3142ca0d"
+        }
+      }
+    },
+    "9c91be51799a1e97588628776de9bc292846f536": {
+      "url": "https://larajobs.com/jobs/taskverse-php-developer-11061",
+      "fingerprint": "440ff20767f2ef84d506c1384ef8322b973dac91",
+      "first_seen": "2026-12-29T17:56:42+04:00",
+      "last_seen": "2026-12-29T17:56:42+04:00",
+      "decisions": {
+        "dev": {
+          "result": "rejected",
+          "requirements_hash": "2dd86e397316856944b3e645e7ee38ffd8fde48c"
+        }
+      }
+    },
+    "ba3ec4428cfeca74b45502a991fe7af99e04c345": {
+      "url": "https://youhired.me/job/194765238/qa-automation-engineer-remote",
+      "fingerprint": "2ea61032bb714678415667b01e624047f1142f76",
+      "first_seen": "2026-12-29T17:56:42+04:00",
+      "last_seen": "2026-12-29T17:56:42+04:00",
+      "decisions": {
+        "qa": {
+          "result": "rejected",
+          "requirements_hash": "359b954218497a012e0812654aa1b36ee72d177a"
+        }
+      }
+    },
+    "b86433c090462356e338a477d350d326c651abb2": {
+      "url": "https://youhired.me/job/16987577/qa-automation-engineer-remote",
+      "fingerprint": "2ea61032bb714678415667b01e624047f1142f76",
+      "first_seen": "2026-12-29T17:56:42+04:00",
+      "last_seen": "2026-12-29T17:56:42+04:00",
+      "decisions": {
+        "qa": {
+          "result": "rejected",
+          "requirements_hash": "359b954218497a012e0812654aa1b36ee72d177a"
+        }
+      }
+    },
+    "328a356b3df0ad2a607f444ab6275efb8efe388a": {
+      "url": "https://jobs.workable.com/en/view/nUgWRmqUZEAghWqCQkRnrX/remote-qa-engineer---manual-%26-automated-testing-in-yerevan-at-the-vault",
+      "fingerprint": "0183dc7b0b1fc9f810b5d5f811851af02617606a",
+      "first_seen": "2026-12-29T17:56:42+04:00",
+      "last_seen": "2026-12-29T17:56:42+04:00",
+      "decisions": {
+        "qa": {
+          "result": "rejected",
+          "requirements_hash": "359b954218497a012e0812654aa1b36ee72d177a"
         }
       }
     }
