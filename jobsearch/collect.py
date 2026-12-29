@@ -51,7 +51,7 @@ def sites_section(page: str) -> str:
 def read_list(list_url: str) -> list[dict]:
     r = fetch(list_url)
     if not r.ok:
-        raise SystemExit(f"Could not read the careers list {list_url}: {r.error or r.status}")
+        raise RuntimeError(f"Could not read the careers list {list_url}: {r.error or r.status}")
     out, seen = [], set()
     for href, name in LINK_RE.findall(sites_section(r.text())):
         href = plain(href)
@@ -245,22 +245,24 @@ def main(limit_sources: int | None = None) -> None:
 
         # Already stored job? (same URL or same fingerprint)
         known = jobs_by_url.get(cu) or jobs_by_fp.get(fp)
+        known_roles = {role for role, _job in known or []}
         if known:
             for role, j in known:
                 seen_again.setdefault(role, set()).add(j["id"])
                 if cu not in [canonical_url(u) for u in j["urls"]]:
                     aliases.append({"role": role, "job_id": j["id"], "url": cu, "source": p["source"]})
             matched_per_source[p["source"]] = matched_per_source.get(p["source"], 0) + 1
-            continue
 
         # Too old?
-        if p.get("posted_date") and p["posted_date"] < cutoff.isoformat():
+        if not known and p.get("posted_date") and p["posted_date"] < cutoff.isoformat():
             continue
 
         # Already judged by the AI under the current requirements?
         entry = (seen.get("entries") or {}).get(key)
         roles_needed = []
         for role in ROLES:
+            if role in known_roles:
+                continue
             dec = (entry or {}).get("decisions", {}).get(role)
             if dec and dec.get("result") == "rejected" and dec.get("requirements_hash") == reqs[role][1]:
                 continue

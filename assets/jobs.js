@@ -50,7 +50,10 @@
     return { cls: "", text: null };
   }
 
-  const isClosingSoon = (j) => j.status !== "expired" && deadlineInfo(j)?.cls === "soon";
+  const isExpired = (j) => j.status === "expired"
+    || (j.deadline_date && j.deadline_date < todayYmd())
+    || Date.now() - Date.parse(j.last_seen_at) >= 14 * 864e5;
+  const isClosingSoon = (j) => !isExpired(j) && deadlineInfo(j)?.cls === "soon";
 
   // ---------- rendering ----------
   function scoreBadge(score) {
@@ -69,8 +72,8 @@
   }
 
   function card(job) {
-    const expired = job.status === "expired";
-    const isNew = job.status === "new";
+    const expired = isExpired(job);
+    const isNew = !expired && job.status === "new";
     const dl = deadlineInfo(job);
 
     const badges = [
@@ -116,10 +119,11 @@
   function filtered() {
     const q = state.q.trim().toLowerCase();
     let jobs = state.data.jobs.filter((j) => {
-      if (state.status === "open" && j.status === "expired") return false;
-      if (state.status === "new" && j.status !== "new") return false;
+      const expired = isExpired(j);
+      if (state.status === "open" && expired) return false;
+      if (state.status === "new" && (expired || j.status !== "new")) return false;
       if (state.status === "soon" && !isClosingSoon(j)) return false;
-      if (state.status === "expired" && j.status !== "expired") return false;
+      if (state.status === "expired" && !expired) return false;
       if (state.mode && j.work_mode !== state.mode) return false;
       if (state.minScore && (j.score ?? 0) < state.minScore) return false;
       if (q) {
@@ -168,10 +172,10 @@
     const jobs = d.jobs;
     $("#last-run").textContent = d.last_search_at ? fmtDateTime(d.last_search_at) : "not yet";
     $("#next-run").textContent = fmtDateTime(nextRun().toISOString());
-    $("#n-new").textContent = jobs.filter((j) => j.status === "new").length;
-    $("#n-open").textContent = jobs.filter((j) => j.status !== "expired").length;
+    $("#n-new").textContent = jobs.filter((j) => !isExpired(j) && j.status === "new").length;
+    $("#n-open").textContent = jobs.filter((j) => !isExpired(j)).length;
     $("#n-soon").textContent = jobs.filter(isClosingSoon).length;
-    $("#n-top").textContent = jobs.filter((j) => j.status !== "expired" && (j.score ?? 0) >= 80).length;
+    $("#n-top").textContent = jobs.filter((j) => !isExpired(j) && (j.score ?? 0) >= 80).length;
   }
 
   // ---------- events ----------
@@ -212,4 +216,8 @@
 
   bind();
   load();
+  // Refresh expiry even when a page stays open across a deadline.
+  setInterval(() => {
+    if (state.data) { renderHeader(); render(); }
+  }, 60_000);
 })();

@@ -7,6 +7,10 @@ Live pages: [Dev jobs](https://arguv.github.io/info/dev.html) · [QA jobs](https
 
 Run it by hand: `python3 -m venv .venv && .venv/bin/pip install -r requirements.txt`, then follow RUN.md.
 
+The results pages hide jobs after their deadline or 14 days without a sighting, even between search runs. Expired jobs remain available through the status filter.
+
+Run the offline regression checks with `.venv/bin/python -m unittest discover -s tests -v` and `node --test tests/jobs.test.cjs` (Node.js 18+).
+
 ## Roadmap
 
 - [x] Requirements files for Dev and QA

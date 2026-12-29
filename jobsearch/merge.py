@@ -56,6 +56,52 @@ def fill(job: dict, field: str, value) -> None:
         job[field] = value
 
 
+def deduplicate(jobs: list[dict]) -> tuple[list[dict], dict[str, str]]:
+    """Merge connected duplicate groups, preserving the earliest job's identity."""
+    jobs = sorted(jobs, key=lambda j: j["found_at"])
+    parents = list(range(len(jobs)))
+    owners = {}
+
+    def root(i):
+        while parents[i] != i:
+            parents[i] = parents[parents[i]]
+            i = parents[i]
+        return i
+
+    for i, job in enumerate(jobs):
+        keys = [("id", job["id"]), ("fp", job["fingerprint"])]
+        keys += [("url", canonical_url(u)) for u in job["urls"]]
+        for key in keys:
+            if key in owners:
+                a, b = root(i), root(owners[key])
+                parents[max(a, b)] = min(a, b)
+            else:
+                owners[key] = i
+
+    kept, redirects = {}, {}
+    for i, job in enumerate(jobs):
+        group = root(i)
+        if group not in kept:
+            kept[group] = job
+            continue
+        other = kept[group]
+        if job["id"] != other["id"]:
+            redirects[job["id"]] = other["id"]
+        for kind in ("official", "secondary"):
+            fill(other["links"], kind, job["links"].get(kind))
+        for u in job["urls"]:
+            add_url(other, u)
+        for field in ("deadline_date", "location", "work_mode", "employment_type", "salary",
+                      "score", "reasons", "missing", "reopened_at"):
+            fill(other, field, job.get(field))
+        if job.get("posted_date"):
+            other["posted_date"] = min(other.get("posted_date") or job["posted_date"], job["posted_date"])
+        other["last_seen_at"] = max(other["last_seen_at"], job["last_seen_at"])
+        if other["status"] == "expired" and job["status"] != "expired":
+            other["status"] = "active"
+    return list(kept.values()), redirects
+
+
 class RoleFile:
     def __init__(self, role: str):
         self.role = role
@@ -63,6 +109,7 @@ class RoleFile:
         self.data = load_json(self.path)
         self.by_id = {j["id"]: j for j in self.data["jobs"]}
         self.new_count = 0
+        self.new_ids = set()
 
     def find(self, url: str, fp: str, company: str, title: str, same_as: str | None):
         if same_as and same_as in self.by_id:
@@ -159,7 +206,7 @@ def main() -> None:
             }
             f.data["jobs"].append(job)
             f.by_id[key] = job
-            f.new_count += 1
+            f.new_ids.add(key)
         else:
             f.touch(job, run_at)
         # Links the AI labelled win; only unlabelled links are classified by host
@@ -201,23 +248,14 @@ def main() -> None:
 
     # Final duplicate check (rules 6.6)
     for role, f in files.items():
-        kept, by_key = [], {}
-        for j in sorted(f.data["jobs"], key=lambda x: x["found_at"]):
-            keys = [("id", j["id"]), ("fp", j["fingerprint"])] + [("url", u) for u in j["urls"]]
-            other = next((by_key[k] for k in keys if k in by_key), None)
-            if other is None:
-                kept.append(j)
-                for k in keys:
-                    by_key[k] = j
-                continue
-            for u in j["urls"]:
-                add_url(other, u)
-            for field in ("posted_date", "deadline_date", "location", "work_mode", "employment_type", "salary"):
-                fill(other, field, j.get(field))
-            other["last_seen_at"] = max(other["last_seen_at"], j["last_seen_at"])
-            if j["status"] != "expired":
-                other["status"] = "active" if other["status"] == "expired" else other["status"]
-            errors.append({"source": "dedupe", "message": f"merged duplicate '{j['title']}' into {other['id'][:8]}"})
+        kept, redirects = deduplicate(f.data["jobs"])
+        for old_id, job_id in redirects.items():
+            errors.append({"source": "dedupe", "message": f"merged duplicate {old_id[:8]} into {job_id[:8]}"})
+        for entry in entries.values():
+            decision = entry["decisions"].get(role, {})
+            if decision.get("result") == "matched" and decision.get("job_id") in redirects:
+                decision["job_id"] = redirects[decision["job_id"]]
+        f.new_count = len(f.new_ids - redirects.keys())
         f.data["jobs"] = [ordered(j) for j in sorted(kept, key=lambda x: x["found_at"], reverse=True)]
 
     # Search log + timestamps
