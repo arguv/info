@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-29T17:56:42+04:00",
+  "checked_at": "2026-12-30T17:57:15+04:00",
   "sources": [
     {
       "name": "Staff.am Categories",
@@ -9,7 +9,7 @@
       "final_url": null,
       "skipped": null,
       "method": "page links",
-      "posts_found": 13,
+      "posts_found": 15,
       "last_browsed_at": null,
       "matched_jobs": 1
     },
@@ -21,7 +21,7 @@
       "final_url": null,
       "skipped": null,
       "method": "page links",
-      "posts_found": 3,
+      "posts_found": 0,
       "last_browsed_at": "2026-12-25T20:29:49+04:00",
       "matched_jobs": 3
     },
@@ -117,7 +117,7 @@
       "final_url": null,
       "skipped": null,
       "method": "page links",
-      "posts_found": 3,
+      "posts_found": 2,
       "last_browsed_at": null,
       "matched_jobs": 0
     },
@@ -345,7 +345,7 @@
       "final_url": null,
       "skipped": null,
       "method": "page links",
-      "posts_found": 54,
+      "posts_found": 53,
       "last_browsed_at": null,
       "matched_jobs": 1
     },
@@ -357,7 +357,7 @@
       "final_url": null,
       "skipped": null,
       "method": "greenhouse:thequalitygroupgmbh1",
-      "posts_found": 102,
+      "posts_found": 103,
       "last_browsed_at": null,
       "matched_jobs": 0
     },
@@ -417,7 +417,7 @@
       "final_url": null,
       "skipped": null,
       "method": "page links",
-      "posts_found": 50,
+      "posts_found": 48,
       "last_browsed_at": null,
       "matched_jobs": 0
     },
@@ -429,7 +429,7 @@
       "final_url": null,
       "skipped": null,
       "method": "page links",
-      "posts_found": 13,
+      "posts_found": 15,
       "last_browsed_at": null,
       "matched_jobs": 0
     },
@@ -453,7 +453,7 @@
       "final_url": null,
       "skipped": null,
       "method": "page links",
-      "posts_found": 38,
+      "posts_found": 40,
       "last_browsed_at": null,
       "matched_jobs": 1
     },
@@ -465,7 +465,7 @@
       "final_url": null,
       "skipped": null,
       "method": "page links",
-      "posts_found": 40,
+      "posts_found": 39,
       "last_browsed_at": null,
       "matched_jobs": 0
     },
@@ -513,7 +513,7 @@
       "final_url": null,
       "skipped": null,
       "method": "page links",
-      "posts_found": 6,
+      "posts_found": 3,
       "last_browsed_at": null,
       "matched_jobs": 0
     },
@@ -525,7 +525,7 @@
       "final_url": null,
       "skipped": null,
       "method": "page links",
-      "posts_found": 1,
+      "posts_found": 2,
       "last_browsed_at": null,
       "matched_jobs": 0
     },
@@ -549,7 +549,7 @@
       "final_url": null,
       "skipped": null,
       "method": "page links",
-      "posts_found": 5,
+      "posts_found": 9,
       "last_browsed_at": null,
       "matched_jobs": 0
     },
@@ -573,7 +573,7 @@
       "final_url": null,
       "skipped": null,
       "method": "page links",
-      "posts_found": 3,
+      "posts_found": 8,
       "last_browsed_at": null,
       "matched_jobs": 3
     },
@@ -644,8 +644,8 @@
       "http_status": 200,
       "final_url": null,
       "skipped": null,
-      "method": "lever:allegiantair",
-      "posts_found": 57,
+      "method": "greenhouse:infuse",
+      "posts_found": 320,
       "last_browsed_at": null,
       "matched_jobs": 0
     },
@@ -717,7 +717,7 @@
       "final_url": null,
       "skipped": null,
       "method": "ashby:alan",
-      "posts_found": 120,
+      "posts_found": 121,
       "last_browsed_at": null,
       "matched_jobs": 0
     },
@@ -764,8 +764,8 @@
       "http_status": 200,
       "final_url": null,
       "skipped": null,
-      "method": "ashby:nabihealth",
-      "posts_found": 256,
+      "method": "greenhouse:glydways",
+      "posts_found": 13,
       "last_browsed_at": null,
       "matched_jobs": 0
     },
@@ -946,7 +946,7 @@
       "skipped": null,
       "method": "page links",
       "posts_found": 0,
-      "last_browsed_at": null,
+      "last_browsed_at": "2026-12-30T17:57:15+04:00",
       "matched_jobs": 0
     },
     {
@@ -970,7 +970,7 @@
       "skipped": null,
       "method": "page links",
       "posts_found": 0,
-      "last_browsed_at": null,
+      "last_browsed_at": "2026-12-30T17:57:15+04:00",
       "matched_jobs": 0
     },
     {
@@ -982,7 +982,7 @@
       "skipped": null,
       "method": "page links",
       "posts_found": 0,
-      "last_browsed_at": null,
+      "last_browsed_at": "2026-12-30T17:57:15+04:00",
       "matched_jobs": 0
     },
     {
@@ -994,7 +994,7 @@
       "skipped": null,
       "method": "page links",
       "posts_found": 0,
-      "last_browsed_at": null,
+      "last_browsed_at": "2026-12-30T17:57:15+04:00",
       "matched_jobs": 0
     },
     {
@@ -1089,7 +1089,7 @@
       "final_url": null,
       "skipped": null,
       "method": "page links",
-      "posts_found": 2,
+      "posts_found": 4,
       "last_browsed_at": null,
       "matched_jobs": 0
     },
@@ -1509,7 +1509,7 @@
       "final_url": null,
       "skipped": null,
       "method": "page links",
-      "posts_found": 0,
+      "posts_found": 5,
       "last_browsed_at": null,
       "matched_jobs": 0
     },
@@ -1521,7 +1521,7 @@
       "final_url": null,
       "skipped": null,
       "method": "ashby:eneba",
-      "posts_found": 24,
+      "posts_found": 23,
       "last_browsed_at": null,
       "matched_jobs": 0
     },
@@ -1665,7 +1665,7 @@
       "final_url": null,
       "skipped": null,
       "method": "page links",
-      "posts_found": 0,
+      "posts_found": 1,
       "last_browsed_at": "2026-12-15T18:08:53+04:00",
       "matched_jobs": 0
     },
@@ -1701,7 +1701,7 @@
       "final_url": null,
       "skipped": null,
       "method": "ashby:vultr",
-      "posts_found": 73,
+      "posts_found": 75,
       "last_browsed_at": null,
       "matched_jobs": 0
     },
@@ -1917,7 +1917,7 @@
       "final_url": null,
       "skipped": null,
       "method": "greenhouse:beyondtrust",
-      "posts_found": 36,
+      "posts_found": 35,
       "last_browsed_at": null,
       "matched_jobs": 0
     },
@@ -1941,7 +1941,7 @@
       "final_url": null,
       "skipped": null,
       "method": "greenhouse:purestorage",
-      "posts_found": 455,
+      "posts_found": 453,
       "last_browsed_at": null,
       "matched_jobs": 0
     },
@@ -2025,7 +2025,7 @@
       "final_url": null,
       "skipped": null,
       "method": "greenhouse:sidecarhealth",
-      "posts_found": 10,
+      "posts_found": 9,
       "last_browsed_at": null,
       "matched_jobs": 0
     },
@@ -2049,7 +2049,7 @@
       "final_url": null,
       "skipped": null,
       "method": "ashby:Crusoe",
-      "posts_found": 241,
+      "posts_found": 238,
       "last_browsed_at": null,
       "matched_jobs": 0
     },
@@ -2061,7 +2061,7 @@
       "final_url": null,
       "skipped": null,
       "method": "ashby:fireworks",
-      "posts_found": 100,
+      "posts_found": 102,
       "last_browsed_at": null,
       "matched_jobs": 0
     },
@@ -2133,7 +2133,7 @@
       "final_url": null,
       "skipped": null,
       "method": "greenhouse:sambanovasystems",
-      "posts_found": 98,
+      "posts_found": 97,
       "last_browsed_at": null,
       "matched_jobs": 0
     },
@@ -2373,7 +2373,7 @@
       "final_url": null,
       "skipped": null,
       "method": "page links",
-      "posts_found": 1,
+      "posts_found": 2,
       "last_browsed_at": null,
       "matched_jobs": 0
     }
