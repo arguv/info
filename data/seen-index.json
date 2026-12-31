@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T17:57:15+04:00",
+  "updated_at": "2026-12-31T23:18:01+04:00",
   "requirements_hash": {
     "dev": "2dd86e397316856944b3e645e7ee38ffd8fde48c",
     "qa": "359b954218497a012e0812654aa1b36ee72d177a"
@@ -5807,6 +5807,210 @@
         "dev": {
           "result": "matched",
           "job_id": "684f8a2dc830552de713665e8b22cd0e5924abd4"
+        }
+      }
+    },
+    "8cf1389daaafc59524e39099d59436b4fb9715d6": {
+      "url": "https://hirehi.ru/development/php-engineer-in-e-commerce-455429",
+      "fingerprint": "cf2edd16f07d2d12ee1b40135126c5d0f210cba3",
+      "first_seen": "2026-12-31T23:18:01+04:00",
+      "last_seen": "2026-12-31T23:18:01+04:00",
+      "decisions": {
+        "dev": {
+          "result": "rejected",
+          "requirements_hash": "2dd86e397316856944b3e645e7ee38ffd8fde48c"
+        }
+      }
+    },
+    "cbc509a6e061220d81dcfbb5f41ec32758af2a74": {
+      "url": "https://dailyremote.com/remote-job/quality-assurance-hospice-consultant-6126751",
+      "fingerprint": "fbaf66dace30633071cb5f668ea054704f73a5bc",
+      "first_seen": "2026-12-31T23:18:01+04:00",
+      "last_seen": "2026-12-31T23:18:01+04:00",
+      "decisions": {
+        "qa": {
+          "result": "rejected",
+          "requirements_hash": "359b954218497a012e0812654aa1b36ee72d177a"
+        }
+      }
+    },
+    "b89032c163cffdeed1c304f860ddfa57832cc0f6": {
+      "url": "https://euremotejobs.com/job/software-developer-in-test-js",
+      "fingerprint": "6c68b9f2b7aeeaa883639e27316a4674829b3716",
+      "first_seen": "2026-12-31T23:18:01+04:00",
+      "last_seen": "2026-12-31T23:18:01+04:00",
+      "decisions": {
+        "qa": {
+          "result": "rejected",
+          "requirements_hash": "359b954218497a012e0812654aa1b36ee72d177a"
+        }
+      }
+    },
+    "a453af63fa2b73d248d29e3fd1804f9054b167a9": {
+      "url": "https://euremotejobs.com/job/qa-automation-engineer-with-playwright-typescript",
+      "fingerprint": "c0683b010adbbaff59aa647b8c8e3733e6c44476",
+      "first_seen": "2026-12-31T23:18:01+04:00",
+      "last_seen": "2026-12-31T23:18:01+04:00",
+      "decisions": {
+        "qa": {
+          "result": "rejected",
+          "requirements_hash": "359b954218497a012e0812654aa1b36ee72d177a"
+        }
+      }
+    },
+    "2697f7b4cded8a5601286c21f14de04e1fd4da8f": {
+      "url": "https://euremotejobs.com/job/senior-qa-manual-with-salesforce",
+      "fingerprint": "d3202f310a92d9f7416a2a14ccec1cc2d3cf0085",
+      "first_seen": "2026-12-31T23:18:01+04:00",
+      "last_seen": "2026-12-31T23:18:01+04:00",
+      "decisions": {
+        "qa": {
+          "result": "rejected",
+          "requirements_hash": "359b954218497a012e0812654aa1b36ee72d177a"
+        }
+      }
+    },
+    "4b45b640e323a0bfa6ca7db995bfcb628c759d4d": {
+      "url": "https://boards.greenhouse.io/nortal/jobs/5338693007",
+      "fingerprint": "4f0034f4cd15896a2cec95b5a55c71467888297a",
+      "first_seen": "2026-12-31T23:18:01+04:00",
+      "last_seen": "2026-12-31T23:18:01+04:00",
+      "decisions": {
+        "qa": {
+          "result": "rejected",
+          "requirements_hash": "359b954218497a012e0812654aa1b36ee72d177a"
+        }
+      }
+    },
+    "c22a673ffa09465d161f9856cd3e8228748c23e4": {
+      "url": "https://roicamp.com/en/careers/qa-lead",
+      "fingerprint": "66fb293442d5ed1ca1a6e4144f31007c7d6ef4e1",
+      "first_seen": "2026-12-31T23:18:01+04:00",
+      "last_seen": "2026-12-31T23:18:01+04:00",
+      "decisions": {
+        "qa": {
+          "result": "rejected",
+          "requirements_hash": "359b954218497a012e0812654aa1b36ee72d177a"
+        }
+      }
+    },
+    "62937d3f8c48e3df42a233562a9923065bd4fe22": {
+      "url": "https://updivision.com/careers/backend-web-developer-php-with-laravel",
+      "fingerprint": "02c730923873b061ec2b4a616f07178e908fc923",
+      "first_seen": "2026-12-31T23:18:01+04:00",
+      "last_seen": "2026-12-31T23:18:01+04:00",
+      "decisions": {
+        "dev": {
+          "result": "rejected",
+          "requirements_hash": "2dd86e397316856944b3e645e7ee38ffd8fde48c"
+        }
+      }
+    },
+    "d82178cf57ce5c0ea6297f7b31520d803b81d9a1": {
+      "url": "https://careers.n-ix.com/jobs/4444504101-php-senior",
+      "fingerprint": "135a6d56262700a9e3033376271315261a8365cd",
+      "first_seen": "2026-12-31T23:18:01+04:00",
+      "last_seen": "2026-12-31T23:18:01+04:00",
+      "decisions": {
+        "dev": {
+          "result": "rejected",
+          "requirements_hash": "2dd86e397316856944b3e645e7ee38ffd8fde48c"
+        }
+      }
+    },
+    "6cedd2bf893a63cb95d3c0ec3c48e900dc9df472": {
+      "url": "https://jobs.ita.am/jobs/7e6d1767-cae8-51f9-aec1-ea0e1585071b",
+      "fingerprint": "426b77594cc9cc3c636e99ab2fd967338be8db55",
+      "first_seen": "2026-12-31T23:18:01+04:00",
+      "last_seen": "2026-12-31T23:18:01+04:00",
+      "decisions": {
+        "qa": {
+          "result": "rejected",
+          "requirements_hash": "359b954218497a012e0812654aa1b36ee72d177a"
+        }
+      }
+    },
+    "9b1373b95c4857b5f561e25bcf90e77e73d40616": {
+      "url": "https://alion.io/job/helpware-middle-qa-engineer-api-automation-llm-quality",
+      "fingerprint": "1ccdd89735092aad20ca49d51200734e496772a1",
+      "first_seen": "2026-12-31T23:18:01+04:00",
+      "last_seen": "2026-12-31T23:18:01+04:00",
+      "decisions": {
+        "qa": {
+          "result": "rejected",
+          "requirements_hash": "359b954218497a012e0812654aa1b36ee72d177a"
+        }
+      }
+    },
+    "9d75e6949cfbb969a497178d27d7d4906944ecdb": {
+      "url": "https://larajobs.com/jobs/106-recruitment-php-developer-11448",
+      "fingerprint": "090024487caca9d967d2bea389ca1fbfe5b09a60",
+      "first_seen": "2026-12-31T23:18:01+04:00",
+      "last_seen": "2026-12-31T23:18:01+04:00",
+      "decisions": {
+        "dev": {
+          "result": "rejected",
+          "requirements_hash": "2dd86e397316856944b3e645e7ee38ffd8fde48c"
+        }
+      }
+    },
+    "d4459e838240b9de21ebe14eefa0c037a99bcabc": {
+      "url": "https://job.am/job/senior-automation-qa-44463",
+      "fingerprint": "66c17b75a5c740c15fb110f4c85a56e7053e353e",
+      "first_seen": "2026-12-31T23:18:01+04:00",
+      "last_seen": "2026-12-31T23:18:01+04:00",
+      "decisions": {
+        "qa": {
+          "result": "rejected",
+          "requirements_hash": "359b954218497a012e0812654aa1b36ee72d177a"
+        }
+      }
+    },
+    "eb3c3233f9f40941279b707f483fa7424d1b2cea": {
+      "url": "https://job.am/job/senior-qa-engineer-manual-automated-47204",
+      "fingerprint": "fa1ff5814b8a9f23c7191077c6700874e9885699",
+      "first_seen": "2026-12-31T23:18:01+04:00",
+      "last_seen": "2026-12-31T23:18:01+04:00",
+      "decisions": {
+        "qa": {
+          "result": "rejected",
+          "requirements_hash": "359b954218497a012e0812654aa1b36ee72d177a"
+        }
+      }
+    },
+    "c1e841019a14bfb4f46abed95690a1187fe33ae5": {
+      "url": "https://job.am/job/junior-software-developer-81369",
+      "fingerprint": "28a857e19bd4ace04f4d20abc671c5b6161415bb",
+      "first_seen": "2026-12-31T23:18:01+04:00",
+      "last_seen": "2026-12-31T23:18:01+04:00",
+      "decisions": {
+        "dev": {
+          "result": "rejected",
+          "requirements_hash": "2dd86e397316856944b3e645e7ee38ffd8fde48c"
+        }
+      }
+    },
+    "1758b55c7c997a6f64dfa27f561972021fc6baef": {
+      "url": "https://dev-studio360.com/en/careers",
+      "fingerprint": "7c1c9912b0c5210aeee3aee65fd363f432731a5a",
+      "first_seen": "2026-12-31T23:18:01+04:00",
+      "last_seen": "2026-12-31T23:18:01+04:00",
+      "decisions": {
+        "dev": {
+          "result": "matched",
+          "job_id": "1758b55c7c997a6f64dfa27f561972021fc6baef"
+        }
+      }
+    },
+    "297e5c8f73ee19b6107bc335ba240b2da28a4d39": {
+      "url": "https://jatapp.peopleforce.io/careers/v/263036-senior-automation-qa-engineer",
+      "fingerprint": "4b6c1ccf309ae7c524dd583b9b85b5765060ef14",
+      "first_seen": "2026-12-31T23:18:01+04:00",
+      "last_seen": "2026-12-31T23:18:01+04:00",
+      "decisions": {
+        "qa": {
+          "result": "matched",
+          "job_id": "297e5c8f73ee19b6107bc335ba240b2da28a4d39"
         }
       }
     }
