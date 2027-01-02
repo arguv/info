@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-31T23:18:01+04:00",
+  "checked_at": "2027-01-02T13:03:42+04:00",
   "sources": [
     {
       "name": "Staff.am Categories",
@@ -9,7 +9,7 @@
       "final_url": null,
       "skipped": null,
       "method": "page links",
-      "posts_found": 16,
+      "posts_found": 15,
       "last_browsed_at": null,
       "matched_jobs": 1
     },
@@ -69,7 +69,7 @@
       "final_url": null,
       "skipped": null,
       "method": "page links",
-      "posts_found": 34,
+      "posts_found": 33,
       "last_browsed_at": null,
       "matched_jobs": 1
     },
@@ -345,7 +345,7 @@
       "final_url": null,
       "skipped": null,
       "method": "page links",
-      "posts_found": 53,
+      "posts_found": 52,
       "last_browsed_at": null,
       "matched_jobs": 1
     },
@@ -381,7 +381,7 @@
       "final_url": null,
       "skipped": null,
       "method": "page links",
-      "posts_found": 47,
+      "posts_found": 46,
       "last_browsed_at": null,
       "matched_jobs": 13
     },
@@ -417,7 +417,7 @@
       "final_url": null,
       "skipped": null,
       "method": "page links",
-      "posts_found": 47,
+      "posts_found": 46,
       "last_browsed_at": null,
       "matched_jobs": 0
     },
@@ -452,8 +452,8 @@
       "http_status": 200,
       "final_url": null,
       "skipped": null,
-      "method": "ashby:shield",
-      "posts_found": 722,
+      "method": "page links",
+      "posts_found": 42,
       "last_browsed_at": null,
       "matched_jobs": 1
     },
@@ -465,7 +465,7 @@
       "final_url": null,
       "skipped": null,
       "method": "page links",
-      "posts_found": 38,
+      "posts_found": 37,
       "last_browsed_at": null,
       "matched_jobs": 0
     },
@@ -501,7 +501,7 @@
       "final_url": null,
       "skipped": null,
       "method": "page links",
-      "posts_found": 1,
+      "posts_found": 0,
       "last_browsed_at": "2026-12-20T18:04:50+04:00",
       "matched_jobs": 0
     },
@@ -513,7 +513,7 @@
       "final_url": null,
       "skipped": null,
       "method": "page links",
-      "posts_found": 7,
+      "posts_found": 1,
       "last_browsed_at": null,
       "matched_jobs": 0
     },
@@ -525,7 +525,7 @@
       "final_url": null,
       "skipped": null,
       "method": "page links",
-      "posts_found": 1,
+      "posts_found": 3,
       "last_browsed_at": null,
       "matched_jobs": 0
     },
@@ -537,7 +537,7 @@
       "final_url": null,
       "skipped": null,
       "method": "page links",
-      "posts_found": 16,
+      "posts_found": 15,
       "last_browsed_at": null,
       "matched_jobs": 0
     },
@@ -549,7 +549,7 @@
       "final_url": null,
       "skipped": null,
       "method": "page links",
-      "posts_found": 5,
+      "posts_found": 6,
       "last_browsed_at": null,
       "matched_jobs": 0
     },
@@ -573,7 +573,7 @@
       "final_url": null,
       "skipped": null,
       "method": "page links",
-      "posts_found": 5,
+      "posts_found": 2,
       "last_browsed_at": null,
       "matched_jobs": 3
     },
@@ -585,7 +585,7 @@
       "final_url": null,
       "skipped": null,
       "method": "page links",
-      "posts_found": 2,
+      "posts_found": 0,
       "last_browsed_at": "2026-12-23T18:00:28+04:00",
       "matched_jobs": 0
     },
@@ -597,7 +597,7 @@
       "final_url": null,
       "skipped": null,
       "method": "page links",
-      "posts_found": 8,
+      "posts_found": 7,
       "last_browsed_at": null,
       "matched_jobs": 0
     },
@@ -644,8 +644,8 @@
       "http_status": 200,
       "final_url": null,
       "skipped": null,
-      "method": "lever:aisle_and_abroad",
-      "posts_found": 406,
+      "method": "lever:destinationknot",
+      "posts_found": 491,
       "last_browsed_at": null,
       "matched_jobs": 0
     },
@@ -1066,7 +1066,7 @@
       "skipped": null,
       "method": "page links",
       "posts_found": 0,
-      "last_browsed_at": null,
+      "last_browsed_at": "2027-01-02T13:03:42+04:00",
       "matched_jobs": 0
     },
     {
@@ -1078,7 +1078,7 @@
       "skipped": null,
       "method": "page links",
       "posts_found": 0,
-      "last_browsed_at": null,
+      "last_browsed_at": "2027-01-02T13:03:42+04:00",
       "matched_jobs": 0
     },
     {
@@ -1102,7 +1102,7 @@
       "skipped": null,
       "method": "page links",
       "posts_found": 0,
-      "last_browsed_at": null,
+      "last_browsed_at": "2027-01-02T13:03:42+04:00",
       "matched_jobs": 0
     },
     {
@@ -1114,7 +1114,7 @@
       "skipped": null,
       "method": "page links",
       "posts_found": 0,
-      "last_browsed_at": null,
+      "last_browsed_at": "2027-01-02T13:03:42+04:00",
       "matched_jobs": 0
     },
     {
@@ -1701,7 +1701,7 @@
       "final_url": null,
       "skipped": null,
       "method": "ashby:vultr",
-      "posts_found": 75,
+      "posts_found": 76,
       "last_browsed_at": null,
       "matched_jobs": 0
     },
@@ -2097,7 +2097,7 @@
       "final_url": null,
       "skipped": null,
       "method": "ashby:hyperbolic",
-      "posts_found": 31,
+      "posts_found": 30,
       "last_browsed_at": null,
       "matched_jobs": 0
     },

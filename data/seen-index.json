@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T23:18:01+04:00",
+  "updated_at": "2027-01-02T13:03:42+04:00",
   "requirements_hash": {
     "dev": "2dd86e397316856944b3e645e7ee38ffd8fde48c",
     "qa": "359b954218497a012e0812654aa1b36ee72d177a"
@@ -6011,6 +6011,174 @@
         "qa": {
           "result": "matched",
           "job_id": "297e5c8f73ee19b6107bc335ba240b2da28a4d39"
+        }
+      }
+    },
+    "e6ddd3f0e213a05cb7f23d0957d206bfde9c0b7f": {
+      "url": "https://himalayas.app/companies/kaufland-e-commerce/jobs/php-engineer-all-genders",
+      "fingerprint": "28dc68904115f7002ffb49e15b90ea223baab000",
+      "first_seen": "2027-01-02T13:03:42+04:00",
+      "last_seen": "2027-01-02T13:03:42+04:00",
+      "decisions": {
+        "dev": {
+          "result": "rejected",
+          "requirements_hash": "2dd86e397316856944b3e645e7ee38ffd8fde48c"
+        }
+      }
+    },
+    "96bc4c40ef9d97dadb81e9bd3871881eec88c5eb": {
+      "url": "https://remjobs.works/job/synopsys/staff-r-and-d-engineer-memory-repair-and-test-130bea292afe8997",
+      "fingerprint": "3a7a7fc3bd12d2c95958e278376ff2772a9259b7",
+      "first_seen": "2027-01-02T13:03:42+04:00",
+      "last_seen": "2027-01-02T13:03:42+04:00",
+      "decisions": {
+        "qa": {
+          "result": "rejected",
+          "requirements_hash": "359b954218497a012e0812654aa1b36ee72d177a"
+        }
+      }
+    },
+    "661d36a999029a6c696897c92e3b24eb18ed66d2": {
+      "url": "https://hirehi.ru/development/backend-php-developer-in-saas-219944",
+      "fingerprint": "b38d4e30491e7e48670028c11a77babc1ab40d7b",
+      "first_seen": "2027-01-02T13:03:42+04:00",
+      "last_seen": "2027-01-02T13:03:42+04:00",
+      "decisions": {
+        "dev": {
+          "result": "rejected",
+          "requirements_hash": "2dd86e397316856944b3e645e7ee38ffd8fde48c"
+        }
+      }
+    },
+    "a7d19af18ddbfe760840a3e1c25bcfd0885344c8": {
+      "url": "https://remotebackendjobs.com/cmycq3lqw0x2ac179gcirew6a-qa-lead-ai-first",
+      "fingerprint": "31a61ee68ae8faacc52015d3343b42ca931df089",
+      "first_seen": "2027-01-02T13:03:42+04:00",
+      "last_seen": "2027-01-02T13:03:42+04:00",
+      "decisions": {
+        "qa": {
+          "result": "matched",
+          "job_id": "5cbdeec1be6d1b904f1072605f76a5b313df86bd"
+        }
+      }
+    },
+    "49c96e4eb21051fd980b2bd18eb0da2f2673cd4a": {
+      "url": "https://remote.co/job-details/marketing-ai-prompting-and-automation-engineer-f769b6f9-6069-424c-a0f2-bfd81fd26a22",
+      "fingerprint": "4b86956cdea6572e6010f4060109c8155dba6bfc",
+      "first_seen": "2027-01-02T13:03:42+04:00",
+      "last_seen": "2027-01-02T13:03:42+04:00",
+      "decisions": {
+        "qa": {
+          "result": "rejected",
+          "requirements_hash": "359b954218497a012e0812654aa1b36ee72d177a"
+        }
+      }
+    },
+    "737398810210751f85b33ad386ba1ad58d3851b5": {
+      "url": "https://jobspresso.co/job/senior-quality-analyst-khan-kids-khan-academy",
+      "fingerprint": "6d652ff6f4a09007070cea5bac37093553560248",
+      "first_seen": "2027-01-02T13:03:42+04:00",
+      "last_seen": "2027-01-02T13:03:42+04:00",
+      "decisions": {
+        "qa": {
+          "result": "rejected",
+          "requirements_hash": "359b954218497a012e0812654aa1b36ee72d177a"
+        }
+      }
+    },
+    "061b715a61c6b77b8e3ad3b72350a3b4f25456fc": {
+      "url": "https://careers.epam.com/en/vacancy/senior-ai-test-automation-engineer-bltr3a9hrakxx427b8u_en",
+      "fingerprint": "abbc5f2ea36f907faba8e499ed86393953057d28",
+      "first_seen": "2027-01-02T13:03:42+04:00",
+      "last_seen": "2027-01-02T13:03:42+04:00",
+      "decisions": {
+        "qa": {
+          "result": "rejected",
+          "requirements_hash": "359b954218497a012e0812654aa1b36ee72d177a"
+        }
+      }
+    },
+    "22112352f136b80cb428a15894e6bd8093df85fe": {
+      "url": "https://apply.workable.com/the-vault-2/j/2C9BB05C10",
+      "fingerprint": "0183dc7b0b1fc9f810b5d5f811851af02617606a",
+      "first_seen": "2027-01-02T13:03:42+04:00",
+      "last_seen": "2027-01-02T13:03:42+04:00",
+      "decisions": {
+        "qa": {
+          "result": "rejected",
+          "requirements_hash": "359b954218497a012e0812654aa1b36ee72d177a"
+        }
+      }
+    },
+    "6d4126e2d4f58c1bec104daff766d16f79cdc5f4": {
+      "url": "https://withintent.com/careers/qa-expert-lead-mobile-and-ble",
+      "fingerprint": "2a920a64fe3f2ec2c86d8df043f9ffc288320434",
+      "first_seen": "2027-01-02T13:03:42+04:00",
+      "last_seen": "2027-01-02T13:03:42+04:00",
+      "decisions": {
+        "qa": {
+          "result": "rejected",
+          "requirements_hash": "359b954218497a012e0812654aa1b36ee72d177a"
+        }
+      }
+    },
+    "93888294dfed230126e812814c5e3cba36855f0c": {
+      "url": "https://jobs.paligo.com/jobs/senior-php-developer-symfony-20",
+      "fingerprint": "9341af8cea395cf4f4f42f1dba907a479d960977",
+      "first_seen": "2027-01-02T13:03:42+04:00",
+      "last_seen": "2027-01-02T13:03:42+04:00",
+      "decisions": {
+        "dev": {
+          "result": "rejected",
+          "requirements_hash": "2dd86e397316856944b3e645e7ee38ffd8fde48c"
+        }
+      }
+    },
+    "e6ee98397e88ecf3eafddad226d937da1291f840": {
+      "url": "https://chargecloud-gmbh.jobs.personio.com/job/2949108?language=en",
+      "fingerprint": "fac00a33749a0fe2a18e9c7e568370496f070dfa",
+      "first_seen": "2027-01-02T13:03:42+04:00",
+      "last_seen": "2027-01-02T13:03:42+04:00",
+      "decisions": {
+        "dev": {
+          "result": "rejected",
+          "requirements_hash": "2dd86e397316856944b3e645e7ee38ffd8fde48c"
+        }
+      }
+    },
+    "be4896ae1be91bd25a529dc37304c820de02b4be": {
+      "url": "https://careers.zable.com/jobs/15a2e4ce-ccad-4bef-8acc-b3ee35b7265d-senior-product-engineer-php",
+      "fingerprint": "1f27b6e68ea42211e825115e88fd01d183107810",
+      "first_seen": "2027-01-02T13:03:42+04:00",
+      "last_seen": "2027-01-02T13:03:42+04:00",
+      "decisions": {
+        "dev": {
+          "result": "rejected",
+          "requirements_hash": "2dd86e397316856944b3e645e7ee38ffd8fde48c"
+        }
+      }
+    },
+    "41b50b1b40983d36e2f8eae01dfa6928ca9c7976": {
+      "url": "https://rockethunt.ai/en/vacancies/3ad3fe90-c4c3-4788-8963-4ea95904a512",
+      "fingerprint": "93950ab9e6ab190923fd5d308de1b64bfbbf4f7e",
+      "first_seen": "2027-01-02T13:03:42+04:00",
+      "last_seen": "2027-01-02T13:03:42+04:00",
+      "decisions": {
+        "dev": {
+          "result": "rejected",
+          "requirements_hash": "2dd86e397316856944b3e645e7ee38ffd8fde48c"
+        }
+      }
+    },
+    "b0bdb396b7d573a0efb8695247e616b948a28734": {
+      "url": "https://eclipsefoundation.applytojob.com/apply/jobs/details/w3gdXd9Fjr",
+      "fingerprint": "3b88e153a64f6421931289bef41e7acf39296f6a",
+      "first_seen": "2027-01-02T13:03:42+04:00",
+      "last_seen": "2027-01-02T13:03:42+04:00",
+      "decisions": {
+        "dev": {
+          "result": "rejected",
+          "requirements_hash": "2dd86e397316856944b3e645e7ee38ffd8fde48c"
         }
       }
     }
